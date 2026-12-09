@@ -15,13 +15,13 @@ T(1,"Beni en çok hangi mevsimde seviyorsun?","In which season do you love me mo
 T(1,"Sana ait en sevdiğim anı sen söyle.","You tell me your favourite memory that's yours alone.");
 D(1,"{p}'ye yavaşça sarıl ve kalbini dinle.","Hug {p} slowly and listen to their heartbeat.");
 D(1,"{p}'nin elini al ve avucuna küçük bir kalp çiz.","Take {p}'s hand and draw a tiny heart on their palm.");
-D(1,"{p}'ye sabah kahvesini hazırlıyormuş gibi bir jest yap.","Make a gesture as if preparing {p}'s morning coffee.");
+D(1,"{p}'nin sabah kahvesini hazırlıyormuş gibi bir pandomim yap.","Make a gesture as if preparing {p}'s morning coffee.");
 D(1,"{p}'nin yanağını öp ve 'iyi ki varsın' de.","Kiss {p}'s cheek and say \"I'm glad you exist\".");
 D(1,"{p}'nin saçını okşarken ona bir hikâye anlat.","Tell {p} a story while stroking their hair.");
 D(1,"{p}'ye küçük bir söz ver ve parmaklarınızı birleştirin.","Make {p} a small promise and link your fingers.");
 D(1,"{p}'nin dudaklarına hafif bir öpücük ver ve gülümse.","Give {p} a light kiss on the lips and smile.");
 D(1,"{p}'ye ensesinden sarıl ve nefesini hisset.","Hold {p} from the nape and feel their breath.");
-D(1,"{p}'ye ona şu an ne yapmak istediğini tek kelimeyle söyle.","Tell {p} in one word what you want to do with them right now.");
+D(1,"{p}'ye şu an ne yapmak istediğini tek kelimeyle söyle.","Tell {p} in one word what you want to do with them right now.");
 D(1,"{p}'ye bir omuz masajı yap ve nerede gerginlik var söyle.","Give {p} a shoulder massage and say where the tension is.");
 D(1,"{p}'ye bir kâğıda onun adını yazıp kalbin yanına koy.","Write {p}'s name on paper and place it near your heart.");
 D(1,"{p}'ye bir selfie çek ve ona gönder.","Take a selfie and send it to {p}.");
@@ -44,8 +44,8 @@ D(2,"{p}'nin boynuna bir öpücük bırak ve kulağına fısılda.","Leave a kis
 D(2,"e|{p}'yi kucağına oturt ve sarıl.","e|Sit {p} on your lap and hug.");
 D(2,"{p}'nin parmaklarını öp ve avucuna bir öpücük bırak.","Kiss {p}'s fingers and leave a kiss on their palm.");
 D(2,"{p}'nin yüzünü ellerinle tut ve nefesini burnunda hisset.","Hold {p}'s face and feel their breath on your nose.");
-D(2,"{p}'ye gömleğini düzeltirken yavaşça öp.","Kiss {p} slowly while straightening their shirt.");
-D(2,"{p}'ye bir battaniye ört ve içine gir.","Cover {p} with a blanket and slip under it.");
+D(2,"{p}'nin gömleğini düzeltirken onu yavaşça öp.","Kiss {p} slowly while straightening their shirt.");
+D(2,"{p}'nin üstüne bir battaniye ört ve sen de içine gir.","Cover {p} with a blanket and slip under it.");
 D(2,"{p}'nin kolunu yukarıdan aşağı öp.","Kiss {p}'s arm from top to bottom.");
 D(2,"{p}'yi sırtından sar ve kulağına nefes ver.","Hold {p} from behind and breathe in their ear.");
 D(2,"{p}'ye dudaklarını yaklaştır ve 3 saniye bekle.","Bring your lips close to {p}'s and wait 3 seconds.");
@@ -55,7 +55,7 @@ D(2,"{p}'yi yavaşça yatağa yatır ve yanına uzan.","Slowly lay {p} on the be
 D(2,"{p}'nin tenine bir parmağıyla çiz ve neyi çizdiğini tahmin ettir.","Draw on {p}'s skin with a finger and let them guess it.");
 D(2,"{p}'ye bir şeker ya da çikolata ağzından ver.","Pass {p} a candy or chocolate from your mouth.");
 D(2,"{p}'ye yavaş bir şarkıyla yüzünü yüzüne yaklaştır ve dans et.","Dance face-to-face with {p} to a slow song.");
-D(2,"{p}'ye dudaklarının köşesini öp.","Kiss the corner of {p}'s lips.");
+D(2,"{p}'nin dudaklarının köşesini öp.","Kiss the corner of {p}'s lips.");
 D(2,"{p}'nin omzuna yaslan ve gözlerini kapat.","Lean on {p}'s shoulder and close your eyes.");
 T(3,"Bu gece ne olmasını istiyorsun, ikimizin arasında?","What do you want to happen between us tonight?");
 T(3,"Seni en çok hangi pozda görmek istersin?","In which pose would you most like to see me?");
@@ -70,7 +70,7 @@ T(3,"Beni en çok nerede istersin: yatakta mı, başka bir yerde mi?","Where do 
 D(3,"{p}'nin üstünü çıkar ve göğsüne dudaklarınla yavaşça in.","Take off {p}'s top and slowly kiss down their chest.");
 D(3,"{p}'yi yatağa yatır ve bacaklarını okşa.","Lay {p} on the bed and stroke their legs.");
 D(3,"{p}'nin iç çamaşırını bir parmağınla kaydır ve geri bırak.","Slide {p}'s underwear with one finger and release it.");
-D(3,"{p}'ye göz bağı tak ve vücudunda bir yolculuğa çık.","Blindfold {p} and take a journey over their body.");
+D(3,"{p}'nin gözlerini bağla ve dudaklarınla vücudunda bir yolculuğa çık.","Blindfold {p} and take a journey over their body.");
 D(3,"{p}'nin ellerini yatağın üstünde tut ve kulağına fısılda.","Hold {p}'s hands on the bed and whisper in their ear.");
 D(3,"{p}'nin karnını öp ve bir parmakla belini okşa.","Kiss {p}'s stomach and stroke their waist with a finger.");
 D(3,"{p}'nin üzerine uzan ve nefeslerinizin hızlanmasını bekleyin.","Lie on {p} and wait for your breathing to quicken.");
@@ -79,7 +79,7 @@ D(3,"{p}'yi yatakta yan çevir ve arkandan sar.","Turn {p} on their side and hol
 D(3,"{p}'nin iç çamaşırıyla oyna: kenarlarını yavaşça indirip kaldır.","Play with {p}'s underwear: slowly lower and raise its edges.");
 D(3,"{p}'nin göğsünü dudaklarınla ve dilinle yavaşça gez.","Slowly roam {p}'s chest with your lips and tongue.");
 D(3,"{p}'nin bacaklarını kendi bacaklarının arasına al ve sarıl.","Hold {p}'s legs between yours and embrace.");
-D(3,"{p}'ye üstüne çık ve kıyafetlerinizle yavaşça hareket et.","Get on {p} and move slowly, clothes still on.");
+D(3,"{p}'nin üstüne çık ve kıyafetleriniz üstünüzdeyken yavaşça hareket et.","Get on {p} and move slowly, clothes still on.");
 D(3,"{p}'nin karnından göğsüne bir parmakla yol çiz.","Draw a path with one finger from {p}'s stomach to their chest.");
 D(3,"{p}'nin elini al ve ona kendi bedeninde bir yer göster.","Take {p}'s hand and show them a place on your body.");
 D(3,"{p}'nin iç çamaşırını çıkarmasına izin ver ve sadece bak.","Let {p} take off their underwear and just look.");
@@ -95,7 +95,7 @@ D(3,"{p}'nin göğsünü ve karnını öpüp bacaklarına doğru in.","Kiss {p}'
 D(3,"{p}'yi duş sonrası havluya sarıp yavaşça kurula.","Wrap {p} in a towel after the shower and slowly dry them.");
 D(3,"{p}'nin tenine bir buz küpünü gezdir ve ardından öp.","Trail an ice cube on {p}'s skin and follow with a kiss.");
 D(3,"{p}'nin ayaklarından başlayarak bacaklarına kadar masaj yap.","Massage {p} from the feet up to the legs.");
-D(3,"{p}'ye ona dokunduğun yerleri tek tek söyle.","Name to {p} each place you touch.");
+D(3,"{p}'ye dokunduğun yerleri tek tek söyle.","Name to {p} each place you touch.");
 T(4,"Yatakta seni en çok kıvrandıran şey nedir?","What makes you writhe most in bed?");
 T(4,"Bana neyi yaptırmak seni bitirmeye en çok yaklaştırır?","What would get you closest to finishing if I did it?");
 T(4,"Beni nasıl ağzınla mutlu etmek istersin?","How do you want to make me happy with your mouth?");
@@ -126,7 +126,7 @@ D(4,"{p}'nin kulağına ne kadar istediğini fısılda, sonra göster.","Whisper
 D(4,"{p}'yi hızlandır ve yavaşlat, nefesini hisset.","Speed {p} up and slow them down, feeling their breath.");
 D(4,"{p}'nin ellerini ellerinle sar ve gözlerine bakarak sevişin.","Hold {p}'s hands in yours and make love looking into their eyes.");
 D(4,"{p}'yi yatağa bastırıp tüm vücudunu hisset.","Press {p} into the bed and feel their whole body.");
-D(4,"{p}'ye karşılıklı oturup birbirinizi tatmin edin.","Sit facing {p} and make each other feel good.");
+D(4,"{p} ile karşılıklı oturun ve birbirinizi tatmin edin.","Sit facing {p} and make each other feel good.");
 D(4,"{p}'nin boynunu öperken ona sevişmeye başla.","Start making love to {p} while kissing their neck.");
 D(4,"{p}'yi yatakta yan yatırıp arkasından hareket et.","Lay {p} on their side and move from behind.");
 D(4,"{p}'nin bacaklarını açık tutup yavaşça içine gir.","Hold {p}'s legs open and slowly enter them.");
@@ -161,9 +161,9 @@ D(4,"e>k|{p}'yi oturup üstüne çıkmasına izin ver ve elleriyle yönlendir.",
 D(4,"e>e|{p}'yi yatağa yatır ve ona ağzınla zevk ver.","e>e|Lay {p} down and give him pleasure with your mouth.");
 D(4,"e>e|{p}'yi arkadan sar ve yavaşça sevişin.","e>e|Hold {p} from behind and make love slowly.");
 D(4,"e>e|{p}'nin üstüne çık ve ritmi sen belirle.","e>e|Get on {p} and set the rhythm.");
-D(4,"e>e|{p}'ye birlikte bitirin ve sarılın.","e>e|Finish together with {p} and hold each other.");
+D(4,"e>e|{p} ile birlikte bitirin ve sonra sımsıkı sarılın.","e>e|Finish together with {p} and hold each other.");
 D(4,"k>k|{p}'yi yatağa yatır ve ona ağzınla zevk ver.","k>k|Lay {p} down and give her pleasure with your mouth.");
 D(4,"k>k|{p}'nin üstüne çıkıp ritmi birlikte bulun.","k>k|Get on {p} and find the rhythm together.");
 D(4,"k>k|{p}'nin göğüslerini öpüp parmaklarınla uyar.","k>k|Kiss {p}'s breasts and stimulate her with your fingers.");
-D(4,"k>k|{p}'ye birlikte bitirin ve sarılın.","k>k|Finish together with {p} and hold each other.");
+D(4,"k>k|{p} ile birlikte bitirin ve sonra sımsıkı sarılın.","k>k|Finish together with {p} and hold each other.");
 })();

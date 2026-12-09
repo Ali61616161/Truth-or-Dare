@@ -39,7 +39,7 @@ VD(4,"k>e%|Sutyenini çıkar ve kameraya yaklaş.","k>e%|Take off your bra and c
 VD(4,"k>e%|Külotunu en son parça olarak yavaşça indir ve kameraya ver.","k>e%|Slowly pull your panties down as the last piece and hand them to the camera.");
 /* 3. aşama: çıplak final */
 VD(3,"k>e&|Çıplak olarak yatağa uzan ve {p}'ye nereden başlaması gerektiğini göster.","k>e&|Lie naked on the bed and show {p} where he'd start.");
-VD(3,"e>k&|Çıplak olarak kendine dokun ve {p}'ye ona ne yapacağını anlat.","e>k&|Touch yourself naked and tell {p} what you'd do to her.");
+VD(3,"e>k&|Çıplak olarak kendine dokun ve {p}'ye ne yapacağını anlat.","e>k&|Touch yourself naked and tell {p} what you'd do to her.");
 VD(4,"k>e&|Bacaklarını kameraya aç ve {p}'nin söylediği tempoda kendine dokun.","k>e&|Open your legs to the camera and touch yourself at the pace {p} sets.");
 VD(4,"e>k&|{p}'yi izlerken kendine dokun ve ona nasıl girmek istediğini anlat.","e>k&|Touch yourself while watching {p} and tell her how you'd want to enter her.");
 VD(4,"k>e&|Oyuncağın varsa kullan, yoksa parmaklarınla devam et; {p} izlesin.","k>e&|Use a toy if you have one, or your fingers; let {p} watch.");
@@ -73,7 +73,7 @@ MD(4,"e>k*|{p}'ye o elbisenin altına elini sokmasını ve bunu sesli mesajla an
 MD(3,"k>e@|O elbiseyle bir selfie gönder ve altına 'şimdi yanında olsam ne yapardın?' yaz.","k>e@|Send a selfie in that dress captioned \"what would you do if I were next to you right now?\"");
 MD(3,"e>k@|{p}'ye o elbiseyle onu görünce ne yapmak istediğini sesli mesajla anlat.","e>k@|Tell {p} in a voice note what you'd want to do seeing her in that dress.");
 MD(4,"k>e@|O elbiseyle askısını indirdiğin bir fotoğraf gönder (yüzsüz).","k>e@|Send a photo in that dress with a strap pulled down (no face).");
-MD(4,"e>k@|{p}'ye ona elbisenin altından nasıl dokunacağını adım adım yaz.","e>k@|Write {p} step by step how you'd touch her under that dress.");
+MD(4,"e>k@|{p}'ye elbisenin altından nasıl dokunacağını adım adım yaz.","e>k@|Write {p} step by step how you'd touch her under that dress.");
 MD(4,"k>e@|O elbiseyle kendine dokunurken çekilmiş bir ses kaydı gönder.","k>e@|Send a voice note of you touching yourself in that dress.");
 /* 2. aşama: soyma */
 MD(3,"k>e%|Üstünü çıkarırken çekilmiş bir fotoğraf gönder (yüzsüz).","k>e%|Send a photo taken as you take off your top (no face).");

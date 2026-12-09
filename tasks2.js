@@ -295,7 +295,7 @@ C.dare[2].push(
 "{p}'yi duvara yaslayıp ellerini başının yanına koy ve 1 dakika öp.",
 "Gözlerini kapat; {p} bir meyveyi dudaklarına götürsün, tadını tahmin et.",
 "{p}'nin boynunu ve kulağını 1 dakika boyunca nefesinle ısıt.",
-"{p}'ye bir ipek eşarp/kumaşla yüzünü ve boynunu okşa.",
+"{p}'nin yüzünü ve boynunu ipek bir eşarpla ya da kumaşla okşa.",
 "{p}'ye beline sıkıca sarıl ve 1 dakika yavaşça sallan.",
 "{p}'nin ellerini kendi ellerinle sarıp başının üstünde tut, ağır ağır öp.",
 "{p}'nin arkasından sarıl, kulağına ismini fısılda ve boynunu öp.",

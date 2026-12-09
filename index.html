@@ -84,6 +84,9 @@ input[type=text]:focus{border-color:var(--gold)}
 .flames svg.on{color:var(--acc)}
 .modebtn{display:flex;align-items:center;gap:6px;background:var(--surf);border:1px solid var(--line);border-radius:99px;padding:8px 14px;color:var(--txt);font-size:13px;font-weight:600;font-family:inherit}
 .modebtn svg{width:14px;height:14px;color:var(--mut)}
+.lvbtns{display:flex;gap:8px;align-items:center}
+.modebtn.sh.on{background:#1d4e6b;border-color:#3d8fbf;color:#fff}
+.shtip{font-size:13px;color:var(--mut);margin:0 2px 4px;line-height:1.4}
 .card{position:relative;overflow:hidden;background:var(--surf);border:1px solid var(--line);border-radius:28px;padding:28px 24px;margin:10px 0 16px;min-height:290px;display:flex;flex-direction:column;justify-content:center;animation:flip .45s cubic-bezier(.2,.8,.2,1)}
 .card.truth{border-color:rgba(217,165,102,.45)}
 .card.dare{border-color:color-mix(in srgb,var(--acc) 55%,transparent)}
@@ -156,6 +159,8 @@ body.flash::after{content:"";position:fixed;inset:0;background:var(--acc);pointe
 <script src="tasks_story.js"></script>
 <script src="tasks_remote.js"></script>
 <script src="tasks_remote2.js"></script>
+<script src="tasks_shower.js"></script>
+<script src="tasks_shower2.js"></script>
 <script src="firebase-config.js"></script>
 <script src="online.js"></script>
 <script src="rtc.js"></script>
@@ -181,7 +186,7 @@ const STR={
   menu:'Menü',menuBack:'‹ Menü',cont:'Devam et',chPlayers:'Oyuncuları değiştir',home:'Ana menü',
   auto:'Oto',random:'Rastgele',lv:['','Isınma','Ateşli','Çılgın','Sınırsız'],
   nAuto:'Her 3 turda bir seviye yükselir. Şu an: {l}',nRandom:'Her görev rastgele bir seviyeden gelir.',nFixed:'Sabit seviye: {l}',
-  timer:'Sayaç',timeUp:'Süre doldu',noTask:'Bu kategoride görev bulunamadı',err:'Bir hata oluştu',levels:'Seviye',autoD:'Yavaş yavaş kızışır: her 3 turda bir seviye yükselir.',randomD:'Her görev rastgele bir seviyeden gelir.',video:'Görüntülü',videoD:'Uygulamanın içinde görüntülü',callW:'Görüntülü konuşma uygulamanın içinde, iki telefon arasında doğrudan yapılır ve hiçbir yerde kaydedilmez. Ekran kaydı ve ekran görüntüsü almayın.',msg:'Mesaj',msgD:'Uygulama içi sohbet ve foto görevleri',msgW:'Mesaj ve fotoğraflar uygulamanın içindeki sohbetten, iki telefon arasında doğrudan gider ve hiçbir sunucuda saklanmaz. Fotoğraflarda "tek seferlik" seçeneğini kullanın, ekran görüntüsü almayın.',howH:'Nasıl oynayacaksınız?',howSub:'Aynı telefondan ya da iki ayrı telefondan.',single:'Tek telefon',singleD:'Sırayla aynı ekrana bakın',two:'İki telefon',twoD:'Kodla eşleşin, herkes kendi telefonunda',yourInfo:'Senin bilgilerin',createRoom:'Oda kur',joinRoom:'Odaya katıl',codePh:'Oda kodu',or:'ya da',roomCode:'Oda kodu',waitPartner:'Partnerin katılması bekleniyor…',shareCode:'Kodu paylaş',cancel:'İptal',noRoom:'Böyle bir oda bulunamadı.',roomFull:'Oda dolu.',roomClosed:'Oda kapatıldı.',noNet:'Çevrimiçi eşleşme henüz kurulmadı (Firebase ayarı eksik).',netErr:'Bağlantı kurulamadı, internetini kontrol et.',waitTurn:'{n} sırada',waitPick:'{n} seçiyor…',waitDo:'{n} görevi yapıyor',verDiff:'Uygulama sürümleriniz farklı. İkiniz de sayfayı yenileyin.',leave:'Odadan çık',backRoom:'Odaya dön',codeErr:'Kod 5 karakter olmalı.',copied:'Kod kopyalandı',together:'Yan yana',togetherD:'Aynı yerde, tek telefon',remote:'Uzaktan',remoteD:'Görüntülü arama ya da mesajla',remoteH:'Nasıl oynamak istersiniz?',whereH:'Neredesiniz?',whereSub:'Birlikte mi, uzakta mısınız?',reconnect:'Bağlantı koptu, yeniden bağlanılıyor…',restart:'Yeniden başlat',noLoad:'Görevler yüklenemedi. Sayfayı yenile.'
+  timer:'Sayaç',timeUp:'Süre doldu',noTask:'Bu kategoride görev bulunamadı',err:'Bir hata oluştu',levels:'Seviye',autoD:'Yavaş yavaş kızışır: her 3 turda bir seviye yükselir.',randomD:'Her görev rastgele bir seviyeden gelir.',video:'Görüntülü',videoD:'Uygulamanın içinde görüntülü',callW:'Görüntülü konuşma uygulamanın içinde, iki telefon arasında doğrudan yapılır ve hiçbir yerde kaydedilmez. Ekran kaydı ve ekran görüntüsü almayın.',msg:'Mesaj',msgD:'Uygulama içi sohbet ve foto görevleri',msgW:'Mesaj ve fotoğraflar uygulamanın içindeki sohbetten, iki telefon arasında doğrudan gider ve hiçbir sunucuda saklanmaz. Fotoğraflarda "tek seferlik" seçeneğini kullanın, ekran görüntüsü almayın.',howH:'Nasıl oynayacaksınız?',howSub:'Aynı telefondan ya da iki ayrı telefondan.',single:'Tek telefon',singleD:'Sırayla aynı ekrana bakın',two:'İki telefon',twoD:'Kodla eşleşin, herkes kendi telefonunda',yourInfo:'Senin bilgilerin',createRoom:'Oda kur',joinRoom:'Odaya katıl',codePh:'Oda kodu',or:'ya da',roomCode:'Oda kodu',waitPartner:'Partnerin katılması bekleniyor…',shareCode:'Kodu paylaş',cancel:'İptal',noRoom:'Böyle bir oda bulunamadı.',roomFull:'Oda dolu.',roomClosed:'Oda kapatıldı.',noNet:'Çevrimiçi eşleşme henüz kurulmadı (Firebase ayarı eksik).',netErr:'Bağlantı kurulamadı, internetini kontrol et.',waitTurn:'{n} sırada',waitPick:'{n} seçiyor…',waitDo:'{n} görevi yapıyor',verDiff:'Uygulama sürümleriniz farklı. İkiniz de sayfayı yenileyin.',leave:'Odadan çık',backRoom:'Odaya dön',codeErr:'Kod 5 karakter olmalı.',copied:'Kod kopyalandı',together:'Yan yana',togetherD:'Aynı yerde, tek telefon',remote:'Uzaktan',remoteD:'Görüntülü arama ya da mesajla',remoteH:'Nasıl oynamak istersiniz?',whereH:'Neredesiniz?',whereSub:'Birlikte mi, uzakta mısınız?',reconnect:'Bağlantı koptu, yeniden bağlanılıyor…',restart:'Yeniden başlat',noLoad:'Görevler yüklenemedi. Sayfayı yenile.',shower:'Duş',shWho:'Kim duşta?',shSub:'Duştaki kişiye ve diğerine göre ayrı görevler gelir. Duş bitince "Kimse"yi seç.',shBoth:'İkimiz de',shBothL:'İkiniz de duşta',shNone:'Kimse (duş bitti)',shIn:'{n} duşta',shTip:'Telefonu sudan uzak, seni görecek bir yere sabitle ve kaymamaya dikkat et.'
  },
  en:{
   title:'Truth or Dare',h1a:'Truth',h1b:'or',h1c:'Dare',h1d:'?',eyebrow:'The game',
@@ -200,7 +205,7 @@ const STR={
   menu:'Menu',menuBack:'‹ Menu',cont:'Continue',chPlayers:'Change players',home:'Main menu',
   auto:'Auto',random:'Random',lv:['','Warm-up','Hot','Wild','Unlimited'],
   nAuto:'The level goes up every 3 rounds. Now: {l}',nRandom:'Every task comes from a random level.',nFixed:'Fixed level: {l}',
-  timer:'Timer',timeUp:'Time is up',noTask:'No task found in this category',err:'Something went wrong',levels:'Level',autoD:'Heats up gradually: the level goes up every 3 rounds.',randomD:'Every task comes from a random level.',video:'Video call',videoD:'Video call inside the app',callW:'The video call runs inside the app, directly between the two phones, and is never recorded anywhere. Do not screen-record or take screenshots.',msg:'Message',msgD:'In-app chat and photo tasks',msgW:'Messages and photos go through the in-app chat, directly between the two phones, and are never stored on any server. Use view-once for photos and do not take screenshots.',howH:'How will you play?',howSub:'On one phone or on two separate phones.',single:'One phone',singleD:'Take turns on the same screen',two:'Two phones',twoD:'Pair with a code, each on their own phone',yourInfo:'Your details',createRoom:'Create room',joinRoom:'Join room',codePh:'Room code',or:'or',roomCode:'Room code',waitPartner:'Waiting for your partner to join…',shareCode:'Share code',cancel:'Cancel',noRoom:'No such room found.',roomFull:'The room is full.',roomClosed:'The room was closed.',noNet:'Online pairing is not set up yet (missing Firebase config).',netErr:'Could not connect, check your internet.',waitTurn:'{n} is up',waitPick:'{n} is choosing…',waitDo:'{n} is doing the task',verDiff:'Your app versions differ. Both of you refresh the page.',leave:'Leave room',backRoom:'Back to room',codeErr:'The code must be 5 characters.',copied:'Code copied',together:'Together',togetherD:'Same place, one phone',remote:'Long distance',remoteD:'By video call or messages',remoteH:'How do you want to play?',whereH:'Where are you?',whereSub:'Together or apart?',reconnect:'Connection lost, reconnecting…',restart:'Restart',noLoad:'Tasks could not be loaded. Refresh the page.'
+  timer:'Timer',timeUp:'Time is up',noTask:'No task found in this category',err:'Something went wrong',levels:'Level',autoD:'Heats up gradually: the level goes up every 3 rounds.',randomD:'Every task comes from a random level.',video:'Video call',videoD:'Video call inside the app',callW:'The video call runs inside the app, directly between the two phones, and is never recorded anywhere. Do not screen-record or take screenshots.',msg:'Message',msgD:'In-app chat and photo tasks',msgW:'Messages and photos go through the in-app chat, directly between the two phones, and are never stored on any server. Use view-once for photos and do not take screenshots.',howH:'How will you play?',howSub:'On one phone or on two separate phones.',single:'One phone',singleD:'Take turns on the same screen',two:'Two phones',twoD:'Pair with a code, each on their own phone',yourInfo:'Your details',createRoom:'Create room',joinRoom:'Join room',codePh:'Room code',or:'or',roomCode:'Room code',waitPartner:'Waiting for your partner to join…',shareCode:'Share code',cancel:'Cancel',noRoom:'No such room found.',roomFull:'The room is full.',roomClosed:'The room was closed.',noNet:'Online pairing is not set up yet (missing Firebase config).',netErr:'Could not connect, check your internet.',waitTurn:'{n} is up',waitPick:'{n} is choosing…',waitDo:'{n} is doing the task',verDiff:'Your app versions differ. Both of you refresh the page.',leave:'Leave room',backRoom:'Back to room',codeErr:'The code must be 5 characters.',copied:'Code copied',together:'Together',togetherD:'Same place, one phone',remote:'Long distance',remoteD:'By video call or messages',remoteH:'How do you want to play?',whereH:'Where are you?',whereSub:'Together or apart?',reconnect:'Connection lost, reconnecting…',restart:'Restart',noLoad:'Tasks could not be loaded. Refresh the page.',shower:'Shower',shWho:'Who is in the shower?',shSub:'Tasks change depending on who is in the shower. Pick "Nobody" when you are done.',shBoth:'Both of us',shBothL:'Both in the shower',shNone:'Nobody (shower over)',shIn:'{n} is in the shower',shTip:'Keep the phone away from the water, fixed where it can see you, and mind your step.'
  }
 };
 let LANG='tr';
@@ -455,7 +460,7 @@ function onRoom(raw){
  S.task=d.task;
  S.passes=[d.pa,d.pb];
  scApply(d.sc);S.tmr=d.tmr;
- const sig=JSON.stringify([S.players,S.turn,S.lvMode,S.task,S.passes,LANG,S.tmr]);
+ const sig=JSON.stringify([S.players,S.turn,S.lvMode,S.task,S.passes,LANG,S.tmr,S.sh,S.taskSh]);
  if(sig===S._sig&&(S.view==='game'||S.view==='wait'))return;
  S._sig=sig;
  if(!d.p1){waitScreen();return}
@@ -476,10 +481,11 @@ function shareCode(){
  if(navigator.share){navigator.share({text:txt+' · '+location.href.split('?')[0]}).catch(()=>{})}
  else if(navigator.clipboard){navigator.clipboard.writeText(txt).then(()=>alert(t('copied')))}
 }
-function scState(){return JSON.stringify({o:S.outfit?1:0,st:S.stage||0,ld:S.lastDress,ls:S.lastStrip,lp:S.lastSpice,lf:S.lastFeat,fu:(S.featUsed||[]).slice(-60)})}
+function scState(){return JSON.stringify({sh:S.sh||0,ts:S.taskSh?1:0,o:S.outfit?1:0,st:S.stage||0,ld:S.lastDress,ls:S.lastStrip,lp:S.lastSpice,lf:S.lastFeat,fu:(S.featUsed||[]).slice(-60)})}
 function scApply(s){
  let o={};try{o=JSON.parse(s||'{}')||{}}catch(e){o={}}
  const n=v=>Number.isInteger(v)&&v>=0&&v<100000?v:null;
+ S.sh=[0,1,2,3].includes(o.sh)?o.sh:0;S.taskSh=o.ts===1;
  S.outfit=o.o===1;S.stage=[0,1,2,3].includes(o.st)?o.st:0;
  S.lastDress=n(o.ld);S.lastStrip=n(o.ls);S.lastSpice=n(o.lp);S.lastFeat=n(o.lf);
  S.featUsed=Array.isArray(o.fu)?o.fu.filter(x=>typeof x==='string'&&/^[1-4]:\d{1,5}$/.test(x)).slice(-60):[];
@@ -515,26 +521,42 @@ const TAGRE=/^(?:([ek])(?:>([ek]))?)?([!*~^@%&])?\|/;
 const STAGEFLAG={1:'@',2:'%',3:'&'};
 const VERBAL=/fısılda|söyle|\byaz\b|yaz[:,.]|anlat|sesli mesaj|ses kaydı|\bsor\b|konuş|oku\b|şarkı|tarif|itiraf/i;
 const stripTag=s=>String(s).replace(TAGRE,'');
-function rawText(kind,lv,i){
+const SHRE=/^([SPBA])([ek])?(?:>([ek]))?\|/;
+function shArr(src,kind,h){const b=src&&src.shower;if(!b)return null;return kind==='truth'?b.truth[h]:((b[S.mode]||{}).dare||{})[h]}
+function rawText(kind,lv,i,sh){
+ if(sh){const tr=shArr(TASKS,kind,lv);if(!tr||tr[i]==null)return '';const en=(LANG==='en'&&typeof TASKS_EN!=='undefined')?shArr(TASKS_EN,kind,lv):null;return String((en&&en[i])?en[i]:tr[i]).replace(SHRE,'')}
  const tr=srcArr(TASKS,kind,lv);if(!tr||tr[i]==null)return '';
  const en=(LANG==='en'&&typeof TASKS_EN!=='undefined')?srcArr(TASKS_EN,kind,lv):null;
  return stripTag((en&&en[i])?en[i]:tr[i]);
 }
+/* Türkçe ek uyumu: {p}'ye → Ali'ye, Mehmet'e, Burak'a; {p}'nin → Ayşe'nin, Burak'ın; {p}'den → Mehmet'ten */
+function trEk(n,suf){
+ const w=n.toLocaleLowerCase('tr'),vs=w.match(/[aeıioöuü]/g);if(!vs)return suf;
+ const v=vs[vs.length-1],last=w[w.length-1],sv='aeıioöuü'.includes(last);
+ const A='aıou'.includes(v)?'a':'e',I={a:'ı',ı:'ı',e:'i',i:'i',o:'u',u:'u',ö:'ü',ü:'ü'}[v],D='fstkçşhp'.includes(last)?'t':'d';
+ return {nin:(sv?'n':'')+I+'n',ye:(sv?'y':'')+A,yi:(sv?'y':'')+I,den:D+A+'n',de:D+A,yle:(sv?'y':'')+'l'+A}[suf]||suf;
+}
 function taskText(tk){
  const o=cur(),pl=S.players[tk.pi!=null?tk.pi:0]||o;
- return rawText(tk.kind,tk.lv,tk.i).replace(/\{p\}/g,pl.n).replace(/\{o\}/g,o.n);
+ let s=rawText(tk.kind,tk.lv,tk.i,S.taskSh);
+ if(LANG!=='en')s=s.replace(/\{([po])\}'(nin|ye|yi|den|de|yle)(?![a-zçğıöşü])/g,(m,k,suf)=>{const n=(k==='p'?pl:o).n;return n+"'"+trEk(n,suf)});
+ return s.replace(/\{p\}/g,pl.n).replace(/\{o\}/g,o.n);
 }
 function game(){
  S.view='game';
  const o=cur(),c=duo(),mine=myTurn();
  const left=S.passes[curIdx()];
- const lvNow=c?(S.task?S.task.lv:(S.lvMode==='auto'?autoLevel():(S.lvMode==='random'?0:S.lvMode))):1;
+ const tLv=S.task?(S.taskSh?S.task.lv+1:S.task.lv):0;
+ const lvNow=c?(S.task?tLv:(S.lvMode==='auto'?autoLevel():(S.lvMode==='random'?0:S.lvMode))):1;
  lvAttr(lvNow||autoLevel());
  const hearts=Array.from({length:MAX_PASS},(_,i)=>IC.heart.replace('<svg','<svg class="'+(i<left?'':'off')+'"')).join('');
- const shownLv=S.task?S.task.lv:(S.lvMode==='random'?0:(S.lvMode==='auto'?autoLevel():S.lvMode));
+ const shownLv=S.task?tLv:(S.lvMode==='random'?0:(S.lvMode==='auto'?autoLevel():S.lvMode));
  const flames=Array.from({length:4},(_,i)=>IC.flame.replace('<svg','<svg class="'+(i<shownLv?'on':'')+'"')).join('');
  const modeLabel=S.lvMode==='auto'?t('auto'):(S.lvMode==='random'?t('random'):LVN(S.lvMode));
- const lvrow=c?`<div class="lvrow"><div class="flames">${flames}</div><button class="modebtn" onclick="levelSheet()">${modeLabel}${IC.chev}</button></div>`:'';
+ const remote=S.mode==='call'||S.mode==='msg';
+ const shLabel=!S.sh?t('shower'):(S.sh===3?t('shBothL'):t('shIn',{n:(S.players[S.sh===1?0:1]||{}).n||''}));
+ const shBtn=remote&&S.players.length>1?`<button class="modebtn sh ${S.sh?'on':''}" onclick="showerSheet()">🚿 ${esc(shLabel)}</button>`:'';
+ const lvrow=c?`<div class="lvrow"><div class="flames">${flames}</div><div class="lvbtns">${shBtn}<button class="modebtn" onclick="levelSheet()">${modeLabel}${IC.chev}</button></div></div>`:'';
  const tk=S.task;
  let body;
  if(tk){
@@ -567,6 +589,18 @@ function levelSheet(){
  ${[1,2,3,4].map(lvo).join('')}</div>`;
  document.body.appendChild(m);
  m.addEventListener('click',e=>{if(e.target===m){m.remove();return}const b=e.target.closest('.opt');if(b){m.remove();setLv(b.dataset.v)}});
+}
+function showerSheet(){
+ const m=document.createElement('div');m.className='modal';
+ const P=S.players,opt=(v,title)=>`<button class="opt ${S.sh===v?'on':''}" data-v="${v}"><span class="ic">${v?'🚿':'✕'}</span><span style="flex:1"><b>${esc(title)}</b></span></button>`;
+ m.innerHTML=`<div class="stack" style="gap:10px"><h2 style="margin:0 0 2px">${t('shWho')}</h2><p class="shtip">${t('shSub')}</p>
+ ${opt(1,P[0].n)}${opt(2,P[1].n)}${opt(3,t('shBoth'))}${opt(0,t('shNone'))}<p class="shtip">${t('shTip')}</p></div>`;
+ document.body.appendChild(m);
+ m.addEventListener('click',e=>{if(e.target===m){m.remove();return}const b=e.target.closest('.opt');if(b){m.remove();setShower(+b.dataset.v)}});
+}
+function setShower(v){
+ S.sh=[0,1,2,3].includes(v)?v:0;vib(15);
+ if(S.online){commit({})}else game();
 }
 function menu(){
  const m=document.createElement('div');m.className='modal';
@@ -607,8 +641,29 @@ function poolFor(kind,o,lv,setupOnly){
  });
  return out;
 }
+function showerPick(kind){
+ const a=curIdx(),me=(S.sh>>a)&1,pa=(S.sh>>(1-a))&1;if(!me&&!pa)return false;
+ const role=me&&pa?'B':me?'S':'P',o=cur(),par=S.players[1-a],lv=effLevel(),r=Math.random();
+ const order=lv<=2?(r<0.6?[2,1,3]:[1,2,3]):lv===3?(r<0.5?[2,3,1]:[3,2,1]):(r<0.85?[3,2,1]:[2,3,1]);
+ const pool=h=>(shArr(TASKS,kind,h)||[]).map((s,i)=>({s,i})).filter(({s})=>{const m=SHRE.exec(s);return !!m&&(m[1]===role||(m[1]==='A'&&me))&&(!m[2]||m[2]===o.g)&&(!m[3]||m[3]===par.g)});
+ const hk=h=>['sh',S.mode,kind,h].join('.');
+ let pickH=null,avail=[];
+ for(const h of order){const u=S.hist[hk(h)]||[];const av=pool(h).filter(y=>!u.includes(stripSh(y.s)));if(av.length){pickH=h;avail=av;break}}
+ if(pickH==null){for(const h of order){const p=pool(h);if(p.length){S.hist[hk(h)]=[];pickH=h;avail=p;break}}}
+ if(pickH==null)return false;
+ let cand=avail;
+ if(kind==='dare'){const vis=cand.filter(y=>!VERBAL.test(y.s));if(vis.length&&Math.random()<0.8)cand=vis}
+ const x=cand[Math.floor(Math.random()*cand.length)];
+ (S.hist[hk(pickH)]=S.hist[hk(pickH)]||[]).push(stripSh(x.s));persist();
+ S.taskSh=true;vib(15);
+ commit({task:{kind,lv:pickH,i:x.i,pi:1-a}});
+ return true;
+}
+const stripSh=s=>String(s).replace(SHRE,'');
 function pick(kind){
  if(!myTurn())return;
+ if((S.mode==='call'||S.mode==='msg')&&S.sh&&S.players.length===2&&showerPick(kind))return;   // duş modu
+ S.taskSh=false;
  const o=cur();let lv=effLevel();
  // Gece senaryosu: kıyafet giyildikten sonra öne çıkan görevler yazıldıkları sırayla ve sık gelir
  if(duo()&&kind==='dare'&&lv>=3&&(S.stage||0)>=1){
@@ -669,7 +724,7 @@ function pick(kind){
  commit({task:{kind,lv:duo()?useLv:0,i:x.i,pi,setup:x.flag==='!'?1:0}});
 }
 const NOW=()=>(S.online&&typeof RT!=='undefined'&&RT.now)?RT.now():Date.now();
-function advance(extra){commit(Object.assign({task:null,tmr:null,turn:S.turn+1},extra||{}))}
+function advance(extra){S.taskSh=false;commit(Object.assign({task:null,tmr:null,turn:S.turn+1},extra||{}))}
 function done(){if(!myTurn())return;vib([10,30,10]);if(S.task&&S.task.setup){S.outfit=true;if(!S.stage)S.stage=1}advance()}
 function pas(){
  if(!myTurn())return;

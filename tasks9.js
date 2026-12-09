@@ -15,7 +15,7 @@ vt(1,"Beni en son rüyanda gördüğünde ne oldu?","What happened the last time
 vt(1,"Aramızdaki mesafe sana en çok ne düşündürüyor?","What does the distance between us make you think about most?");
 vt(1,"Beni görünce kaç saniye gülümsemeden durabilirsin?","How many seconds can you look at me without smiling?");
 vt(1,"Uzaktan bana yapabileceğin en tatlı şey ne?","What's the sweetest thing you can do for me from afar?");
-vd(1,"{p}'ye ekran üzerinden yavaşça sarılma hareketi yap.","Make a slow hugging motion toward {p} through the screen.");
+vd(1,"Ekranın karşısında, {p}'ye sarılıyormuş gibi kollarını yavaşça kapat.","Make a slow hugging motion toward {p} through the screen.");
 vd(1,"Kameraya ellerini kalp yapıp 5 saniye tut.","Hold your hands in a heart toward the camera for 5 seconds.");
 vd(1,"{p}'nin en sevdiğin yönünü bir cümleyle söyle ve kameraya öpücük gönder.","Say your favourite thing about {p} in a sentence and blow a kiss.");
 vd(1,"{p}'ye gülümseyerek 20 saniye bakışın; kim önce gülerse kaybeder.","Smile at {p} for 20 seconds; whoever laughs first loses.");
@@ -28,7 +28,7 @@ vd(2,"Ellerini yavaşça saçlarına sok ve kafanı geriye at.","Slowly run your
 vd(2,"Kamerayı boynuna yaklaştır ve yavaşça dokun.","Move the camera close to your neck and touch it slowly.");
 vd(2,"{p}'den bir şey iste: üstünden bir parça çıkarmasını.","Ask {p} for something: to take off one piece of clothing.");
 vd(2,"Dudaklarını kameraya yaklaştır ve yavaşça öp.","Bring your lips to the camera and kiss slowly.");
-vd(2,"{p}'ye sesli bir 'ah' çek.","Let out a soft sigh for {p}.");
+vd(2,"{p}'yi düşünerek sesli bir 'ah' çek.","Let out a soft sigh for {p}.");
 vd(2,"Üstünü yavaşça ters çevirip bir omzunu göster.","Slowly slip off one shoulder of your top and show it.");
 vd(2,"{p}'nin yüzünü ekranda parmağınla çiz.","Trace {p}'s face on the screen with your finger.");
 vd(2,"Kendi ensene dokunup {p}'ye 'burayı öp' de.","Touch your nape and tell {p} \"kiss here\".");
@@ -103,7 +103,7 @@ cd(1,"{p}'ye 3 farklı şekilde 'seni seviyorum' de.","Say \"I love you\" to {p}
 cd(1,"{p}'ye en sevdiği yemeği yaptığını hayal et ve anlat.","Imagine cooking {p}'s favourite meal and tell them about it.");
 cd(1,"{p}'nin elini al ve parmak uçlarına birer öpücük bırak.","Take {p}'s hand and leave a kiss on each fingertip.");
 cd(1,"{p}'ye ilk öpüştüğünüz anı fısılda.","Whisper the moment of your first kiss to {p}.");
-cd(1,"{p}'ye kulağından bir şarkı mırıldan.","Hum a song into {p}'s ear.");
+cd(1,"{p}'nin kulağına bir şarkı mırıldan.","Hum a song into {p}'s ear.");
 cd(1,"{p}'nin yanağına ve alnına bir öpücük bırak, sonra dudaklarına.","Kiss {p}'s cheek and forehead, then their lips.");
 ct(2,"Seni en çok hangi dokunuşum açar?","Which of my touches turns you on most?");
 ct(2,"Beni nasıl kendine çekersin, kıyafet seçerken?","How do you draw me in with what you choose to wear?");
@@ -125,7 +125,7 @@ cd(3,"{p}'yi yatağa yatır, tüm vücuduna öpücük bırak ve en çok nerede t
 cd(3,"{p}'nin gömleğini aç ve göğsüne yavaşça öpücük bırak.","Open {p}'s shirt and slowly kiss their chest.");
 cd(3,"{p}'nin üzerine yat ve dudaklarını yavaşça öp.","Lie on {p} and kiss their lips slowly.");
 cd(3,"{p}'nin bacaklarını yavaşça okşa ve kulağına fısılda.","Slowly stroke {p}'s legs and whisper in their ear.");
-cd(3,"{p}'ye göz bağı tak ve parmak uçlarınla dolaş.","Blindfold {p} and roam with your fingertips.");
+cd(3,"{p}'nin gözlerini bağla ve tenini parmak uçlarınla dolaş.","Blindfold {p} and roam with your fingertips.");
 ct(4,"Bu gece tam olarak ne istersin?","What exactly do you want tonight?");
 ct(4,"Seni en çok neyim çıldırtıyor, açıkça söyle.","What of mine drives you wild? Say it plainly.");
 ct(4,"Yatakta en çok neyi denemek istersin?","What do you most want to try in bed?");

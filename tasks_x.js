@@ -50,7 +50,7 @@ D(4,"{p}'nin bacak arasına öpücükler bırak, bitirmeden yavaşla ve devam et
 D(4,"{p}'yi duşa götür ve birbirinizi tatmin edin.","Take {p} to the shower and make each other feel good.");
 D(4,"{p}'nin her iki bacağını omuzlarına al ve yavaşça sevişin.","Take both of {p}'s legs over your shoulders and make love slowly.");
 D(4,"{p}'yi yatağın kenarına çek ve sevişmeye başla.","Pull {p} to the edge of the bed and start making love.");
-D(4,"{p}'ye aynanın karşısında sevişin ve birbirinizi izleyin.","Make love in front of a mirror with {p} and watch each other.");
+D(4,"{p} ile aynanın karşısında sevişin ve birbirinizi izleyin.","Make love in front of a mirror with {p} and watch each other.");
 D(4,"{p}'nin ağzına yapışıp bitirene kadar derin öpüş.","Kiss {p} deeply until you finish.");
 MD(1,"{p}'ye en sevdiğin sesli notu gönder: 'iyi ki varsın'.","Send {p} your favourite kind of voice note: \"I'm so glad you exist\".");
 MD(2,"{p}'ye saçların omzuna dökülmüş bir fotoğraf gönder.","Send {p} a photo with your hair spilling over your shoulder.");

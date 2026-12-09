@@ -33,7 +33,7 @@ D("{p}'yi dizlerinin üstüne al ve arkadan sevişin.","Put {p} on their knees a
 D("k|{p}'nin üzerine otur ve hızı sen belirle.","k|Sit on {p} and set the pace yourself.");
 D("{p} ile yan yana uzanıp birbirinizi elle tatmin edin.","Lie side by side with {p} and touch each other by hand.");
 D("{p}'nin bitirmeye yakın olduğunu hissedince dur ve tekrar başla.","When {p} is close to finishing, stop and begin again.");
-D("{p}'ye gözlerini ayırmadan sevişin ve birbirinize ne hissettiğinizi söyleyin.","Make love with {p} without breaking eye contact and tell each other what you feel.");
+D("{p} ile gözlerinizi ayırmadan sevişin ve birbirinize ne hissettiğinizi söyleyin.","Make love with {p} without breaking eye contact and tell each other what you feel.");
 D("{p}'nin yüzüne bakarak bitirene kadar devam et.","Look at {p}'s face and keep going until they finish.");
 D("{p}'yi kucağınıza alıp yavaşça birbirinize bastırarak hareket edin.","Hold {p} on your lap and move slowly, pressed together.");
 D("{p}'nin kulağına seni nasıl hissettirdiğini fısılda, devam ederken.","Whisper in {p}'s ear how they feel as you continue.");
@@ -41,12 +41,12 @@ D("{p}'nin bir bacağını omzuna al ve yavaşça seviş.","Take one of {p}'s le
 D("{p}'yi mutfak tezgâhına ya da bir masaya oturt ve sevişmeye başla.","Sit {p} on a counter or table and start making love.");
 D("{p}'nin bacak arasını dilinle yavaşça gez ve nasıl istediğini sor.","Slowly trace between {p}'s legs with your tongue and ask how they like it.");
 D("{p}'nin vücudunu tüm ağırlığınla hisset ve onu bitirene kadar öp.","Feel {p}'s body with your full weight and kiss until they finish.");
-D("{p}'ye gözlerini bağla ve ne yapacağını bilmeden zevk almasını sağla.","Blindfold {p} and give them pleasure without them knowing what's next.");
+D("{p}'nin gözlerini bağla ve ne yapacağını bilmeden zevk almasını sağla.","Blindfold {p} and give them pleasure without them knowing what's next.");
 D("{p}'yi yatağın kenarına getir, bacaklarını omuzlarına al ve seviş.","Pull {p} to the edge of the bed, put their legs over your shoulders and have sex.");
-D("{p}'ye kendi ellerini kullanarak tatmin olmasını izle, sonra devral.","Watch {p} pleasure themselves with their own hands, then take over.");
+D("{p}'nin kendini elleriyle tatmin etmesini izle, sonra işi sen devral.","Watch {p} pleasure themselves with their own hands, then take over.");
 D("{p}'nin üzerine tam uzan ve ikinizin de nefesini dinleyin.","Lie fully on {p} and listen to both your breathing.");
 D("{p}'ye 'bitirmek için ne istersin?' diye sor ve onu yap.","Ask {p} \"what do you need to finish?\" and do it.");
-D("{p}'ye yağ sür ve onu yavaşça kaydırarak okşa.","Oil {p} and caress them, gliding slowly.");
+D("{p}'nin tenine yağ sür ve ellerini kaydırarak onu yavaşça okşa.","Oil {p} and caress them, gliding slowly.");
 D("{p}'yi yan yatırıp arkandan sarılıp sevişin.","Lay {p} on their side and make love in spoon position.");
 D("{p}'nin bitirdiği anı sarılıp bekleyerek geçirin.","Hold {p} through the moment they finish.");
 D("{p} ile birlikte bitirmeyi hedefleyin ve sinyal verin.","Aim to finish together with {p} and signal each other.");
@@ -76,10 +76,10 @@ D("e>k|{p}'nin bitirdiğini hissedince onu bırakma, sarıl.","e>k|When you feel
 D("e>k|{p}'ye dilinle bitirmeden önce yavaşla ve ne istediğini sor.","e>k|Slow down before {p} finishes with your tongue and ask what she wants.");
 D("e>e|{p}'nin penisini ağzına al ve ona sakso çek.","e>e|Take {p}'s penis in your mouth and give him a blowjob.");
 D("e>e|{p}'yi arkadan sar ve elinle okşa.","e>e|Hold {p} from behind and stroke him with your hand.");
-D("e>e|{p}'ye birbirinizi elle ve ağızla tatmin edin.","e>e|Touch each other with your hands and mouths, with {p}.");
-D("e>e|{p}'ye 69'a geçin ve birlikte bitirin.","e>e|Get into a 69 with {p} and finish together.");
+D("e>e|{p} ile birbirinizi elle ve ağızla tatmin edin.","e>e|Touch each other with your hands and mouths, with {p}.");
+D("e>e|{p} ile 69'a geçin ve birlikte bitirin.","e>e|Get into a 69 with {p} and finish together.");
 D("k>k|{p}'nin bacak arasını yalarken parmaklarını içine sok.","k>k|Lick between {p}'s legs while sliding your fingers inside her.");
 D("k>k|{p}'nin göğüslerini öp ve parmaklarınla ona keyif ver.","k>k|Kiss {p}'s breasts and get her off with your fingers.");
-D("k>k|{p}'ye 69'a geçin ve birlikte bitirin.","k>k|Get into a 69 with {p} and finish together.");
+D("k>k|{p} ile 69'a geçin ve birlikte bitirin.","k>k|Get into a 69 with {p} and finish together.");
 D("k>k|{p}'nin üzerine uzan ve birbirinize sürtünerek bitirin.","k>k|Lie on {p} and grind against each other until you finish.");
 })();
