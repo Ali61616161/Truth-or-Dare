@@ -25,7 +25,7 @@ D(1,"{p}'ye evinin bir köşesini göster ve neden sevdiğini anlat.","Show {p} 
 D(1,"Kamerayı yüzüne yaklaştır ve fısıltıyla bir şey söyle.","Bring the camera close to your face and whisper something.");
 D(1,"{p} için 20 saniyelik bir dans yap.","Dance for {p} for 20 seconds.");
 D(1,"Kameraya kalp yap ve gözlerini kırp.","Make a heart toward the camera and wink.");
-D(1,"{p}'ye gününü, o varmış gibi anlat.","Tell {p} about your day as if they were right there.");
+D(1,"{p}'ye gününü, o da yanındaymış gibi anlat.","Tell {p} about your day as if they were right there.");
 D(1,"Bir şarkıyı {p}'ye söyle, hatalar serbest.","Sing a song to {p}; mistakes are fine.");
 D(1,"Saçını {p}'nin sevdiği gibi yap ve göster.","Style your hair the way {p} likes it and show them.");
 D(1,"Ekrana elini koy, {p} da koysun; bir dakika öyle kalın.","Put your hand on the screen and have {p} do the same; stay like that.");
@@ -40,7 +40,7 @@ D(1,"{p}'ye ellerini göster ve nasıl dokunmak istediğini anlat.","Show {p} yo
 D(1,"Gözlerini kapat, {p} sana ne yapacağını anlatsın.","Close your eyes while {p} describes what they'd do to you.");
 D(1,"e|{p}'ye gömleğinin düğmesini açıp bir an için tişört altını göster.","e|Undo a shirt button for {p} and let them see a glimpse.");
 D(1,"k|Saçını kaldır ve boynunu {p}'ye göster.","k|Lift your hair and show {p} your neck.");
-D(1,"e|{p}'ye kolunu kası gösterir gibi poz ver.","e|Flex your arm for {p}.");
+D(1,"e|Kolunu kasıp {p}'ye pazılarını göster.","e|Flex your arm for {p}.");
 D(1,"k|{p}'ye omzunu göster ve gülümse.","k|Show {p} your shoulder and smile.");
 
 /* ===== SEVİYE 2: ateşli, hafif soyunma ===== */
@@ -61,7 +61,7 @@ D(2,"Bir üst parçanı çıkar ve kameranın önünde yavaşça dön.","Take of
 D(2,"Sırtını kameraya dön, saçını kaldır ve yavaşça geri dön.","Turn your back to the camera, lift your hair and slowly turn back.");
 D(2,"Kameraya yaklaş ve dudaklarını yavaşça ısır.","Lean to the camera and slowly bite your lip.");
 D(2,"Elini boynundan göğsüne yavaşça kaydır (giyinik).","Slowly slide your hand from your neck down your chest (clothed).");
-D(2,"{p}'ye 1 dakikalık yavaş bir dans şovu yap.","Give {p} a slow dance show.");
+D(2,"{p} için 1 dakikalık yavaş bir dans şovu yap.","Give {p} a slow dance show.");
 D(2,"Yatağa uzan ve kamerayı yukarıdan tutarak {p}'ye bak.","Lie on the bed and look at {p} from above the camera.");
 D(2,"Bacaklarını kameraya göster ve ne giydiğini söyle.","Show your legs to the camera and say what you're wearing.");
 D(2,"{p}'ye ne yapmak istediğini fısıldayarak anlat.","Whisper to {p} what you want to do to them.");
@@ -74,7 +74,7 @@ D(2,"Kameraya iyice yaklaşıp ismini fısılda.","Get close to the camera and w
 D(2,"{p}'nin bir emrini yerine getir: üstünden bir şey çıkar ya da bir poz ver.","Follow one command from {p}: take something off or strike a pose.");
 D(2,"Birbirinizi izleyerek aynı anda bir parça çıkarın.","Take off one piece at the same time while watching each other.");
 D(2,"Kamerayı belinden yukarı çevir ve yavaşça poz ver.","Angle the camera at your waist and slowly pose.");
-D(2,"{p}'ye bir 'ensem' pozu ver: başını eğ, kamerayı arkaya al.","Give {p} a view of your nape: tilt your head, camera behind.");
+D(2,"Başını öne eğ, kamerayı arkana al ve {p}'ye enseni göster.","Give {p} a view of your nape: tilt your head, camera behind.");
 D(2,"Gözlerini {p}'ye dikip yavaşça bir yudum su iç.","Lock eyes with {p} and slowly take a sip of water.");
 D(2,"{p} bir hareket seçsin, sen de onu kamerada yap.","{p} picks a move and you do it on camera.");
 D(2,"e|Tişörtünü çıkar ve {p}'ye göster.","e|Take off your shirt and show {p}.");
@@ -85,7 +85,7 @@ D(2,"k|Sırtını kameraya dön ve fermuarını/düğmesini yavaşça aç.","k|T
 /* ===== SEVİYE 3: çılgın, iç çamaşırı ===== */
 T(3,"Bu aramada ne yapmamı istersin, açık söyle.","What do you want me to do on this call? Say it plainly.");
 T(3,"Beni ekranda görünce en çok ne düşünüyorsun?","What do you think most when you see me on screen?");
-T(3,"Yanımda olsan ilk nereme dokunurdun?","If you were with me, where would you touch me first?");
+T(3,"Yanımda olsan önce nereme dokunur, sonra nereye inerdin?","If you were with me, where would you touch me first, and where would you move to next?");
 T(3,"Beni izlemek seni ne kadar heyecanlandırıyor?","How much does watching me excite you?");
 T(3,"Bu gece uzaktan bana ne yaptırırdın?","What would you have me do from a distance tonight?");
 T(3,"Beni nasıl soymak isterdin, ekranda?","How would you undress me, on screen?");
@@ -132,7 +132,7 @@ T(4,"Kamerada en cesur şey ne yapmak isterdin?","What's the boldest thing you'd
 D(4,"Tamamen soyun ve kameraya yavaşça dön.","Undress completely and slowly turn toward the camera.");
 D(4,"{p} izlerken kendini yavaşça okşa, onun emirlerine uy.","Slowly touch yourself while {p} watches, following their orders.");
 D(4,"Birbirinizi izleyerek aynı anda kendinize dokunun.","Touch yourselves at the same time while watching each other.");
-D(4,"{p}'ye bu gece ona ne yapmak istediğini fısılda ve onu izle.","Whisper to {p} what you'd do to them tonight and watch them.");
+D(4,"{p}'ye bu gece ne yapmak istediğini fısılda ve tepkisini izle.","Whisper to {p} what you'd do to them tonight and watch them.");
 D(4,"Kamerada yatağa uzan, {p} ne yapacağını söylesin ve yap.","Lie on the bed on camera; {p} tells you what to do and you do it.");
 D(4,"Kendi vücudunu {p}'ye tamamen göster ve onun tepkisini dinle.","Show {p} your whole body and listen to their reaction.");
 D(4,"{p}'ye ne kadar hazır olduğunu göster ve söyle.","Show and tell {p} how ready you are.");
@@ -150,15 +150,15 @@ D(4,"Kendini duşta kameraya göster ve sabunlan.","Show yourself in the shower 
 D(4,"{p}'nin tüm komutlarını 3 dakika boyunca sorgusuz yap.","Follow all of {p}'s commands for 3 minutes without question.");
 D(4,"Kendi sesinle {p}'ye en çok sevdiği sesi çıkar.","Make the sound {p} loves most with your own voice.");
 D(4,"k>e|Göğüslerini kameraya göster ve {p}'nin tepkisini izle.","k>e|Show your breasts to the camera and watch {p}'s reaction.");
-D(4,"k>e|{p}'ye bacaklarını aç, kendine dokun ve gözlerini ayırma.","k>e|Spread your legs for {p}, touch yourself and keep eye contact.");
+D(4,"k>e|Bacaklarını aç, kendine dokun ve gözlerini {p}'den ayırma.","k>e|Spread your legs for {p}, touch yourself and keep eye contact.");
 D(4,"k>e|{p} penisini göstersin; sen ona ne yapmak istediğini anlat.","k>e|{p} shows you his penis; tell him what you want to do to him.");
 D(4,"k>e|Dizlerinin üstüne çök ve {p}'ye 'sana sakso çekmek istiyorum' de.","k>e|Kneel and tell {p} \"I want to give you a blowjob\".");
-D(4,"e>k|Kendine dokunurken {p}'ye ona ne yapacağını anlat.","e>k|Touch yourself while telling {p} what you'd do to her.");
+D(4,"e>k|Kendine dokunurken {p}'ye ne yapacağını anlat.","e>k|Touch yourself while telling {p} what you'd do to her.");
 D(4,"e>k|{p}'nin göğüslerini göstermesini iste ve ona ne yapacağını anlat.","e>k|Ask {p} to show her breasts and tell her what you'd do to her.");
 D(4,"e>k|Penisini kameraya göster ve {p}'nin onu nasıl istediğini sor.","e>k|Show your penis to the camera and ask {p} how she wants it.");
 D(4,"e>k|{p} kendine dokunurken sen ne yapacağını anlat.","e>k|While {p} touches herself, tell her what you'd do.");
 D(4,"e>e|Birbirinize çıplak vücudunuzu gösterin ve aynı anda kendinize dokunun.","e>e|Show each other your naked bodies and touch yourselves at the same time.");
-D(4,"e>e|{p}'ye ne yapacağını fısılda ve izle.","e>e|Whisper to {p} what you'd do to him and watch.");
+D(4,"e>e|{p}'ye ne yapacağını fısılda ve tepkisini izle.","e>e|Whisper to {p} what you'd do to him and watch.");
 D(4,"k>k|Kameraya bacaklarını aç ve {p}'ye ne istediğini söyle.","k>k|Spread your legs for the camera and tell {p} what you want.");
 D(4,"k>k|{p}'ye göğüslerini göster ve birbirinize emir verin.","k>k|Show {p} your breasts and give each other orders.");
 })();

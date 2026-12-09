@@ -61,7 +61,7 @@ cd(1,"{p}'nin yüzünü iki avucunla tut ve alnına öp.","Hold {p}'s face in bo
 cd(1,"{p}'ye kulağından 'bu akşam çok güzelsin' fısılda.","Whisper \"you look amazing tonight\" in {p}'s ear.");
 cd(1,"{p}'nin elinin üstüne bir öpücük bırak.","Leave a kiss on the back of {p}'s hand.");
 cd(1,"{p}'nin yanağını okşa ve sana nasıl baktığını söyle.","Stroke {p}'s cheek and tell them how they look to you.");
-cd(1,"{p}'ye ona hiç yapmadığın bir sarılma ile sarıl.","Give {p} a hug unlike any you've given before.");
+cd(1,"{p}'ye daha önce hiç sarılmadığın bir şekilde sarıl.","Give {p} a hug unlike any you've given before.");
 cd(1,"e|{p}'nin elini al, hafifçe kendine çek ve alnını öp.","e|Take {p}'s hand, pull them in gently and kiss their forehead.");
 cd(1,"k|{p}'nin gömleğini hafifçe düzelt ve yanağını öp.","k|Straighten {p}'s collar gently and kiss their cheek.");
 
@@ -165,7 +165,7 @@ cd(4,"{p}'nin ellerini bağla ve onu yavaş yavaş çıldırt; bitirmeyi sen bel
 cd(4,"Göz bağıyla sevişin: yalnızca dokunuşa odaklanın.","Make love blindfolded: focus only on touch.");
 cd(4,"Oyuncak ya da bir aksesuar kullanarak birbirinizi çıldırtın.","Use a toy or accessory to drive each other wild.");
 cd(4,"Seks sırasında birbirinize nasıl hissettiğinizi sesli söyleyin.","Say out loud how you feel to each other during sex.");
-cd(4,"{p}'nin bacaklarını omuzlarına al ve onu onu ağzınla mutlu et.","Take {p}'s legs over your shoulders and go down on them.");
+cd(4,"{p}'nin bacaklarını omuzlarına al ve onu ağzınla mutlu et.","Take {p}'s legs over your shoulders and go down on them.");
 cd(4,"k|{p}'nin üzerine otur ve yavaşça ritim tut.","k|Sit on {p} and set a slow rhythm.");
 cd(4,"{p}'ye arkadan sarıl ve sevişmeye başla; ellerin her yerinde olsun.","Hold {p} from behind and start making love, hands everywhere.");
 cd(4,"{p} istediği pozisyonu seçsin ve birlikte yapın.","{p} picks any position and you do it together.");
@@ -178,7 +178,7 @@ cd(4,"k>e|{p}'nin penisini kendi göğüslerine sürt ve ona ne istediğini söy
 cd(4,"k>e|{p}'nin üzerine otur, sırtını ona dön ve ritmi sen belirle.","k>e|Sit on {p} facing away and set the rhythm yourself.");
 cd(4,"k>e|{p}'nin üzerine ters uzan, 69'a geç ve penisini ağzına al.","k>e|Lie over {p} the other way round, get into a 69 and take his penis in your mouth.");
 cd(4,"k>e|{p}'nin penisini elinle okşa, sonra bitirmeden dur ve tekrar başla.","k>e|Stroke {p}'s penis with your hand, stop before the end, then start again.");
-cd(4,"k>e|Dizlerinin üstüne çök ve {p}'yi ağzınla ona keyif ver.","k>e|Kneel down and satisfy {p} with your mouth.");
+cd(4,"k>e|{p}'nin önünde dizlerinin üstüne çök ve ona ağzınla keyif ver.","k>e|Kneel down and satisfy {p} with your mouth.");
 cd(4,"e>k|{p}'nin bacak arasını dilinle yala, onun hızını takip et.","e>k|Lick between {p}'s legs, following her pace.");
 cd(4,"e>k|{p}'nin göğüslerini öp, emerek ve yalayarak onu çıldırt.","e>k|Kiss {p}'s breasts, pleasuring her by sucking and licking.");
 cd(4,"e>k|{p}'nin klitorisini parmaklarınla yavaşça uyar.","e>k|Slowly stimulate {p}'s clitoris with your fingers.");

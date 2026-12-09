@@ -27,13 +27,13 @@ D(1,"{p}'ye uyku öncesi bir sesli mesaj bırak.","Leave {p} a bedtime voice not
 D(2,"{p}'ye saçını okşarken çektiğin bir fotoğraf gönder.","Send {p} a photo stroking your hair.");
 D(2,"{p}'ye boynunu gösteren bir yakın çekim gönder.","Send {p} a close-up of your neck.");
 D(2,"{p}'ye bu gece ona ne giyeceğini yaz, ipucuyla.","Write {p} what you'll wear for them tonight, with a hint.");
-D(2,"{p}'ye ona nasıl sarılacağını anlatan bir ses kaydı bırak.","Leave {p} a voice note on how you'll hug them.");
+D(2,"{p}'ye nasıl sarılacağını anlatan bir ses kaydı bırak.","Leave {p} a voice note on how you'll hug them.");
 D(2,"{p}'ye ellerini kendi vücudunda gezdirdiğin bir fotoğraf gönder (giyinik).","Send {p} a photo of your hands on your body (clothed).");
 D(2,"{p}'ye dudağına dokunduğun parmağının fotoğrafını gönder.","Send {p} a photo of your finger touching your lip.");
 D(2,"{p}'ye yatakta çektiğin bir 'günaydın' fotoğrafı gönder.","Send {p} a \"good morning\" photo from bed.");
 D(2,"{p}'ye bir mesajda ona dokunmak istediğin 3 yeri yaz.","Write {p} three places you want to touch them in one message.");
 D(3,"{p}'ye iç çamaşırını ima eden bir 'ipucu' gönder (giyinik).","Send {p} a clothed hint of your underwear.");
-D(3,"{p}'ye ona yaklaşırken kendine dokunduğun bir ses kaydı gönder (giyinik).","Send {p} a voice note of you touching yourself as you picture them (clothed).");
+D(3,"{p}'ye yaklaşırken kendine dokunduğun bir ses kaydı gönder (giyinik).","Send {p} a voice note of you touching yourself as you picture them (clothed).");
 D(3,"{p}'ye sırtını ve omuzlarını gösteren bir fotoğraf gönder.","Send {p} a photo showing your back and shoulders.");
 D(3,"{p}'ye bu gece onu nasıl soyacağını 5 cümleyle yaz.","Write {p} in 5 sentences how you'll undress them tonight.");
 D(3,"{p}'ye yatağında dizlerini göğsüne çektiğin bir fotoğraf gönder (giyinik).","Send {p} a clothed photo in bed with knees to chest.");
@@ -47,8 +47,8 @@ D(4,"{p}'ye şu an ne kadar ıslak ya da sert olduğunu yaz.","Write {p} how wet
 D(4,"{p}'ye bu gece onunla sevişirken ne yapacağını 10 cümleyle anlat.","Describe to {p} in 10 sentences what you'll do while making love tonight.");
 D(4,"{p}'ye yataktan çıplak bir video gönder (yüzsüz, tek seferlik).","Send {p} a nude video from bed (no face, view-once).");
 D(4,"{p}'ye en çok hangi pozisyonu denemek istediğini sesli mesajla anlat.","Tell {p} by voice note which position you most want to try.");
-D(4,"{p}'ye ona hükmettiğin bir rol yapma senaryosunu yaz.","Write {p} a role-play scenario in which you dominate them.");
-D(4,"{p}'ye ona teslim olduğun bir rol yapma senaryosunu yaz.","Write {p} a role-play scenario in which you surrender to them.");
-D(4,"k>e|{p}'ye ona ne yapacağını fısıldayan bir ses kaydı gönder: 'penisini ...'","k>e|Send {p} a voice note whispering what you'll do to his penis.");
+D(4,"{p}'ye hükmettiğin bir rol yapma senaryosunu yaz.","Write {p} a role-play scenario in which you dominate them.");
+D(4,"{p}'ye teslim olduğun bir rol yapma senaryosunu yaz.","Write {p} a role-play scenario in which you surrender to them.");
+D(4,"k>e|{p}'ye ne yapacağını fısıldayan bir ses kaydı gönder: 'penisini ...'","k>e|Send {p} a voice note whispering what you'll do to his penis.");
 D(4,"e>k|{p}'ye onun bacaklarının arasında ne yapacağını sesli mesajla anlat.","e>k|Tell {p} by voice note what you'll do between her legs.");
 })();

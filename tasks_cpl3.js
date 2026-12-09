@@ -30,7 +30,7 @@ D("{p}'yi yatağa yatır ve boynundan göğsüne kadar öpücük bırak.","Lay {
 D("{p}'nin iç çamaşırının kenarını parmaklarınla gezdir.","Trace the edge of {p}'s underwear with your fingers.");
 D("{p}'nin pantolonunu yavaşça indir ve bacaklarını öp.","Slowly lower {p}'s pants and kiss their legs.");
 D("{p}'nin karnını ve belini öp, sonra daha aşağı in ve dur.","Kiss {p}'s stomach and waist, go lower, then stop.");
-D("{p}'ye üstüne uzan ve sürtünerek öpüş (kıyafetli).","Lie on {p} and grind while kissing (clothed).");
+D("{p}'nin üstüne uzan ve sürtünerek öpüşün (kıyafetler üstünüzde).","Lie on {p} and grind while kissing (clothed).");
 D("{p}'yi duvara yasla ve bir bacağını belinde tut.","Press {p} against the wall and hold one leg around your waist.");
 D("{p}'nin gözlerini bağla ve onu istediğin yerinden öp.","Blindfold {p} and kiss them wherever you like.");
 D("{p}'nin ellerini yatağa tut ve boynunu yavaşça öp.","Pin {p}'s hands to the bed and slowly kiss their neck.");
@@ -38,7 +38,7 @@ D("k|{p}'nin kucağında yavaşça hareket et ve onu öp.","k|Move slowly on {p}
 D("{p}'ye bacağını bacağına sürt ve fısılda.","Rub your leg against {p}'s and whisper.");
 D("{p}'nin tişörtünü çıkar ve omuzlarına öpücük bırak.","Take off {p}'s shirt and kiss their shoulders.");
 D("{p}'nin ellerini beline götür ve sıkıca tutmasını söyle.","Guide {p}'s hands to your waist and tell them to hold tight.");
-D("{p}'ye kendi üstünü çıkar ve ellerini oraya yönlendir.","Take off your own top and guide {p}'s hands there.");
+D("Kendi üstünü çıkar ve {p}'nin ellerini oraya yönlendir.","Take off your own top and guide {p}'s hands there.");
 D("{p}'yi yatakta yan yatır ve arkandan sarıl.","Lay {p} on their side and hold them from behind.");
 D("{p}'nin kalçasından tutup kendine çek ve öp.","Hold {p} by the hips, pull them in and kiss.");
 D("{p}'nin boynunu ısır (hafifçe) ve kulağına bir şey fısılda.","Gently bite {p}'s neck and whisper something in their ear.");
@@ -54,7 +54,7 @@ D("{p}'nin ellerini bağla ve ona ne yapacağını anlat.","Tie {p}'s hands and 
 D("{p}'nin sırtından başlayarak kalçasına kadar öp.","Kiss from {p}'s back down to their hips.");
 D("{p}'nin bacaklarının arasında dizüstü otur ve boynunu öp.","Kneel between {p}'s legs and kiss their neck.");
 D("{p}'nin iç çamaşırı üstünden dudaklarınla nefes ver.","Breathe on {p} with your lips over their underwear.");
-D("{p}'ye bir çikolata erit ve tenine sür, sonra öp.","Melt chocolate onto {p}'s skin and kiss it off.");
+D("Biraz çikolata erit, {p}'nin tenine sür ve öperek temizle.","Melt chocolate onto {p}'s skin and kiss it off.");
 D("{p}'nin tüm vücudunu üzerine alıp birbirinize yapışın.","Take {p}'s whole body against yours, pressed together.");
 D("{p}'nin kulak memesini emerek öp.","Kiss {p}'s earlobe, sucking gently.");
 D("{p}'yi yavaşça sırtüstü yatırıp bacaklarını omuzlarına al (kıyafetli).","Slowly lay {p} on their back and put their legs over your shoulders (clothed).");
@@ -64,7 +64,7 @@ D("{p}'ye iç çamaşırınla yavaşça yaklaş.","Approach {p} slowly in your u
 D("{p}'yi yatakta soyunurken izle.","Watch {p} undress on the bed.");
 D("k|{p}'nin üstüne otur ve kendini yavaşça ona bastır (kıyafetli).","k|Sit on top of {p} and slowly press yourself against them (clothed).");
 D("{p}'ye gözlerini kapat ve ne hissettiğini tarif etmesini iste, sen dokun.","Ask {p} to close their eyes and describe what they feel as you touch.");
-D("e|{p}'nin üzerine eğil ve göğüslerini kıyafetinin üstünden öp.","e|Lean over {p} and kiss their breasts through their clothes.");
+D("e>k|{p}'nin üzerine eğil ve göğüslerini kıyafetinin üstünden öp.","e>k|Lean over {p} and kiss her breasts through her clothes.");
 D("k|{p}'nin göğsüne ve karnına dudaklarınla in, iç çamaşırının kenarında dur.","k|Kiss down {p}'s chest and stomach, stopping at the edge of their underwear.");
 D("e|{p}'nin kalçasını sıkıca tut ve kendine bastır.","e|Grip {p}'s hips firmly and press them to you.");
 D("k|{p}'nin üzerinde yavaşça hareket ederek boynunu öp.","k|Move slowly on {p} while kissing their neck.");
