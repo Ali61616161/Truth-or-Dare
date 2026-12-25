@@ -172,7 +172,7 @@ const MAX_PASS=3;
 const KEY='tod_v3',LKEY='tod_lang';
 const STR={
  tr:{
-  title:'Doğruluk mu Cesaret mi',h1a:'Doğruluk',h1b:'mu',h1c:'Cesaret',h1d:' mi?',eyebrow:'Oyun',
+  title:'Doğruluk mu Cesaret mi',vtask:'Görevi küçült / aç',h1a:'Doğruluk',h1b:'mu',h1c:'Cesaret',h1d:' mi?',eyebrow:'Oyun',
   sub:'Bir mod seç ve başla.',
   friend:'Arkadaş',friendD:'Eğlenceli ve komik',
   couple:'Sevgili',coupleD:'Ateşli çift oyunu · 18+',
@@ -191,7 +191,7 @@ const STR={
   timer:'Sayaç',timeUp:'Süre doldu',noTask:'Bu kategoride görev bulunamadı',err:'Bir hata oluştu',levels:'Seviye',autoD:'Yavaş yavaş kızışır: her 3 turda bir seviye yükselir.',randomD:'Her görev rastgele bir seviyeden gelir.',video:'Görüntülü',videoD:'Uygulamanın içinde görüntülü',callW:'Görüntülü konuşma uygulamanın içinde, iki telefon arasında doğrudan yapılır ve hiçbir yerde kaydedilmez. Ekran kaydı ve ekran görüntüsü almayın.',msg:'Mesaj',msgD:'Uygulama içi sohbet ve foto görevleri',msgW:'Mesaj ve fotoğraflar uygulamanın içindeki sohbetten, iki telefon arasında doğrudan gider ve hiçbir sunucuda saklanmaz. Fotoğraflarda "tek seferlik" seçeneğini kullanın, ekran görüntüsü almayın.',howH:'Nasıl oynayacaksınız?',howSub:'Aynı telefondan ya da iki ayrı telefondan.',single:'Tek telefon',singleD:'Sırayla aynı ekrana bakın',two:'İki telefon',twoD:'Kodla eşleşin, herkes kendi telefonunda',yourInfo:'Senin bilgilerin',createRoom:'Oda kur',joinRoom:'Odaya katıl',codePh:'Oda kodu',or:'ya da',roomCode:'Oda kodu',waitPartner:'Partnerin katılması bekleniyor…',shareCode:'Kodu paylaş',cancel:'İptal',noRoom:'Böyle bir oda bulunamadı.',roomFull:'Oda dolu.',roomClosed:'Oda kapatıldı.',noNet:'Çevrimiçi eşleşme henüz kurulmadı (Firebase ayarı eksik).',netErr:'Bağlantı kurulamadı, internetini kontrol et.',waitTurn:'{n} sırada',waitPick:'{n} seçiyor…',waitDo:'{n} görevi yapıyor',verDiff:'Uygulama sürümleriniz farklı. İkiniz de sayfayı yenileyin.',leave:'Odadan çık',backRoom:'Odaya dön',codeErr:'Kod 5 karakter olmalı.',copied:'Kod kopyalandı',together:'Yan yana',togetherD:'Aynı yerde, tek telefon',remote:'Uzaktan',remoteD:'Görüntülü arama ya da mesajla',remoteH:'Nasıl oynamak istersiniz?',whereH:'Neredesiniz?',whereSub:'Birlikte mi, uzakta mısınız?',reconnect:'Bağlantı koptu, yeniden bağlanılıyor…',restart:'Yeniden başlat',noLoad:'Görevler yüklenemedi. Sayfayı yenile.',shower:'Duş',shWho:'Kim duşta?',shSub:'Duştaki kişiye ve diğerine göre ayrı görevler gelir. Duş bitince "Kimse"yi seç.',shBoth:'İkimiz de',shBothL:'İkiniz de duşta',shNone:'Kimse (duş bitti)',shIn:'{n} duşta',shTip:'Telefonu sudan uzak, seni görecek bir yere sabitle ve kaymamaya dikkat et.'
  },
  en:{
-  title:'Truth or Dare',h1a:'Truth',h1b:'or',h1c:'Dare',h1d:'?',eyebrow:'The game',
+  vtask:'Collapse / open task',title:'Truth or Dare',h1a:'Truth',h1b:'or',h1c:'Dare',h1d:'?',eyebrow:'The game',
   sub:'Pick a mode and start.',
   friend:'Friends',friendD:'Fun and playful',
   couple:'Couples',coupleD:'Steamy couple game · 18+',
@@ -361,8 +361,9 @@ function start(){
 
 /* ---------- Çevrimiçi eşleşme ---------- */
 function countAll(o){return Array.isArray(o)?o.length:(o&&typeof o==='object'?Object.values(o).reduce((a,x)=>a+countAll(x),0):0)}
-const SIG=()=>String(countAll(TASKS));
-function genCode(){const c='ABCDEFGHJKLMNPQRSTUVWXYZ23456789';let s='';for(let i=0;i<5;i++)s+=c[Math.floor(Math.random()*c.length)];return s}
+const VER=36;   // görev metni ya da bağlantı kuralı değişince artır: iki telefon aynı sürümde olmalı
+const SIG=()=>countAll(TASKS)+'.'+VER;
+function genCode(){const c='ABCDEFGHJKLMNPQRSTUVWXYZ23456789';return Array.from(crypto.getRandomValues(new Uint8Array(5)),x=>c[x%32]).join('')}   // tahmin edilemeyen kod
 function onlineSetup(m,keep){
  S.mode=m;
  const k=keep||{};
@@ -432,7 +433,7 @@ function leaveLocal(){
 function leaveRoom(){
  const code=NET.code;
  leaveLocal();
- if(code){try{RT.update(code,{closed:true})}catch(e){}}
+ if(code)RT.remove(code).catch(()=>{});   // oyun bitince isimler ve bağlantı bilgisi sunucuda kalmasın
  home();
 }
 function sanitizeRoom(d){
@@ -457,7 +458,8 @@ function sanitizeRoom(d){
 }
 function onRoom(raw){
  if(raw===undefined){reconnect();return}
- if(!raw){leaveLocal();alert(t('noRoom'));home();return}
+ if(!raw){const was=!!S._sig;leaveLocal();alert(t(was?'roomClosed':'noRoom'));home();return}
+ if(!S._sig&&typeof raw.ts==='number'&&Date.now()-raw.ts>24*3600e3){const c=NET.code;leaveLocal();RT.remove(c).catch(()=>{});alert(t('roomClosed'));home();return}   // unutulmuş eski oda silinir
  const d=sanitizeRoom(raw);
  if(!d||d.closed){const closed=!!(d&&d.closed);leaveLocal();alert(closed?t('roomClosed'):t('noRoom'));home();return}
  if(d.p1&&(d.mode==='call'||d.mode==='msg')&&window.RTC)RTC.sync(NET.code,NET.seat,raw,d.mode,[d.p0,d.p1]);   // uygulama içi görüntülü/sohbet
@@ -556,6 +558,7 @@ function taskText(tk){
 }
 function game(){
  S.view='game';
+ if(window.RTC&&RTC.gameChanged)RTC.gameChanged(S.turn+(S.task?'g':''));
  const o=cur(),c=duo(),mine=myTurn();
  const left=S.passes[curIdx()];
  const tLv=S.task?(S.taskSh?S.task.lv+1:S.task.lv):0;
@@ -568,7 +571,7 @@ function game(){
  const remote=S.mode==='call'||S.mode==='msg';
  const shLabel=!S.sh?t('shower'):(S.sh===3?t('shBothL'):t('shIn',{n:(S.players[S.sh===1?0:1]||{}).n||''}));
  const shBtn=remote&&S.players.length>1?`<button class="modebtn sh ${S.sh?'on':''}" onclick="showerSheet()">🚿 ${esc(shLabel)}</button>`:'';
- const lvrow=c?`<div class="lvrow"><div class="flames">${flames}</div><div class="lvbtns">${shBtn}<button class="modebtn" onclick="levelSheet()">${modeLabel}${IC.chev}</button></div></div>`:'';
+ const lvrow=c?`<div class="lvrow${S.task?' act':''}"><div class="flames">${flames}</div><div class="lvbtns">${shBtn}<button class="modebtn" onclick="levelSheet()">${modeLabel}${IC.chev}</button></div></div>`:'';
  const tk=S.task;
  let body;
  if(tk){
@@ -586,7 +589,7 @@ function game(){
   body=`<div class="card empty"><div class="eico">${c?IC.couple:IC.group}</div><div class="txt">${esc(t('waitPick',{n:o.n}))}</div></div>`;
  }
  render(`<div class="top"><button onclick="menu()">${IC.menu}</button><span class="pill">${t('round')} ${roundNo()}${S.online?' · '+esc(NET.code):''}</span></div>
- <div class="who"><div class="av ${o.g}">${esc(initial(o.n))}</div><div class="nm">${esc(o.n)}</div><div class="hearts">${hearts}</div></div>
+ <div class="who"><div class="av ${o.g}">${esc(initial(o.n))}</div><div class="nm">${esc(o.n)}</div><div class="hearts">${hearts}</div><button class="vtog" aria-label="${t('vtask')}" onclick="RTC.toggleTask()">${IC.chev}</button></div>
  ${lvrow}${body}<div class="spacer"></div>`);
  if(S.tmr&&S.tmr.k===S.turn)runTimer();
  saveGame();
