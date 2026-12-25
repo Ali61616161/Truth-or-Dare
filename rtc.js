@@ -35,9 +35,9 @@ const uid=()=>Math.random().toString(36).slice(2,10)+Date.now().toString(36);
 const fid=()=>(uid()+uid()).replace(/[^a-z0-9]/g,'').slice(0,16).padEnd(16,'0');
 const R=window.RTC={pc:null,dc:null,code:null,seat:0,mode:null,offerId:null,answeredId:null,hiSeen:null,local:null,msgs:[],unread:0,gen:0,
  incoming:{},status:'idle',partner:'',polite:false,makingOffer:false,front:true,camOn:false,micOn:true,videoOpen:false,chatOpen:false,mini:false,autoMini:false,miniPos:null,
- full:false,swap:false,corner:'br',peer:null,q:'uhd',mirror:false,fit:'cover',camId:null,micId:null,torch:false};
-try{const o=JSON.parse(localStorage.getItem('tod_vc')||'{}');if(o.v===2&&['uhd','max','hd','low'].includes(o.q))R.q=o.q;R.mirror=o.mirror===true;if(o.fit==='contain')R.fit='contain'}catch(e){}
-const saveVc=()=>{try{localStorage.setItem('tod_vc',JSON.stringify({v:2,q:R.q,mirror:R.mirror,fit:R.fit}))}catch(e){}};
+ full:false,swap:false,corner:'br',peer:null,q:'uhd',mirror:false,tpos:'t',fullPref:true,fit:'cover',camId:null,micId:null,torch:false};
+try{const o=JSON.parse(localStorage.getItem('tod_vc')||'{}');if(o.v===2&&['uhd','max','hd','low'].includes(o.q))R.q=o.q;R.mirror=o.mirror===true;R.fullPref=o.full!==false;if(o.tpos==='b')R.tpos='b';if(o.fit==='contain')R.fit='contain'}catch(e){}
+const saveVc=()=>{try{localStorage.setItem('tod_vc',JSON.stringify({v:2,q:R.q,mirror:R.mirror,full:R.fullPref,tpos:R.tpos,fit:R.fit}))}catch(e){}};
 /* Gönderilen görüntü (b = saniyede en fazla bit). Kamera, ağ ya da telefon yetişmezse tarayıcı kendiliğinden düşürür */
 const Q={uhd:{w:3840,h:2160,b:16e6},max:{w:1920,h:1080,b:8e6},hd:{w:1280,h:720,b:3e6},low:{w:640,h:360,b:5e5}};
 const gbh=q=>Q[q].b*3600/8/1e9;
@@ -155,6 +155,11 @@ function buildUI(){
  ${FULL}.vc-idle #vc .ctl{opacity:0;transform:translateY(16px);pointer-events:none}
  ${FULL}.vc-idle #vc[data-c=br] .pip,${FULL}.vc-idle #vc[data-c=bl] .pip{bottom:calc(var(--sb) + 16px)}
  ${FULL} #app,${FULL}.rtc-on #app{position:fixed;z-index:16;top:calc(env(safe-area-inset-top) + 8px);left:10px;right:10px;max-width:460px;min-height:0;max-height:42vh;overflow-y:auto;margin:0 auto;padding:9px 12px;border-radius:22px;background:rgba(20,13,15,.52);-webkit-backdrop-filter:blur(18px) saturate(1.3);backdrop-filter:blur(18px) saturate(1.3);border:1px solid rgba(255,255,255,.14);box-shadow:0 10px 30px rgba(0,0,0,.35);animation:vtin .3s cubic-bezier(.2,.8,.2,1)}
+ ${FULL}:not(.vt-scr) #app,${FULL} #app .who{touch-action:none}
+ ${FULL} #app::before{content:'';display:block;width:34px;height:4px;border-radius:9px;background:rgba(255,255,255,.35);margin:-2px auto 6px}
+ ${FULL}.vt-bot #app,${FULL}.vt-bot.rtc-on #app{top:auto;bottom:calc(env(safe-area-inset-bottom) + 72px)}
+ ${FULL}.vt-bot #vc[data-c=tr] .pip,${FULL}.vt-bot #vc[data-c=tl] .pip,${FULL}.vt-bot #vc .pst{top:calc(env(safe-area-inset-top) + 12px)}
+ ${FULL}.vt-bot #vc[data-c=br] .pip,${FULL}.vt-bot #vc[data-c=bl] .pip{bottom:calc(var(--sb) + var(--vth,110px) + 84px)}
  @keyframes vtin{from{opacity:.2;transform:translateY(-10px)}to{opacity:1;transform:none}}
  ${FULL} #app .top,${FULL} #app .spacer,${FULL} #app .flames,${FULL} #app .lvrow.act{display:none}
  ${FULL} #app .who{gap:9px;margin:0}
@@ -241,7 +246,8 @@ function buildUI(){
   ({mic:toggleMic,cam:toggleCam,flip:flipCam,end:endVideo,mini:()=>setMini(true),chat:()=>openChat(true),full:()=>setFull(!R.full),set:openSettings})[a]()});
  initDrag(vc);initPip(ui.rv);initPip(ui.lv);
  const app=document.getElementById('app');
- if(app&&window.ResizeObserver)new ResizeObserver(()=>{if(R.full&&!R.mini)document.body.style.setProperty('--vth',app.offsetHeight+'px')}).observe(app);
+ document.body.classList.toggle('vt-bot',R.tpos==='b');if(app)initTaskDrag(app);
+ if(app&&window.ResizeObserver)new ResizeObserver(()=>{if(!R.full||R.mini)return;document.body.style.setProperty('--vth',app.offsetHeight+'px');document.body.classList.toggle('vt-scr',app.scrollHeight>app.clientHeight+2)}).observe(app);
  document.addEventListener('fullscreenchange',()=>{if(!document.fullscreenElement&&R.fsApi){R.fsApi=false;setFull(false)}});
  chat.querySelector('[data-a=close]').onclick=()=>openChat(false);
  chat.querySelector('[data-a=send]').onclick=sendText;
@@ -276,11 +282,12 @@ function setMini(on,auto){
 }
 R.setMini=setMini;
 /* Tam ekran: görüntü bütün ekranı kaplar, oyun üstte küçük bir pencerede kalır */
-function setFull(on){
+function setFull(on,auto){
  if(R.full===on||(on&&!R.videoOpen))return;
+ if(!auto){R.fullPref=on;saveVc()}
  morph(()=>{R.full=on;document.body.classList.toggle('vc-full',on)});
  const de=document.documentElement,alone=navigator.standalone||matchMedia('(display-mode: standalone)').matches;
- if(on&&!alone&&de.requestFullscreen)de.requestFullscreen().then(()=>{if(R.full)R.fsApi=true;else document.exitFullscreen().catch(()=>{})}).catch(()=>{});
+ if(on&&!auto&&!alone&&de.requestFullscreen)de.requestFullscreen().then(()=>{if(R.full)R.fsApi=true;else document.exitFullscreen().catch(()=>{})}).catch(()=>{});
  else if(!on&&R.fsApi){R.fsApi=false;if(document.fullscreenElement)document.exitFullscreen().catch(()=>{})}
  window.scrollTo(0,0);wakeCtl();drawBar();
 }
@@ -295,6 +302,26 @@ function taskMin(on){
  const app=document.getElementById('app'),b=document.body;if(b.classList.contains('vt-min')===on)return;
  const h0=app.offsetHeight;b.classList.toggle('vt-min',on);const h1=app.offsetHeight;
  if(R.full&&!R.mini&&app.animate)app.animate([{height:h0+'px',overflow:'hidden'},{height:h1+'px',overflow:'hidden'}],{duration:260,easing:'cubic-bezier(.2,.8,.2,1)'});
+}
+/* Tam ekranda görev penceresi sürüklenerek ekranın üstüne ya da altına alınır */
+function initTaskDrag(app){
+ let d=null;
+ app.addEventListener('pointerdown',e=>{
+  if(!R.full||R.mini||!R.videoOpen||e.target.closest('button,select,input,[onclick]'))return;
+  if(document.body.classList.contains('vt-scr')&&!e.target.closest('.who'))return;   // uzun görev kaydırılabilsin
+  d={y:e.clientY,id:e.pointerId,moved:false};try{app.setPointerCapture(e.pointerId)}catch(x){}
+ });
+ app.addEventListener('pointermove',e=>{
+  if(!d||e.pointerId!==d.id)return;const dy=e.clientY-d.y;if(Math.abs(dy)>8)d.moved=true;if(d.moved)app.style.translate='0 '+dy+'px';
+ });
+ const up=e=>{
+  if(!d||e.pointerId!==d.id)return;const moved=d.moved;d=null;wakeCtl();if(!moved)return;
+  const a=app.getBoundingClientRect();
+  if(e.type==='pointerup'){R.tpos=a.top+a.height/2>innerHeight/2?'b':'t';saveVc()}
+  app.style.translate='';document.body.classList.toggle('vt-bot',R.tpos==='b');const b=app.getBoundingClientRect();
+  if(app.animate)app.animate([{translate:'0 '+(a.top-b.top)+'px'},{translate:'0 0'}],{duration:260,easing:'cubic-bezier(.2,.8,.2,1)'});
+ };
+ app.addEventListener('pointerup',up);app.addEventListener('pointercancel',up);
 }
 R.toggleTask=()=>taskMin(!document.body.classList.contains('vt-min'));
 R.gameChanged=k=>{if(k!==R._gk){R._gk=k;document.body.classList.remove('vt-min')}};   // yeni sıra ya da görev gelince pencere açılır
@@ -662,7 +689,7 @@ document.addEventListener('visibilitychange',()=>{if(document.visibilityState===
 function toggleVideo(){
  if(R.videoOpen&&R.mini){setMini(false);return}   // küçükken dokununca büyüt
  if(R.videoOpen){endVideo();window.scrollTo(0,0);return}   // panel kapanınca kamera ve mikrofon da kapanır
- R.videoOpen=true;document.body.classList.add('vc-on');placeMini();
+ R.videoOpen=true;document.body.classList.add('vc-on');placeMini();if(R.fullPref)setFull(true,true);   // görüntü büyük, görev küçük açılır
  if(!R.local)startCam();
  drawBar();window.scrollTo(0,0);
 }
