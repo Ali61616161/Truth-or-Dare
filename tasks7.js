@@ -29,7 +29,7 @@ cd(1,"{p}'nin ellerini avuçlarına al ve ısıt.","Take {p}'s hands in yours an
 cd(1,"{p}'ye hayalindeki ilk buluşmayı anlat.","Describe your dream first date to {p}.");
 cd(1,"{p}'nin kulağına tatlı bir şarkı fısılda.","Whisper a sweet song into {p}'s ear.");
 cd(1,"{p}'yi yavaşça kendine çek ve alnını alnına dayayıp bekle.","Slowly pull {p} in and rest your forehead on theirs.");
-cd(1,"{p}'ye birlikte bir selfie çek ve öperek poz ver.","Take a selfie with {p} and pose with a kiss.");
+cd(1,"{p} ile bir selfie çekin; tam çekerken onu yanağından öp.","Take a selfie with {p} and kiss their cheek right as you snap it.");
 cd(1,"{p}'nin saçına bir öpücük bırak.","Leave a kiss on {p}'s hair.");
 cd(1,"{p}'nin elini al ve parmak uçlarını öp.","Take {p}'s hand and kiss their fingertips.");
 cd(2,"{p}'nin omuz başını yavaşça öp ve boynuna doğru çık.","Slowly kiss {p}'s shoulder and move up to their neck.");
@@ -42,15 +42,15 @@ cd(2,"{p}'nin kulağına çok alçak bir sesle ne istediğini söyle.","Tell {p}
 cd(3,"{p}'nin üstündeki parçaları sırayla çıkar ve her seferinde öp.","Take off {p}'s clothes one by one and kiss with each.");
 cd(3,"{p}'nin bacaklarını açıp iç bacağını öp (kıyafetli).","Part {p}'s legs and kiss their inner thigh (clothed).");
 cd(3,"{p}'nin kalçasına ve belinin altına öpücükler bırak.","Leave kisses on {p}'s hips and lower back.");
-cd(3,"{p}'yi duvara yasla ve iç çamaşırı kenarını parmaklarınla ele.","Press {p} against the wall and trace their underwear line with your fingers.");
+cd(3,"{p}'yi duvara yasla ve parmaklarını iç çamaşırının kenarında gezdir.","Press {p} against the wall and trace their underwear line with your fingers.");
 cd(3,"{p}'nin göğsüne elini koy ve kalp atışını hissederek öp.","Put your hand on {p}'s chest, feel their heartbeat and kiss.");
 cd(3,"Kıyafetlerinizi çıkarıp yatakta uzanın ve birbirinizi okşayın.","Strip down, lie on the bed and caress each other.");
-cd(3,"{p}'nin ensesini öp ve eli bacak arasına doğru kaydır (kıyafetli).","Kiss {p}'s nape and slide your hand toward between their legs (clothed).");
+cd(3,"{p}'nin ensesini öp ve elini bacak arasına doğru kaydır (kıyafetli).","Kiss {p}'s nape and slide your hand toward between their legs (clothed).");
 ct(3,"Seni en çok neyim heyecanlandırıyor, açık söyle.","What excites you most about me? Say it openly.");
 ct(3,"Hangi dokunuş seni hemen ısıtır?","Which touch warms you up instantly?");
 ct(3,"Beni nasıl çağırsam sana çok yakışır?","What nickname would suit you when I call you?");
 ct(3,"Bu gece beni nasıl yakalamak istersin?","How do you want to catch me tonight?");
-cd(4,"{p}'nin vücudunun her yerini ağzınla dolaş ve en çok sevdiği yeri bul.","Roam all over {p}'s body with your mouth and find their favourite spot.");
+cd(4,"{p}'nin vücudunun her yerinde ağzınla dolaş ve en çok sevdiği yeri bul.","Roam all over {p}'s body with your mouth and find their favourite spot.");
 cd(4,"{p}'nin sırtına yat, ona dokun ve ne kadar istediğini hisset.","Lie against {p}'s back, touch them and feel how ready they are.");
 cd(4,"Birbirinize ne yapmak istediğinizi sırayla açıkça söyleyin ve yapın.","Take turns saying plainly what you want to do to each other, and do it.");
 cd(4,"{p}'nin üzerine çık ve onu bakışlarınla tutsak et.","Get on top of {p} and hold them captive with your gaze.");
@@ -71,7 +71,7 @@ cd(4,"Yatak başına yaslanıp {p}'yi üstüne al ve sevişin.","Lean against th
 cd(4,"{p}'nin üstüne yatıp ağır ağır hareket edin; kimse acele etmesin.","Lie over {p} and move slowly; nobody rushes.");
 cd(4,"Birbirinizin fantezisini sırayla uygulayın.","Take turns acting out each other's fantasy.");
 cd(4,"{p}'yi duşta duvara yasla ve seviş.","Press {p} against the shower wall and make love.");
-cd(4,"{p}'nin bir bacağını omzuna al ve yavaşça sevişmeye başla.","Take one of {p}'s legs over your shoulder and slowly begin to make love.");
+cd(4,"e|{p}'nin bir bacağını omzuna al ve yavaşça sevişmeye başla.","e|Take one of {p}'s legs over your shoulder and slowly begin to make love.");
 cd(4,"{p}'ye bu geceyi nasıl bitirmek istediğini söyle ve oraya birlikte gidin.","Tell {p} how you want this night to end, and head there together.");
 cd(4,"k>e|{p}'nin üstüne otur ve sırtını arkana yaslayarak yavaşça hareket et.","k>e|Sit on {p} and lean back, moving slowly.");
 cd(4,"k>e|{p}'nin penisini kendi bacaklarının arasına sürt ve ona fısılda.","k>e|Rub {p}'s penis between your thighs and whisper to them.");
@@ -82,7 +82,7 @@ cd(4,"k>e|{p}'nin üzerine uzan ve onu hem elinle hem ağzınla çıldırt.","k>
 ct(4,"Bu gece ne yapmak istersen ilk onu söyle.","Say first what you want to do tonight.");
 ct(4,"Yatakta en çok neyi denemekten çekiniyorsun?","What are you most shy about trying in bed?");
 ct(4,"Birlikte olurken en çok hangi sesi çıkarmak istersin?","What sound do you most want to make when we're together?");
-ct(4,"Beni en çok ne zaman çok istedin dediğin anı tarif et.","Describe the moment you wanted me most.");
+ct(4,"Beni en çok istediğin anı tarif et.","Describe the moment you wanted me most.");
 ct(4,"Beni ağzınla mı elinle mi çıldırtmak isterdin?","Would you rather drive me wild with your mouth or your hands?");
 ct(4,"En çok hangi pozisyonu denemek istersin?","Which position do you most want to try?");
 })();

@@ -18,7 +18,7 @@ D(4,"k!|Sadece {p}'nin seçtiği tek bir parçayı giy, geri kalan her şeyi ç�
 
 /* ===== Kıyafet sonrası devam görevleri ===== */
 D(3,"k*|O kıyafetle {p}'nin kucağına otur ve yavaşça dans et.","k*|In that outfit, sit on {p}'s lap and dance slowly.");
-D(3,"k*|O kıyafetle {p}'nin önünde yavaşça dön, eğil ve omzunun üstünden ona bak.","k*|In that outfit, turn slowly in front of {p}, bend over and look back at him over your shoulder.");
+D(3,"k*|O kıyafetle {p}'nin önünde yavaşça dön, eğil ve omzunun üstünden ona bak.","k*|In that outfit, turn slowly in front of {p}, bend over and look back over your shoulder.");
 D(3,"e>k*|{p}'nin giydiği kıyafetin üstünden tüm vücudunu ellerinle keşfet.","e>k*|Explore {p}'s whole body with your hands over the outfit she's wearing.");
 D(3,"e>k*|{p}'nin iç çamaşırının askısını dişlerinle indir ve omzunu öp.","e>k*|Pull down the strap of {p}'s lingerie with your teeth and kiss her shoulder.");
 D(3,"k>e*|O kıyafetle {p}'nin önünde diz çök ve pantolonunu yavaşça aç.","k>e*|In that outfit, kneel in front of {p} and slowly undo his pants.");
@@ -35,8 +35,8 @@ D(4,"e>k*|{p} o kıyafetle sana sakso çeksin; sen de saçlarını tut.","e>k*|H
 D(4,"e>k*|{p}'nin giydiği kıyafetin üzerine boşal.","e>k*|Come on the outfit {p} is wearing.");
 
 /* ===== Çılgın: parmak, el, iç çamaşırının içi ===== */
-T(3,"k|{p}'nin sana parmaklarıyla dokunmasını mı, diliyle dokunmasını mı daha çok seversin?","k|Do you prefer {p} touching you with his fingers or his tongue?");
-T(3,"e|{p}'nin sana eliyle mastürbasyon yapmasını mı, ağzıyla yapmasını mı istersin?","e|Would you rather {p} used her hand or her mouth on you?");
+T(3,"k|{p}'nin sana parmaklarıyla dokunmasını mı, diliyle dokunmasını mı daha çok seversin?","k|Do you prefer {p} touching you with fingers or tongue?");
+T(3,"e|{p}'nin sana eliyle mastürbasyon yapmasını mı, ağzıyla yapmasını mı istersin?","e|Would you rather {p} used a hand or a mouth on you?");
 T(3,"{p}'nin hangi iç çamaşırını üzerinde görmek seni çıldırtır?","Which underwear on {p} drives you crazy?");
 T(3,"Bu gece {p}'ye hangi kıyafeti giydirmek isterdin?","What outfit would you like {p} to wear tonight?");
 T(3,"Sence {p}'yi en çabuk ne ıslatır ya da sertleştirir?","What do you think gets {p} wet or hard fastest?");
@@ -70,7 +70,7 @@ T(4,"e>k|{p}'nin hangi iç çamaşırını giymesini istersin, tarif et.","e>k|D
 T(4,"k>e|{p} sana hangi kıyafeti giydirse onunla ona ne yapardın?","k>e|If {p} dressed you in any outfit, what would you do to him in it?");
 D(4,"k>e|{p}'ye sakso çek; bitirmesine az kala dur ve yeniden başla.","k>e|Give {p} a blowjob; stop just before he finishes and start again.");
 D(4,"k>e|{p} ağzına boşalana kadar ona sakso çek.","k>e|Blow {p} until he comes in your mouth.");
-D(4,"k>e|{p}'ye göğüslerinle titjob yap ve göğüslerine boşalmasını iste.","k>e|Give {p} a titjob and ask him to come on your breasts.");
+D(4,"k>e|{p}'nin penisini göğüslerinin arasına al ve göğüslerine boşalmasını iste.","k>e|Give {p} a titjob and ask him to come on your breasts.");
 D(4,"k>e|Eline yağ al ve {p} boşalana kadar ona mastürbasyon yap.","k>e|Oil your hand and jerk {p} off until he comes.");
 D(4,"k>e|{p}'nin önünde diz çök, onu ağzınla ıslat, sonra üstüne çık.","k>e|Kneel in front of {p}, get him wet with your mouth, then climb on top.");
 D(4,"k>e|{p}'nin üzerine çık, onu içine al ve o boşalana kadar durma.","k>e|Climb on top of {p}, take him inside you and don't stop until he comes.");
@@ -92,7 +92,7 @@ D(4,"{p} ile 69 yapın; ilk bitiren diğerinin bir isteğini yerine getirsin.","
 D(4,"{p} ile aynı anda birbirinize oral seks yapın ve ikiniz de bitirene kadar durmayın.","Go down on each other with {p} at the same time and don't stop until you both finish.");
 D(4,"{p}'yi bitirmenin eşiğine getir, dur, 10 saniye bekle ve yeniden başla (3 kez).","Bring {p} right to the edge, stop, wait 10 seconds and start again (3 times).");
 D(4,"{p}'nin seçtiği pozisyonda seks yapın ve pozisyonu 3 kez değiştirin.","Have sex in a position {p} picks and switch positions 3 times.");
-D(4,"{p}'yi ayna karşısında arkadan al; ikiniz de aynadan bakın.","Take {p} from behind in front of a mirror; both of you watch in the mirror.");
+D(4,"e|{p}'yi ayna karşısında arkadan al; ikiniz de aynadan bakın.","e|Take {p} from behind in front of a mirror; both of you watch in the mirror.");
 D(4,"Bir vibratör ya da oyuncakla {p}'yi orgazma ulaştır.","Use a vibrator or a toy to bring {p} to orgasm.");
 D(4,"e>e|{p}'ye sakso çek ve ağzına boşalmasına izin ver.","e>e|Blow {p} and let him come in your mouth.");
 D(4,"e>e|{p} ile birbirinize mastürbasyon yapın ve birlikte boşalın.","e>e|Jerk each other off with {p} and come together.");

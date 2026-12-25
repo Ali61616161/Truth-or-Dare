@@ -17,7 +17,7 @@ D(3,"e>k%|{p}'nin sutyenini arkadan aç ve askılarını omuzlarından yavaşça
 D(3,"k>e%|{p}'nin pantolonunu indir ve onu sadece iç çamaşırıyla bırak.","k>e%|Pull down {p}'s pants and leave him in just his underwear.");
 D(3,"e>k%|{p}'nin külotunu yavaşça indir ve iç bacaklarını öp.","e>k%|Slowly pull down {p}'s panties and kiss her inner thighs.");
 D(3,"k>e&|{p}'nin iç çamaşırını indir; ikiniz de çıplak kalınca kucağına otur ve ona sürtün.","k>e&|Pull down {p}'s underwear; once you're both naked, sit on his lap and grind against him.");
-D(3,"e>k&|Çıplak {p}'yi yatağa yatır ve tüm vücudunu parmak uçlarınla dolaş, en son bacak arasında dur.","e>k&|Lay naked {p} on the bed and trace her whole body with your fingertips, ending between her legs.");
+D(3,"e>k&|Çıplak {p}'yi yatağa yatır, tüm vücudunda parmak uçlarınla dolaş ve en son bacak arasında dur.","e>k&|Lay naked {p} on the bed and trace her whole body with your fingertips, ending between her legs.");
 
 /* ===== Sınırsız ===== */
 D(4,"k>e@|O kıyafetle {p}'ye sırtı dönük kucak dansı yap; şarkı bitince kıyafetini yavaşça kaldır.","k>e@|Give {p} a reverse lap dance in that outfit; when the song ends, slowly lift your clothes.");

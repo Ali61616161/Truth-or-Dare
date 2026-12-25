@@ -70,7 +70,7 @@ ft("Bir günlüğüne herkesin düşüncelerini okusan kimin düşüncesini mera
 ft("En sevdiğin yalanını söyle: küçük, zararsız bir yalan.","Tell us your favourite small, harmless lie.");
 ft("Hiç aşkı mesajla bitirdin mi?","Have you ever ended a relationship over text?");
 ft("En son hangi dedikoduyu yaydın?","What gossip did you last spread?");
-ft("Bu gruptaki biriyle 1 gün yer değiştirsen kimle ve neden?","Who here would you swap with for a day, and why?");
+ft("Bu gruptakilerden hangisinin hayatını bir haftalığına sen yönetmek isterdin?","Whose life in this group would you like to run for a week?");
 ft("Gizli bir hayranını fark ettiğin oldu mu?","Have you ever noticed a secret admirer?");
 ft("Hangi doğum günü hediyesi seni en çok hayal kırıklığına uğrattı?","Which birthday gift disappointed you most?");
 ft("Bir şeyi unutturmak için neler yaparsın?","What do you do to make yourself forget something?");
@@ -96,17 +96,17 @@ ct(1,"Beni gördüğünde yüzünde nasıl bir ifade olur?","What does your face
 ct(1,"Aramızdaki ilk 'özel' anı hatırlıyor musun?","Do you remember our first 'special' moment?");
 ct(1,"Beni nasıl şımartırdın, bir gün boyunca?","How would you spoil me for a whole day?");
 ct(1,"Hangi sözüm seni hep gülümsetir?","Which of my sayings always makes you smile?");
-ct(1,"Bana en çok ne zaman gurur duyuyorsun?","When are you proudest of me?");
+ct(1,"Benimle en çok ne zaman gurur duydun?","When are you proudest of me?");
 ct(1,"Birlikte yaşasak ilk neyi değiştirirdin?","If we lived together, what would you change first?");
 ct(1,"Beni en çok neyle tanımlarsın?","What do you define me by most?");
 cd(1,"{p}'ye 3 farklı şekilde 'seni seviyorum' de.","Say \"I love you\" to {p} in 3 different ways.");
 cd(1,"{p}'ye en sevdiği yemeği yaptığını hayal et ve anlat.","Imagine cooking {p}'s favourite meal and tell them about it.");
 cd(1,"{p}'nin elini al ve parmak uçlarına birer öpücük bırak.","Take {p}'s hand and leave a kiss on each fingertip.");
 cd(1,"{p}'ye ilk öpüştüğünüz anı fısılda.","Whisper the moment of your first kiss to {p}.");
-cd(1,"{p}'nin kulağına bir şarkı mırıldan.","Hum a song into {p}'s ear.");
+cd(1,"{p}'nin kulağına ikinizin şarkısını fısıltıyla söyle.","Sing your song softly into {p}'s ear.");
 cd(1,"{p}'nin yanağına ve alnına bir öpücük bırak, sonra dudaklarına.","Kiss {p}'s cheek and forehead, then their lips.");
 ct(2,"Seni en çok hangi dokunuşum açar?","Which of my touches turns you on most?");
-ct(2,"Beni nasıl kendine çekersin, kıyafet seçerken?","How do you draw me in with what you choose to wear?");
+ct(2,"Beni kendine çekmek için ne giyersin?","What would you wear to draw me in?");
 ct(2,"Birlikte en çok neyi tekrar yaşamak istersin?","What would you most like to relive together?");
 ct(2,"Beni ilk öptüğünde ne hissettin, dürüst ol.","What did you feel when you first kissed me? Be honest.");
 ct(2,"Gizlice yapmak istediğin bir şey var mı?","Is there something you secretly want to do?");
@@ -125,7 +125,7 @@ cd(3,"{p}'yi yatağa yatır, tüm vücuduna öpücük bırak ve en çok nerede t
 cd(3,"{p}'nin gömleğini aç ve göğsüne yavaşça öpücük bırak.","Open {p}'s shirt and slowly kiss their chest.");
 cd(3,"{p}'nin üzerine yat ve dudaklarını yavaşça öp.","Lie on {p} and kiss their lips slowly.");
 cd(3,"{p}'nin bacaklarını yavaşça okşa ve kulağına fısılda.","Slowly stroke {p}'s legs and whisper in their ear.");
-cd(3,"{p}'nin gözlerini bağla ve tenini parmak uçlarınla dolaş.","Blindfold {p} and roam with your fingertips.");
+cd(3,"{p}'nin gözlerini bağla ve teninde parmak uçlarınla dolaş.","Blindfold {p} and roam with your fingertips.");
 ct(4,"Bu gece tam olarak ne istersin?","What exactly do you want tonight?");
 ct(4,"Seni en çok neyim çıldırtıyor, açıkça söyle.","What of mine drives you wild? Say it plainly.");
 ct(4,"Yatakta en çok neyi denemek istersin?","What do you most want to try in bed?");

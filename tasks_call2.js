@@ -85,7 +85,7 @@ D(2,"{p}'ye boynunu eğ ve yavaşça dudaklarını göster.","Tilt your neck and
 D(2,"Bir şarkı aç ve {p} için sadece omuzlarınla dans et.","Dance with only your shoulders to a song for {p}.");
 D(2,"{p}'ye bacaklarını kameraya doğru uzat ve ne giydiğini söyle.","Stretch your legs toward the camera for {p} and say what you're wearing.");
 D(2,"Yataktan yeni kalkmış gibi {p}'ye uykulu bir poz ver.","Get up from bed and pose sleepy for {p}.");
-D(2,"{p}'ye bir elinle saçını tutarak kameraya bak.","Look into the camera for {p}, holding your hair with one hand.");
+D(2,"Bir elinle saçını tut ve kameradan {p}'ye bak.","Look into the camera for {p}, holding your hair with one hand.");
 D(2,"Gözlerini kapat ve {p}'yi düşünerek dudaklarını yavaşça yala.","Close your eyes and lick your lips for {p}.");
 D(2,"{p}'ye bakarak kemerini ya da saatini çıkar ve yavaşça yanına bırak.","Take off your belt or watch and slowly set it aside for {p}.");
 D(2,"Kameraya yaklaş ve {p}'nin kulağına nefes veriyormuş gibi yavaşça nefes al.","Lean to the camera for {p}, imitating a breath in their ear.");

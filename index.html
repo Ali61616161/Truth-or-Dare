@@ -31,6 +31,7 @@ svg{display:block;fill:currentColor}
 h1{font-family:var(--serif);font-size:46px;line-height:1.02;margin:0 0 8px;font-weight:700;letter-spacing:-1px;text-align:center}
 h1 em{color:var(--acc);font-style:italic}
 h2{font-family:var(--serif);font-size:30px;margin:10px 0 4px;font-weight:700;letter-spacing:-.5px;text-align:center}
+.eyebrow{color:var(--mut);font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:700;text-align:center;margin-bottom:6px}
 .sub{color:var(--mut);margin:0 0 20px;font-size:15px;line-height:1.5;text-align:center}
 .btn{border:1px solid var(--line);border-radius:18px;padding:17px 18px;font-size:17px;font-weight:600;color:var(--txt);background:var(--surf);width:100%;font-family:inherit;transition:transform .1s;display:flex;align-items:center;justify-content:center;gap:10px}
 .btn svg{width:20px;height:20px}
@@ -161,6 +162,7 @@ body.flash::after{content:"";position:fixed;inset:0;background:var(--acc);pointe
 <script src="tasks_remote2.js"></script>
 <script src="tasks_shower.js"></script>
 <script src="tasks_shower2.js"></script>
+<script src="tasks_new.js"></script>
 <script src="firebase-config.js"></script>
 <script src="online.js"></script>
 <script src="rtc.js"></script>
@@ -254,6 +256,10 @@ const IC={
 const HERO='<svg viewBox="0 0 200 200"><defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e8a05a"/><stop offset="1" stop-color="#e5484d"/></linearGradient></defs><circle cx="78" cy="100" r="58" fill="none" stroke="#d9a566" stroke-width="5" opacity=".9"/><circle cx="122" cy="100" r="58" fill="none" stroke="#e5484d" stroke-width="5" opacity=".9"/><path d="M100 56c2.6 11 16 17 16 31.5a16 16 0 0 1-32 0c0-6 3-10 7-13.5.6 5.5 3 8.5 6.5 9.5-1.5-10-1.5-17 2.5-27.5z" fill="url(#g1)"/></svg>';
 const duo=()=>S.mode!=='friend';
 const lvAttr=l=>{document.body.setAttribute('data-lv',l||1)};
+/* Türkçe'ye uygun baş harf ve karşılaştırma: ilker → İ; emoji bölünmez */
+const initial=n=>([...String(n)][0]||'').toLocaleUpperCase(LANG==='en'?'en':'tr');
+const nameKey=n=>String(n).toLocaleLowerCase('tr');
+const closeSheets=()=>document.querySelectorAll('.modal').forEach(m=>m.remove());
 const MOCK=/[?&]mock\b/.test(location.search);
 const ST=MOCK?sessionStorage:localStorage;
 const ROOMKEY='tod_room';
@@ -277,6 +283,7 @@ function restoreGame(){
 function savedRoom(){try{return JSON.parse(ST.getItem(ROOMKEY)||'null')}catch(e){return null}}
 
 function home(){
+ closeSheets();
  S.task=null;S.view='home';lvAttr(1);
  const standalone=window.navigator.standalone||matchMedia('(display-mode: standalone)').matches;
  const ios=/iPhone|iPad|iPod/.test(navigator.userAgent);
@@ -296,13 +303,12 @@ function home(){
  <button class="btn ghost" onclick="resetHist()">${t('reset')}</button>`);
 }
 function resetHist(){if(confirm(t('resetQ'))){S.hist={};persist();alert(t('resetOk'))}}
+/* Sevgili modu (yan yana, görüntülü, mesaj, duş) yalnızca bu 18+ onayından sonra açılır */
 function pickMode(m){
  if(m==='friend'){setMode('friend');return}
- const extra=m==='call'?'<br><br>'+t('callW'):m==='msg'?'<br><br>'+t('msgW'):'';
- const next=m==='couple'?`coupleWhere()`:`playHow('${m}')`;
  render(`<div class="spacer"></div><div class="eyebrow">18+</div><h2>${t('adultH')}</h2>
- <div class="warn">${t('adultW',{n:MAX_PASS})}${extra}</div>
- <div class="stack"><button class="btn main" onclick="${next}">${t('adultOk')}</button>
+ <div class="warn">${t('adultW',{n:MAX_PASS})}</div>
+ <div class="stack"><button class="btn main" onclick="coupleWhere()">${t('adultOk')}</button>
  <button class="btn ghost" onclick="home()">${t('back')}</button></div><div class="spacer"></div>`);
 }
 function coupleWhere(){
@@ -327,7 +333,7 @@ function setup(keep){
  const c=duo();
  const full=c&&S.players.length>=2;
  const ready=S.players.length>=2;
- const list=S.players.map((p,i)=>`<div class="player"><div class="av ${p.g}">${esc(p.n[0].toUpperCase())}</div><span class="n">${esc(p.n)} <small style="color:var(--mut)">· ${p.g==='e'?t('male'):t('female')}</small></span><button aria-label="x" onclick="rmPlayer(${i})">✕</button></div>`).join('');
+ const list=S.players.map((p,i)=>`<div class="player"><div class="av ${p.g}">${esc(initial(p.n))}</div><span class="n">${esc(p.n)} <small style="color:var(--mut)">· ${p.g==='e'?t('male'):t('female')}</small></span><button aria-label="x" onclick="rmPlayer(${i})">✕</button></div>`).join('');
  render(`<div class="top"><button onclick="home()">${IC.back}${t('back')}</button><span class="pill">${modeName(S.mode)}</span></div>
  <h2>${c?t('coupleInfo'):t('players')}</h2>
  <p class="sub">${c?t('coupleSub'):t('friendSub')}</p>
@@ -344,13 +350,13 @@ function addPlayer(){
  const n=(document.getElementById('nm').value||'').trim();
  if(!n){alert(t('needName'));return}
  if(!S.tmpG){alert(t('needGender'));return}
- if(S.players.some(p=>p.n.toLowerCase()===n.toLowerCase())){alert(t('dupName'));return}
+ if(S.players.some(p=>nameKey(p.n)===nameKey(n))){alert(t('dupName'));return}
  S.players.push({n,g:S.tmpG});S.tmpG=null;setup();
 }
-function rmPlayer(i){S.players.splice(i,1);setup()}
+function rmPlayer(i){const v=(document.getElementById('nm')||{}).value||'';S.players.splice(i,1);setup(v)}
 function start(){
  if(S.players.length<2){alert(t('needTwo'));return}
- S.turn=0;S.lvMode='auto';S.task=null;S.tmr=null;S.outfit=false;S.lastDress=null;S.lastStrip=null;S.lastSpice=null;S.lastFeat=null;S.featUsed=[];S.stage=0;S.passes=S.players.map(()=>MAX_PASS);persist();game();
+ S.turn=0;S.sh=0;S.taskSh=false;S.lvMode='auto';S.task=null;S.tmr=null;S.outfit=false;S.lastDress=null;S.lastStrip=null;S.lastSpice=null;S.lastFeat=null;S.featUsed=[];S.stage=0;S.passes=S.players.map(()=>MAX_PASS);persist();game();
 }
 
 /* ---------- Çevrimiçi eşleşme ---------- */
@@ -367,7 +373,8 @@ function onlineSetup(m,keep){
  <button class="btn main" onclick="createRoom()">${t('createRoom')}</button>
  <div class="div">${t('or')}</div>
  <input id="cd" type="text" maxlength="5" placeholder="${t('codePh')}" autocomplete="off" autocapitalize="characters" style="text-align:center;letter-spacing:.3em;text-transform:uppercase">
- <button class="btn gold" style="margin-top:12px" onclick="joinRoomUi()">${t('joinRoom')}</button>`);
+ <button class="btn gold" style="margin-top:12px" onclick="joinRoomUi()">${t('joinRoom')}</button>
+ <p class="tip">${t(m==='call'?'callW':'msgW')}</p>`);
  if(k.n)document.getElementById('nm').value=k.n;if(k.c)document.getElementById('cd').value=k.c;
 }
 function setOG(m,g){const n=(document.getElementById('nm')||{}).value||'',c=(document.getElementById('cd')||{}).value||'';S.tmpG=g;onlineSetup(m,{n,c})}
@@ -383,7 +390,8 @@ function netGuard(){
 }
 async function createRoom(){
  const me=readMe();if(!me||!netGuard())return;
- const code=genCode();
+ let code=genCode();
+ try{for(let k=0;k<5&&await RT.exists(code);k++)code=genCode()}catch(e){alert(t('netErr'));return}
  const data={mode:S.mode,v:SIG(),ts:Date.now(),p0:me,turn:0,lv:'auto',pa:MAX_PASS,pb:MAX_PASS,closed:false};
  try{await RT.create(code,data)}catch(e){alert(t('netErr'));return}
  enterRoom(code,0);
@@ -411,7 +419,7 @@ function reconnect(){
  const c=NET.code,s=NET.seat;if(!c)return;
  if(window.RTC)RTC.stop();
  if(NET.unsub){NET.unsub();NET.unsub=null}
- S.view='reconnect';
+ S.view='reconnect';closeSheets();
  render(`<div class="spacer"></div><p class="hint">${t('reconnect')}</p><button class="btn ghost" onclick="leaveToHome()">${t('home')}</button><div class="spacer"></div>`);
  setTimeout(()=>{if(NET.code===c&&!NET.unsub&&S.online)enterRoom(c,s)},3000);
 }
@@ -467,6 +475,7 @@ function onRoom(raw){
  game();
 }
 function waitScreen(){
+ closeSheets();
  S.view='wait';lvAttr(1);
  render(`<div class="top"><button onclick="leaveRoom()">${IC.back}${t('cancel')}</button><span class="pill">${modeName(S.mode)}</span></div>
  <div class="spacer"></div>
@@ -523,12 +532,15 @@ const VERBAL=/fısılda|söyle|\byaz\b|yaz[:,.]|anlat|sesli mesaj|ses kaydı|\bs
 const stripTag=s=>String(s).replace(TAGRE,'');
 const SHRE=/^([SPBA])([ek])?(?:>([ek]))?\|/;
 function shArr(src,kind,h){const b=src&&src.shower;if(!b)return null;return kind==='truth'?b.truth[h]:((b[S.mode]||{}).dare||{})[h]}
-function rawText(kind,lv,i,sh){
- if(sh){const tr=shArr(TASKS,kind,lv);if(!tr||tr[i]==null)return '';const en=(LANG==='en'&&typeof TASKS_EN!=='undefined')?shArr(TASKS_EN,kind,lv):null;return String((en&&en[i])?en[i]:tr[i]).replace(SHRE,'')}
+function rawText(kind,lv,i,sh,lang){
+ const L=lang||LANG;
+ if(sh){const tr=shArr(TASKS,kind,lv);if(!tr||tr[i]==null)return '';const en=(L==='en'&&typeof TASKS_EN!=='undefined')?shArr(TASKS_EN,kind,lv):null;return String((en&&en[i])?en[i]:tr[i]).replace(SHRE,'')}
  const tr=srcArr(TASKS,kind,lv);if(!tr||tr[i]==null)return '';
- const en=(LANG==='en'&&typeof TASKS_EN!=='undefined')?srcArr(TASKS_EN,kind,lv):null;
+ const en=(L==='en'&&typeof TASKS_EN!=='undefined')?srcArr(TASKS_EN,kind,lv):null;
  return stripTag((en&&en[i])?en[i]:tr[i]);
 }
+/* Sayaç yalnızca cesarette çıkar; süre iki dilde aynı olsun diye hep Türkçe metinden okunur */
+const secsOf=(kind,lv,i,sh)=>kind==='dare'?timeOf(rawText(kind,lv,i,sh,'tr')):0;
 /* Türkçe ek uyumu: {p}'ye → Ali'ye, Mehmet'e, Burak'a; {p}'nin → Ayşe'nin, Burak'ın; {p}'den → Mehmet'ten */
 function trEk(n,suf){
  const w=n.toLocaleLowerCase('tr'),vs=w.match(/[aeıioöuü]/g);if(!vs)return suf;
@@ -540,7 +552,7 @@ function taskText(tk){
  const o=cur(),pl=S.players[tk.pi!=null?tk.pi:0]||o;
  let s=rawText(tk.kind,tk.lv,tk.i,S.taskSh);
  if(LANG!=='en')s=s.replace(/\{([po])\}'(nin|ye|yi|den|de|yle)(?![a-zçğıöşü])/g,(m,k,suf)=>{const n=(k==='p'?pl:o).n;return n+"'"+trEk(n,suf)});
- return s.replace(/\{p\}/g,pl.n).replace(/\{o\}/g,o.n);
+ return s.replace(/\{([po])\}/g,(m,k)=>(k==='p'?pl:o).n);
 }
 function game(){
  S.view='game';
@@ -561,7 +573,7 @@ function game(){
  let body;
  if(tk){
   const text=taskText(tk);
-  const secs=timeOf(text),tmrOn=!!(S.tmr&&S.tmr.k===S.turn);
+  const secs=secsOf(tk.kind,tk.lv,tk.i,S.taskSh),tmrOn=!!(S.tmr&&S.tmr.k===S.turn);
   const k=tk.kind==='truth';
   body=`<div class="card ${tk.kind}"><div class="wm">${k?IC.chat:IC.bolt}</div><div class="kind">${k?IC.chat:IC.bolt}${k?t('TRUTH'):t('DARE')}</div><div class="txt">${esc(text)}</div></div>
   ${tmrOn?`<div class="timer" id="tm"></div>`:(secs&&mine?`<div class="timer" id="tm"><button onclick="startTimer(${secs})">${t('timer')} · ${fmt(secs)}</button></div>`:'')}
@@ -574,7 +586,7 @@ function game(){
   body=`<div class="card empty"><div class="eico">${c?IC.couple:IC.group}</div><div class="txt">${esc(t('waitPick',{n:o.n}))}</div></div>`;
  }
  render(`<div class="top"><button onclick="menu()">${IC.menu}</button><span class="pill">${t('round')} ${roundNo()}${S.online?' · '+esc(NET.code):''}</span></div>
- <div class="who"><div class="av ${o.g}">${esc(o.n[0].toUpperCase())}</div><div class="nm">${esc(o.n)}</div><div class="hearts">${hearts}</div></div>
+ <div class="who"><div class="av ${o.g}">${esc(initial(o.n))}</div><div class="nm">${esc(o.n)}</div><div class="hearts">${hearts}</div></div>
  ${lvrow}${body}<div class="spacer"></div>`);
  if(S.tmr&&S.tmr.k===S.turn)runTimer();
  saveGame();
@@ -614,6 +626,8 @@ function menu(){
  m.querySelector('#mm3').onclick=()=>{close();clearGame();if(S.online){if(window.RTC)RTC.stop();if(NET.unsub){NET.unsub();NET.unsub=null}S.online=false}home()};
 }
 function setLv(v){commit({lvMode:(v==='auto'||v==='random')?v:Number(v)})}
+/* Gece senaryosu kadın+erkek çiftler için yazılı; diğer çiftlerde etiketli görevler aralıklı ve serbest gelir */
+const hasStory=()=>S.players.some(p=>p.g==='k')&&S.players.some(p=>p.g==='e');
 function poolFor(kind,o,lv,setupOnly){
  const tr=srcArr(TASKS,kind,lv);
  if(!Array.isArray(tr)||!tr.length)return [];
@@ -624,7 +638,7 @@ function poolFor(kind,o,lv,setupOnly){
   const g=m&&m[1],pg=m&&m[2],flag=(m&&m[3])||'';
   if(g&&g!==o.g)return;
   if(pg&&(!par||par.g!==pg))return;
-  const st=S.stage||0,story=duo()&&lv>=3;
+  const st=S.stage||0,story=duo()&&lv>=3&&hasStory();
   if(typeof setupOnly==='string'&&setupOnly.startsWith('st')){if(flag!==STAGEFLAG[setupOnly.slice(2)])return}
   else if(setupOnly){if(flag!=='!')return}
   else{
@@ -637,19 +651,19 @@ function poolFor(kind,o,lv,setupOnly){
    if(flag==='^'&&story&&st===1)return;                                // kıyafet aşamasında serpiştirme yok
    if(flag==='^'&&!(S.lastSpice==null||S.turn-S.lastSpice>=5))return;  // foto / kucak dansı arasında en az 5 tur
   }
-  out.push({id:stripTag(s),i,timed:!!timeOf(rawText(kind,lv,i)),star:flag==='*',flag,verbal:VERBAL.test(s)});
+  out.push({id:stripTag(s),i,timed:!!secsOf(kind,lv,i),star:flag==='*',flag,verbal:VERBAL.test(s)});
  });
  return out;
 }
 function showerPick(kind){
  const a=curIdx(),me=(S.sh>>a)&1,pa=(S.sh>>(1-a))&1;if(!me&&!pa)return false;
  const role=me&&pa?'B':me?'S':'P',o=cur(),par=S.players[1-a],lv=effLevel(),r=Math.random();
- const order=lv<=2?(r<0.6?[2,1,3]:[1,2,3]):lv===3?(r<0.5?[2,3,1]:[3,2,1]):(r<0.85?[3,2,1]:[2,3,1]);
+ const order=lv===1?[1]:lv===2?(r<0.6?[2,1]:[1,2]):lv===3?(r<0.5?[2,3,1]:[3,2,1]):(r<0.85?[3,2,1]:[2,3,1]);
  const pool=h=>(shArr(TASKS,kind,h)||[]).map((s,i)=>({s,i})).filter(({s})=>{const m=SHRE.exec(s);return !!m&&(m[1]===role||(m[1]==='A'&&me))&&(!m[2]||m[2]===o.g)&&(!m[3]||m[3]===par.g)});
  const hk=h=>['sh',S.mode,kind,h].join('.');
  let pickH=null,avail=[];
  for(const h of order){const u=S.hist[hk(h)]||[];const av=pool(h).filter(y=>!u.includes(stripSh(y.s)));if(av.length){pickH=h;avail=av;break}}
- if(pickH==null){for(const h of order){const p=pool(h);if(p.length){S.hist[hk(h)]=[];pickH=h;avail=p;break}}}
+ if(pickH==null){for(const h of order){const p=pool(h);if(p.length){const u=S.hist[hk(h)]||[],lastId=u[u.length-1],q=p.filter(y=>stripSh(y.s)!==lastId);S.hist[hk(h)]=u.filter(id=>!p.some(y=>stripSh(y.s)===id));pickH=h;avail=q.length?q:p;break}}}
  if(pickH==null)return false;
  let cand=avail;
  if(kind==='dare'){const vis=cand.filter(y=>!VERBAL.test(y.s));if(vis.length&&Math.random()<0.8)cand=vis}
@@ -692,7 +706,7 @@ function pick(kind){
  if(!base.length){alert(t('noTask'));return}
  let used=S.hist[keyOf(lv)]=S.hist[keyOf(lv)]||[];
  let avail=base.filter(x=>!used.includes(x.id)),useLv=lv;
- if(!avail.length&&duo()){
+ if(!avail.length&&duo()&&typeof S.lvMode!=='number'){   // sabit seviyede başka seviyeye geçilmez, havuz baştan başlar
   for(const l of [lv+1,lv-1,lv+2,lv-2,lv+3,lv-3]){
    if(l<1||l>4)continue;
    const u2=S.hist[keyOf(l)]=S.hist[keyOf(l)]||[];
@@ -700,7 +714,7 @@ function pick(kind){
    if(a2.length){avail=a2;useLv=l;break}
   }
  }
- if(!avail.length){S.hist[keyOf(lv)]=[];avail=base;useLv=lv}
+ if(!avail.length){const lastId=used[used.length-1];S.hist[keyOf(lv)]=used.filter(id=>!base.some(x=>x.id===id));avail=base.filter(x=>x.id!==lastId);if(!avail.length)avail=base;useLv=lv}
  let cand=avail;
  // kıyafet giyildiyse, o kıyafetle yapılan görevler sık gelsin
  const stars=avail.filter(y=>y.star),dress=avail.filter(y=>y.flag==='!'),strip=avail.filter(y=>y.flag==='~'),spice=avail.filter(y=>y.flag==='^');
@@ -740,7 +754,7 @@ function startTimer(sec){
  audioPrime();vib(20);
  const tm={d:sec,at:NOW(),k:S.turn};
  S.tmr=tm;
- if(S.online)commit({tmr:tm});
+ if(S.online)commit({tmr:tm});else saveGame();
  runTimer();
 }
 function runTimer(){

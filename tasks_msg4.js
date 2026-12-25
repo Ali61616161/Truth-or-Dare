@@ -7,7 +7,7 @@ T(1,"Yaz: bana yazarken en çok hangi emojiyi kullanıyorsun, neden?","Write: wh
 T(1,"Yaz: ilk mesajlaşmamızı hatırlıyor musun?","Write: do you remember our first messages?");
 T(1,"Sesli mesajla bana tek bir kelimeyle ruh halini söyle ve nedenini anlat.","Tell me your mood in one word by voice note and explain why.");
 T(1,"Yaz: bugün bana en çok neyi anlatmak istedin?","Write: what did you most want to tell me today?");
-T(2,"Yaz: beni en çok hangi mesajımla düşündüğünü.","Write: which of my messages made you think of me most.");
+T(2,"Yaz: hangi mesajımdan sonra bütün gün beni düşündün?","Write: after which message of mine did you think about me all day?");
 T(2,"Sesli mesajla bana bu akşam benimle ne yapmak istediğini söyle.","Tell me by voice note what you want to do with me tonight.");
 T(2,"Yaz: ekranın öbür yanında beni ne yaparken görmek istersin?","Write: what do you want to see me doing on the other side of the screen?");
 T(3,"Yaz: bu gece yatağında benimle ne yapmak istersin?","Write: what do you want to do with me in your bed tonight?");
@@ -26,7 +26,7 @@ D(1,"{p}'ye bir tarif yaz: seni anlatan bir yemek.","Write {p} a recipe for a di
 D(1,"{p}'ye uyku öncesi bir sesli mesaj bırak.","Leave {p} a bedtime voice note.");
 D(2,"{p}'ye saçını okşarken çektiğin bir fotoğraf gönder.","Send {p} a photo stroking your hair.");
 D(2,"{p}'ye boynunu gösteren bir yakın çekim gönder.","Send {p} a close-up of your neck.");
-D(2,"{p}'ye bu gece ona ne giyeceğini yaz, ipucuyla.","Write {p} what you'll wear for them tonight, with a hint.");
+D(2,"{p}'ye bu gece onun için ne giyeceğini ipucu vererek yaz.","Write {p} what you'll wear for them tonight, with a hint.");
 D(2,"{p}'ye nasıl sarılacağını anlatan bir ses kaydı bırak.","Leave {p} a voice note on how you'll hug them.");
 D(2,"{p}'ye ellerini kendi vücudunda gezdirdiğin bir fotoğraf gönder (giyinik).","Send {p} a photo of your hands on your body (clothed).");
 D(2,"{p}'ye dudağına dokunduğun parmağının fotoğrafını gönder.","Send {p} a photo of your finger touching your lip.");
@@ -43,7 +43,7 @@ D(3,"{p}'ye iç çamaşırınla bacaklarını bükerek bir fotoğraf gönder (y�
 D(4,"{p}'ye çıplak bir fotoğraf gönder ve altına ne istediğini yaz (yüzsüz, tek seferlik).","Send {p} a nude photo and write what you want (no face, view-once).");
 D(4,"{p}'ye 25 saniyelik bir inleme ses kaydı gönder.","Send {p} a 25-second voice note with moaning.");
 D(4,"{p}'ye kendine nasıl dokunduğunu adım adım yaz.","Write {p} step by step how you touch yourself.");
-D(4,"{p}'ye şu an ne kadar ıslak ya da sert olduğunu yaz.","Write {p} how wet or hard you are right now.");
+D(4,"{p}'ye bu gece senden istediği tek şeyi sor ve cevabına sesli mesajla karşılık ver.","Ask {p} for the one thing they want from you tonight and answer with a voice note.");
 D(4,"{p}'ye bu gece onunla sevişirken ne yapacağını 10 cümleyle anlat.","Describe to {p} in 10 sentences what you'll do while making love tonight.");
 D(4,"{p}'ye yataktan çıplak bir video gönder (yüzsüz, tek seferlik).","Send {p} a nude video from bed (no face, view-once).");
 D(4,"{p}'ye en çok hangi pozisyonu denemek istediğini sesli mesajla anlat.","Tell {p} by voice note which position you most want to try.");

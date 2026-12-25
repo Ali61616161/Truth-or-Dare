@@ -5,7 +5,7 @@ const D=(l,a,b)=>{C.dare[l].push(a);E.dare[l].push(b)};
 const T=(l,a,b)=>{C.truth[l].push(a);E.truth[l].push(b)};
 
 /* ===== Seviye 1 ===== */
-T(1,"Bende hiç değiştirmeni istemediğin bir şey var mı, hangisi?","Is there something about me you'd never want to change?");
+T(1,"Bende asla değişmesini istemediğin şey ne?","Is there something about me you'd never want to change?");
 T(1,"Birlikte yaşasak ilk hangi alışkanlığımı fark ederdin?","If we lived together, which habit of mine would you notice first?");
 T(1,"Bana en çok ne zaman hayran kaldın?","When were you most in awe of me?");
 T(1,"Sence seni en iyi anlayan kişi ben miyim, neden?","Do you think I understand you best, and why?");
@@ -29,7 +29,7 @@ D(1,"{p}'nin elini al ve ona üç şey için teşekkür et.","Take {p}'s hand an
 D(1,"{p}'ye en tatlı sarılmanı ver ve 10 saniye bekle.","Give {p} your sweetest hug and hold it for 10 seconds.");
 D(1,"{p}'nin başını dizlerine yatır ve saçlarını okşa.","Lay {p}'s head in your lap and stroke their hair.");
 D(1,"{p}'ye bir kâğıda küçük bir not yaz ve cebine koy.","Write {p} a little note and tuck it in their pocket.");
-D(1,"{p}'ye elini tutup yürüyüşe çıkıyormuş gibi dolaşın.","Hold {p}'s hand and stroll around as if on a walk.");
+D(1,"{p}'nin elini tut ve yürüyüşe çıkmış gibi evin içinde dolaşın.","Hold {p}'s hand and stroll around as if on a walk.");
 D(1,"{p}'ye bir omuz masajı yap ve nasıl hissettiğini sor.","Give {p} a shoulder massage and ask how it feels.");
 D(1,"{p}'nin yanağını okşa ve gözlerinin rengini söyle.","Stroke {p}'s cheek and name the colour of their eyes.");
 D(1,"{p}'ye hiç kullanmadığın bir lakapla seslen.","Call {p} by a nickname you've never used.");
@@ -40,7 +40,7 @@ D(1,"{p}'nin kulağına bir sır ver.","Tell {p} a secret in their ear.");
 D(1,"{p}'ye yavaş bir şarkıyla dans teklif et.","Ask {p} to dance to a slow song.");
 D(1,"{p}'nin saçını bir kez toparla ve boynuna bir öpücük bırak.","Gather {p}'s hair once and leave a kiss on their neck.");
 D(1,"{p}'ye bir battaniye ört ve sarıl.","Wrap {p} in a blanket and hug them.");
-D(1,"{p}'ye birlikte bir selfie çek ve öpücük pozu ver.","Take a kissing-pose selfie with {p}.");
+D(1,"{p} ile kameraya değil birbirinize bakarken bir selfie çekin.","Take a selfie with {p} while looking at each other, not the camera.");
 D(1,"{p}'nin dudaklarına bir öpücük borcu yaz: ne zaman isterse tahsil etsin.","Write {p} a kiss IOU they can cash in whenever.");
 D(1,"{p}'ye neden değerli olduğunu 5 cümleyle yaz.","Write {p} five sentences on why they're valuable to you.");
 D(1,"{p}'nin yüzünü iki avucunla tut ve alnına yavaşça bir öpücük bırak.","Hold {p}'s face in both palms and slowly kiss their forehead.");
@@ -70,11 +70,11 @@ T(2,"Beni hangi kokuda ya da ruh halinde en çekici buluyorsun?","In what scent 
 T(2,"Ben dokunduğumda aklından ne geçiyor?","What goes through your mind when I touch you?");
 T(2,"Seni en çok hangi bakışım kızartıyor?","Which of my looks makes you blush most?");
 T(2,"Beni nasıl öpmek isterdin, şu an?","How would you want to kiss me right now?");
-T(2,"Seni ilk ne zaman istedim diye düşündün?","When did you first think \"I want you\"?");
+T(2,"Seni istediğimi ilk ne zaman fark ettin?","When did you first notice that I wanted you?");
 T(2,"Kulağına neyi fısıldamamı isterdin?","What would you like me to whisper in your ear?");
 T(2,"Bu akşam beni nereye götürmek ve sonra benimle ne yapmak isterdin?","Where would you take me tonight, and what would you do with me afterwards?");
 T(2,"Seni en çok titreten dokunuşumu anlat.","Describe the touch of mine that makes you tremble most.");
-T(2,"Hangi kıyafetin içinde beni çekici hissediyorsun?","In which outfit do you feel attractive around me?");
+T(2,"Hangi kıyafetin içinde kendini en çekici hissediyorsun?","Which outfit do you feel most attractive in?");
 T(2,"Birlikte olduğumuz hangi anı tekrar yaşamak istersin?","Which moment together would you relive?");
 T(2,"Seni en çok neyim sinirlendiriyor ama aslında hoşuna gidiyor?","What annoys you about me but secretly you like?");
 T(2,"Beni özlerken en çok neyimi hayal ediyorsun?","What do you imagine most about me when you miss me?");
@@ -91,13 +91,13 @@ D(2,"{p}'ye sırtından sarıl, ellerini karnına koy ve boynunu öp.","Hold {p}
 D(2,"{p}'yi yavaşça kendine çek ve dudaklarına yaklaşıp dur.","Slowly draw {p} in and stop just short of their lips.");
 D(2,"{p}'nin elini al ve bileğinden avucuna kadar yavaşça öp.","Take {p}'s hand and kiss slowly from wrist to palm.");
 D(2,"{p}'nin yüzüne dokunmadan nefesini yüzünde hissettir.","Let {p} feel your breath on their face without touching.");
-D(2,"{p}'yi sandalyede otur ve arkadan omuzlarını masajla.","Sit {p} on a chair and massage their shoulders from behind.");
+D(2,"{p}'yi sandalyeye oturt, arkasına geç ve omuzlarına masaj yap.","Sit {p} on a chair and massage their shoulders from behind.");
 D(2,"{p}'nin tişörtünün altından sırtına dokun ve omurgasını parmakla çiz.","Touch {p}'s back under their shirt and trace their spine.");
 D(2,"{p}'nin göz kapaklarını, burnunu ve çenesini öp; dudaklarına en son geç.","Kiss {p}'s eyelids, nose and chin, leaving the lips for last.");
 D(2,"{p}'nin elini bacağına koy ve ona gözlerini dik.","Put {p}'s hand on your leg and hold their gaze.");
 D(2,"{p}'nin yakasını düzelt ve yavaşça yakın dur.","Straighten {p}'s collar and linger close.");
 D(2,"{p}'yi duvara yasla ve gözlerini kapat, sonra öp.","Press {p} against the wall, close your eyes, then kiss.");
-D(2,"{p}'nin dudaklarını parmağınla yavaşça gez ve öp.","Slowly trace {p}'s lips with your finger and kiss.");
+D(2,"{p}'nin dudaklarında parmağını yavaşça gezdir, sonra öp.","Slowly trace {p}'s lips with your finger and kiss.");
 D(2,"{p}'ye ne yapmak istediğini fısıldayarak anlat, sonra bir öpücükle sus.","Whisper to {p} what you want to do, then stop with a kiss.");
 D(2,"{p}'nin elini bileğinden tut ve kendine çek.","Take {p} by the wrist and pull them close.");
 D(2,"{p}'nin boynuna ve omzuna dudaklarınla bir yol çiz.","Trace a path with your lips along {p}'s neck and shoulder.");
