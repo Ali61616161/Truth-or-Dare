@@ -322,6 +322,7 @@ function initTaskDrag(app){
   if(app.animate)app.animate([{translate:'0 '+(a.top-b.top)+'px'},{translate:'0 0'}],{duration:260,easing:'cubic-bezier(.2,.8,.2,1)'});
  };
  app.addEventListener('pointerup',up);app.addEventListener('pointercancel',up);
+ app.addEventListener('touchmove',e=>{if(d&&e.cancelable)e.preventDefault()},{passive:false});   // yoksa hızlı bırakınca tarayıcı kaydırma sanıp sonraki dokunuşu yutar
 }
 R.toggleTask=()=>taskMin(!document.body.classList.contains('vt-min'));
 R.gameChanged=k=>{if(k!==R._gk){R._gk=k;document.body.classList.remove('vt-min')}};   // yeni sıra ya da görev gelince pencere açılır
@@ -380,6 +381,7 @@ function initDrag(v){
   }
  };
  v.addEventListener('pointerup',up);v.addEventListener('pointercancel',up);
+ v.addEventListener('touchmove',e=>{if(e.cancelable)e.preventDefault()},{passive:false});
 }
 
 function drawBar(){
