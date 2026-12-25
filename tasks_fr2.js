@@ -30,7 +30,7 @@ T("{p} hakkında en çok merak ettiğin şey nedir?","What are you most curious 
 T("{p}'nin seni güldüren en komik hali ne?","What's the funniest side of {p} that makes you laugh?");
 T("{p}'ye hiç gerçekten kızdın mı, neden?","Have you ever truly been mad at {p}? Why?");
 T("{p} ile ilgili hiç anlatmadığın bir anıyı anlat.","Tell a memory about {p} you've never shared.");
-T("e|Hiç ilk buluşmada yemeğe borç ödemeyi unutan sen miydin?","e|Were you ever the one who forgot to pay on a first date?");
+T("e|İlk buluşmada cüzdanını evde unuttuğun oldu mu?","e|Have you ever left your wallet at home on a first date?");
 T("e|Bir kadın sana ilk kez 'seni seviyorum' dediğinde ne yaptın?","e|What did you do when a woman first said \"I love you\" to you?");
 T("k|Bir erkek sana ilk kez 'seni seviyorum' dediğinde ne yaptın?","k|What did you do when a man first said \"I love you\" to you?");
 T("k|İlk buluşmada sana en komik şey ne oldu?","k|What's the funniest thing that happened on a first date?");
@@ -47,7 +47,7 @@ D("Bir kelimeyi hiç kullanmadan 30 saniye konuş: 'ben'.","Talk for 30 seconds 
 D("Bir şarkının nakaratını sadece 'mıh mıh' ile söyle.","Sing a chorus using only \"mmm\".");
 D("Gruptan birine doğru bir dilek tut ve ona ne dilediğini söyle.","Make a wish for someone and tell them what you wished.");
 D("Bir film afişi pozu ver, grup filmi tahmin etsin.","Strike a movie poster pose; the group guesses the film.");
-D("{p}'nin yerine geç ve 20 saniye onun gibi güldür.","Be {p} for 20 seconds and make others laugh like them.");
+D("{p}'nin yerine geç ve 20 saniye onun gibi gül.","Take {p}'s place and laugh like them for 20 seconds.");
 D("Oturduğun yerden kalkmadan bir dans yap.","Dance without leaving your seat.");
 D("Bir çocuğa masal anlatır gibi günün özetini yap.","Summarise your day like a fairy tale for a child.");
 D("En sevdiğin şarkıyı yavaş çekimde söyle.","Sing your favourite song in slow motion.");

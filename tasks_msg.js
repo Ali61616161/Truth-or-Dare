@@ -20,7 +20,7 @@ T(1,"Beni en çok özlediğin saati ve nedenini yaz.","Write the hour you miss m
 D(1,"Şu an bulunduğun yerden bir fotoğraf gönder ve ne düşündüğünü yaz.","Send a photo of where you are now and write what you're thinking.");
 D(1,"Gülümsediğin bir selfie gönder.","Send a selfie where you're smiling.");
 D(1,"{p}'ye 5 emoji ile bugünkü ruh halini anlat.","Tell {p} your mood today using 5 emojis.");
-D(1,"{p}'ye en sevdiğin ortak fotoğrafımızı gönder ve nedenini yaz.","Send {p} your favourite photo of us and say why.");
+D(1,"{p}'ye en sevdiğin ortak fotoğrafınızı gönder ve nedenini yaz.","Send {p} your favourite photo of us and say why.");
 D(1,"{p}'ye şiir gibi bir mesaj yaz (4 satır).","Write {p} a poem-like message (4 lines).");
 D(1,"{p}'ye ellerinin fotoğrafını gönder.","Send {p} a photo of your hands.");
 D(1,"{p}'ye 10 saniyelik bir sesli mesajla bir şarkı söyle.","Sing {p} a song in a 10-second voice note.");
@@ -38,7 +38,7 @@ D(1,"k|{p}'ye en güzel gülüşünle bir selfie gönder.","k|Send {p} a selfie 
 T(2,"Cevabını mesajla yaz: Seni en çok hangi dokunuşum açar?","Answer by message: which of my touches turns you on most?");
 T(2,"Sesli mesajla bana bu akşam ne yapmak istediğini anlat.","Tell me by voice note what you want to do tonight.");
 T(2,"Beni hayal ederken en çok hangi anımızı düşünürsün? Yaz.","Write which moment of ours you imagine most.");
-T(2,"Bana yazamadan duramadığın bir an oldu mu, anlat.","Tell me about a moment you couldn't help messaging me.");
+T(2,"Bana yazmadan duramadığın bir an oldu mu, anlat.","Tell me about a moment you couldn't help messaging me.");
 T(2,"Yanında olsam ilk nereme dokunurdun? Yaz.","If I were with you, where would you touch me first? Write it.");
 T(2,"Bana en çok hangi kıyafetimle gelmemi isterdin, yaz.","Write what outfit you'd most want me to arrive in.");
 T(2,"Beni nasıl öpmek istediğini bir sesli mesajla tarif et.","Describe by voice note how you want to kiss me.");
@@ -66,7 +66,7 @@ T(3,"Sesli mesajla bana bu gece ne yapmak istediğini anlat, detaylı.","Tell me
 T(3,"Yaz: Beni nasıl soymak isterdin?","Write: how would you want to undress me?");
 T(3,"Sesli mesajla bana seni en çok nerenden öpmemi istediğini söyle.","Tell me by voice note where you most want me to kiss you.");
 T(3,"Yaz: bu akşam hangi 3 şeyi yaptırırdın bana?","Write: which 3 things would you have me do tonight?");
-T(3,"Bana yazamadan durulmayan bir fantezini 3 cümleyle anlat.","Describe a fantasy you can't stop thinking about in 3 sentences.");
+T(3,"Aklından çıkaramadığın bir fantezini 3 cümleyle yaz.","Describe a fantasy you can't stop thinking about in 3 sentences.");
 D(3,"{p}'ye yatakta yatarken bir fotoğraf gönder (iç çamaşırı ya da pijama).","Send {p} a photo lying in bed (underwear or pyjamas).");
 D(3,"{p}'ye ne yapmak istediğini 5 cümleyle yaz.","Write {p} five sentences about what you want to do to them.");
 D(3,"{p}'ye bacaklarının ve kalçanın yan profilini gönder (giyinik).","Send {p} a side profile of your legs and hips (clothed).");
@@ -150,7 +150,7 @@ D(3,"{p}'ye bacak arası bölgeni gizleyen bir 'ipucu' fotoğrafı gönder (giyi
 D(3,"{p}'ye sarılırken ne yapacağını 4 cümleyle yaz.","Write {p} four sentences on what you'll do while holding them.");
 D(3,"{p}'ye dokunma şeklini anlatan 20 saniyelik bir ses kaydı gönder.","Send {p} a 20-second voice note describing how you'll touch them.");
 D(3,"{p}'ye yarı çıplak bir fotoğraf gönder (yüzsüz).","Send {p} a half-naked photo (no face).");
-D(3,"{p}'ye sabaha kadar ne yapmak istediğinizi madde madde yaz.","List for {p} bullet by bullet what you want to do until morning.");
+D(3,"{p}'ye sabaha kadar onunla ne yapmak istediğini madde madde yaz.","List for {p} bullet by bullet what you want to do until morning.");
 D(4,"{p}'ye çıplak bir video gönder (yüzsüz, tek seferlik).","Send {p} a nude video (no face, view-once).");
 D(4,"{p}'ye şu an kendine dokunduğunu söyleyen bir ses kaydı bırak.","Leave {p} a voice note saying you're touching yourself right now.");
 D(4,"{p}'ye nasıl bitireceğini anlatan 8 cümlelik bir mesaj yaz.","Write {p} an 8-sentence message about how you'll make them finish.");

@@ -43,11 +43,11 @@ D(1,"{p}'ye birlikte yapacağınız hayali bir tatilin ilk gününü yaz.","Writ
 D(1,"{p}'ye bir fotoğraf gönder ve 'bunu birlikte yapalım' yaz.","Send {p} a photo and write \"let's do this together\".");
 D(1,"{p}'ye elinde tuttuğun bir objeyi göster ve onu 3 kelimeyle sat.","Show {p} an object you're holding and sell it in 3 words.");
 D(1,"{p}'ye 'sana bir şey göstereceğim' yaz ve ayakkabı bağcığını fotoğrafla.","Write {p} \"I'll show you something\" and photograph your shoelace.");
-D(1,"{p}'ye en sevdiğin ortak anımızı çizerek anlat ve fotoğrafını gönder.","Draw your favourite memory of us and send {p} a photo.");
+D(1,"{p}'ye en sevdiğin ortak anınızı çizerek anlat ve fotoğrafını gönder.","Draw your favourite memory of us and send {p} a photo.");
 D(1,"{p}'ye şu an mesajlaşırken yaptığın pozu göster.","Show {p} the pose you're in while texting right now.");
 D(1,"{p}'ye 'iyi ki varsın' diye başlayan 3 cümle yaz.","Write {p} three sentences starting with \"I'm so glad you exist\".");
 D(1,"{p}'ye sabahki ilk halini anlatan bir sesli mesaj gönder.","Send {p} a voice note describing how you looked this morning.");
-D(1,"{p}'ye adını ve onu seven 5 neden yaz.","Write {p} 5 reasons you love them.");
+D(1,"{p}'ye onu sevmenin 5 nedenini yaz.","Write {p} 5 reasons you love them.");
 D(1,"{p}'ye şu an yanında olsa onu nereye götüreceğini yaz.","Write {p} where you'd take them if they were next to you.");
 D(1,"{p}'ye hiç göstermediğin bir yerinin fotoğrafını gönder (parmağın, kulağın gibi).","Send {p} a photo of a small part of you they've never seen (a finger, an ear).");
 D(1,"{p}'ye bir dakikalık sesli mesajda hayalindeki evi anlat.","Describe your dream home to {p} in a one-minute voice note.");

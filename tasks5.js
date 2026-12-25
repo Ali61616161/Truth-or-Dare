@@ -75,12 +75,12 @@ cd(4,"{p}'yi sırtüstü yatır, üzerine çık ve yavaşça hareket et; kıyafe
 cd(4,"{p}'nin göğsünü ve karnını dudaklarınla öp, sonra daha aşağıya in ve dur.","Kiss {p}'s chest and stomach, move lower, then stop.");
 cd(4,"{p}'nin iç çamaşırını yavaşça indir ve nefesinle ısıt, sonra yukarı çık.","Slowly lower {p}'s underwear and warm them with your breath, then come back up.");
 cd(4,"{p}'nin ellerini başının üstünde tut ve vücudunun her yerini öp.","Hold {p}'s hands above their head and kiss all over their body.");
-cd(4,"{p}'nin gözlerini bağla ve onu parmak uçlarınla çıldırtana kadar dolaş.","Blindfold {p} and trace them with your fingertips until they lose it.");
+cd(4,"{p}'nin gözlerini bağla ve onu çıldırtana kadar teninde parmak uçlarınla dolaş.","Blindfold {p} and trace them with your fingertips until they lose it.");
 cd(4,"{p}'yi duvara yasla, bir bacağını belinde tut ve öpüş.","Press {p} against the wall, hold one of their legs around your waist and kiss.");
 cd(4,"{p}'nin sırtından kalçasına öpücük bırak, sonra bacaklarının arasına geç.","Kiss from {p}'s back to their hips, then move between their legs.");
 cd(4,"{p}'ye kendini göster: yavaşça soyun ve sadece bakmasına izin ver.","Show yourself to {p}: undress slowly and just let them look.");
 cd(4,"e|{p}'yi kucağına oturt, birbirinize bastırıp yavaşça hareket edin.","e|Sit {p} on your lap, press into each other and move slowly.");
-cd(4,"{p}'ye en çok neyi istediğini söyle ve bunu yaptırması için ona 30 saniye ver.","Tell {p} what you want most and give them 30 seconds to do it.");
+cd(4,"{p}'ye en çok neyi istediğini söyle ve bunu yapması için ona 30 saniye ver.","Tell {p} what you want most and give them 30 seconds to do it.");
 cd(4,"{p}'nin tüm boynunu, göğsünü ve karnını öp; ardından iç çamaşırının kenarına kadar in.","Kiss {p}'s neck, chest and stomach, then go down to the edge of their underwear.");
 cd(4,"{p}'nin üzerine yat, vücut vücuda öpüş; ellerin her yerde olsun.","Lie on top of {p}, body to body, kissing with your hands everywhere.");
 cd(4,"e|{p}'yi yavaşça dizlerinin üstüne oturt ve kulağına en cesur isteğini fısılda.","e|Slowly sit {p} on your knees and whisper your boldest wish in their ear.");
@@ -94,7 +94,7 @@ cd(4,"{p}'yi yatağa yatır, bacaklarının arasına otur ve onu öpücüklerle 
 cd(4,"{p}'nin her yerine buz ve dudaklarınla dokun, nefesi hızlanana kadar.","Touch {p} everywhere with ice and your lips until their breathing quickens.");
 cd(4,"{p}'nin iç çamaşırını çıkarmasına izin ver ve ona sadece bak.","Let {p} take off your underwear and let them just look at you.");
 cd(4,"{p}'nin sırtına yatıp ensesini öp ve ellerini göğsüne götür.","Lie against {p}'s back, kiss their nape and bring your hands to their chest.");
-cd(4,"{p}'yi yavaşça soy ve bir kez 'hayır' diyene kadar devam et.","Slowly undress {p} and keep going until they say stop.");
+cd(4,"{p}'yi yavaşça soy; her parçada 'devam mı?' diye sor ve 'dur' dediği yerde dur.","Slowly undress {p}; at each piece ask \"shall I go on?\" and stop the moment they say stop.");
 cd(4,"{p}'nin bacaklarını omuzlarına al ve yavaşça öp.","Take {p}'s legs over your shoulders and kiss slowly.");
 cd(4,"{p}'yi arkadan sar, ellerini her yerinde gezdir ve boynunu öp.","Hold {p} from behind, roam your hands everywhere and kiss their neck.");
 cd(4,"Birbirinizi tamamen çıplak bırakın ve sadece öpüşün; başka bir şey yok.","Strip each other fully and just kiss; nothing else.");
@@ -112,7 +112,7 @@ ct(4,"Bu gece beni nasıl yatağa götürmek istersin?","How would you want to t
 ct(4,"Seni en çok nerede öpmemi istersin, dürüst ol.","Where do you most want me to kiss you? Be honest.");
 ct(4,"Yatakta bana ilk ne yapmak istersin?","What do you want to do to me first in bed?");
 ct(4,"Beni soyarken en çok neye bakmak istersin?","What do you most want to look at while I undress?");
-ct(4,"Birlikte yaptığımız en kızgın an hangisiydi?","What's the hottest moment we've shared?");
+ct(4,"Birlikte yaşadığımız en ateşli an hangisiydi?","What's the hottest moment we've shared?");
 ct(4,"Bu gece benden neyi saklamayacaksın?","What won't you hold back from me tonight?");
 ct(4,"Beni nasıl kendine çekerdin, hemen şimdi?","How would you draw me in, right now?");
 ct(4,"Ne kadar sürede seni kendinden geçirebilirim?","How fast can I make you lose control?");

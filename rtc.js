@@ -250,7 +250,8 @@ function newPc(ice){
  };
  pc.onicecandidate=e=>{if(e.candidate&&R.dc&&R.dc.readyState==='open')dcSend({t:'ice',c:e.candidate})};
  pc.onnegotiationneeded=async()=>{
-  if(!R.dc||R.dc.readyState!=='open')return;
+  if(!R.dc||R.dc.readyState!=='open'){pc._pendingNeg=true;return}   // kanal açılınca dc.onopen yeniden dener
+  pc._pendingNeg=false;
   try{R.makingOffer=true;const o=await pc.createOffer();await pc.setLocalDescription(o);dcSend({t:'sdp',d:pc.localDescription})}catch(e){}finally{R.makingOffer=false}
  };
  pc.ondatachannel=e=>setupDc(e.channel);
@@ -309,18 +310,24 @@ R.sync=function(code,seat,raw,mode,players){
 R.stop=function(keepUi){
  R.gen++;closePc();
  if(R.local){R.local.getTracks().forEach(t=>t.stop());R.local=null}
+ if(R._viewerClose){R._viewerClose();R._viewerClose=null}   // açık fotoğraf/video ekranda kalmasın
+ clearMsgs();R.incoming={};R.unread=0;R.chatOpen=false;R.onceOn=false;R.autoMini=false;
  R.camOn=false;R.videoOpen=false;R.mini=false;R.code=null;R.status='idle';
  document.body.classList.remove('rtc-on','vc-on','vc-mini','chat-on');
- if(ui)placeMini();
+ if(ui){ui.lv.srcObject=null;ui.chat.querySelector('input[type=text]').value='';placeMini();drawBar();drawChat()}
 };
 
 /* ---------- veri kanalı ---------- */
 const enc=new TextEncoder(),dec=new TextDecoder();
+const unsent=pc=>pc.getTransceivers().some(t=>t.sender.track&&!/send/.test(t.currentDirection||''));
 function setupDc(dc){
  R.dc=dc;dc.binaryType='arraybuffer';
  // yarım kalan aktarımlar yeni bağlantıda devam edemez
  for(const id in R.incoming){const m=R.msgs.find(x=>x.id===id&&!x.me);if(m){m.failed=true}delete R.incoming[id]}
- dc.onopen=()=>{R.status='connected';drawBar();drawChat()};
+ dc.onopen=()=>{
+  R.status='connected';drawBar();drawChat();
+  const pc=R.pc;if(pc&&R.dc===dc&&pc._pendingNeg&&unsent(pc))pc.onnegotiationneeded();   // bağlanırken açılan kamera da karşıya gitsin
+ };
  dc.onclose=()=>{drawBar()};
  dc.onmessage=async e=>{
   if(e.data instanceof ArrayBuffer){gotChunk(e.data);return}
@@ -363,19 +370,21 @@ function dcSend(o){try{if(R.dc&&R.dc.readyState==='open'){R.dc.send(JSON.stringi
 
 /* ---------- görüntülü ---------- */
 async function startCam(){
+ if(R.starting)return;R.starting=true;const code=R.code;
  try{
   const st=await navigator.mediaDevices.getUserMedia({video:{facingMode:R.front?'user':'environment',width:{ideal:640},height:{ideal:480}},audio:true});
+  if(R.code!==code||!R.videoOpen){st.getTracks().forEach(t=>t.stop());return}   // izin beklerken kapatıldı
   R.local=st;R.camOn=true;R.micOn=true;ui.lv.srcObject=st;ui.lv.play().catch(()=>{});
   if(R.pc)st.getTracks().forEach(t=>R.pc.addTrack(t,st));
  }catch(e){alert(tx('noCam'))}
+ finally{R.starting=false}
  drawBar();
 }
 function toggleVideo(){
  if(R.videoOpen&&R.mini){setMini(false);return}   // küçükken dokununca büyüt
- R.videoOpen=!R.videoOpen;
- if(!R.videoOpen){R.mini=false;document.body.classList.remove('vc-mini')}
- document.body.classList.toggle('vc-on',R.videoOpen);placeMini();
- if(R.videoOpen&&!R.local)startCam();
+ if(R.videoOpen){endVideo();window.scrollTo(0,0);return}   // panel kapanınca kamera ve mikrofon da kapanır
+ R.videoOpen=true;document.body.classList.add('vc-on');placeMini();
+ if(!R.local)startCam();
  drawBar();window.scrollTo(0,0);
 }
 function toggleMic(){if(!R.local)return;R.micOn=!R.micOn;R.local.getAudioTracks().forEach(t=>t.enabled=R.micOn);drawBar()}
@@ -384,7 +393,9 @@ async function flipCam(){
  if(!R.local)return;R.front=!R.front;
  try{
   const ns=await navigator.mediaDevices.getUserMedia({video:{facingMode:R.front?'user':'environment'}});
-  const nt=ns.getVideoTracks()[0],old=R.local.getVideoTracks()[0];
+  const nt=ns.getVideoTracks()[0];if(!R.local){nt.stop();return}
+  nt.enabled=R.camOn;   // kamera kapalıyken çevirmek görüntüyü açmasın
+  const old=R.local.getVideoTracks()[0];
   const snd=R.pc&&R.pc.getSenders().find(s=>s.track&&s.track.kind==='video');if(snd)await snd.replaceTrack(nt);
   if(old){R.local.removeTrack(old);old.stop()}R.local.addTrack(nt);ui.lv.srcObject=R.local;
  }catch(e){R.front=!R.front}

@@ -61,3 +61,11 @@ Bazı mobil operatörlerde iki telefon doğrudan bağlanamaz; o zaman bağlantı
 3. `firebase-config.js` içinde `window.TURN_API='...'` satırına yapıştır.
 
 Bu anahtar herkese açık uygulama kodunda durur; yalnızca TURN kullanımı için geçerlidir. Panelde izin verilen alan adını `ali61616161.github.io` olarak sınırlayabilirsin.
+
+## Test
+
+Bağımlılık gerekmez; görevleri, etiketleri, 18+ girişini ve oyun akışını metin çıktısıyla denetler:
+
+```bash
+node tests/test.js
+```

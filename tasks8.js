@@ -145,7 +145,7 @@ D(4,"{p}'nin ismini inleyerek söyle.","Moan {p}'s name.");
 D(4,"Kamerayı yere koy ve tüm vücudunu {p}'ye göster.","Set the camera down and show {p} your whole body.");
 D(4,"Aynı anda aynı şeyi yapın: yavaş başla, birlikte hızlan.","Do the same thing at once: start slow, speed up together.");
 D(4,"{p}'ye kendine dokunurken en çok neyi hayal ettiğini anlat.","Tell {p} what you imagine most when you touch yourself.");
-D(4,"Yatakta bacaklarını aç ve {p}'nin ne yaptırmak istediğini söyle.","Spread your legs on the bed and let {p} tell you what they want you to do.");
+D(4,"Yatakta bacaklarını aç ve {p}'den ne yapmanı istediğini söylemesini iste.","Spread your legs on the bed and let {p} tell you what they want you to do.");
 D(4,"Kendini duşta kameraya göster ve sabunlan.","Show yourself in the shower on camera and soap up.");
 D(4,"{p}'nin tüm komutlarını 3 dakika boyunca sorgusuz yap.","Follow all of {p}'s commands for 3 minutes without question.");
 D(4,"Kendi sesinle {p}'ye en çok sevdiği sesi çıkar.","Make the sound {p} loves most with your own voice.");
@@ -156,7 +156,7 @@ D(4,"k>e|Dizlerinin üstüne çök ve {p}'ye 'sana sakso çekmek istiyorum' de."
 D(4,"e>k|Kendine dokunurken {p}'ye ne yapacağını anlat.","e>k|Touch yourself while telling {p} what you'd do to her.");
 D(4,"e>k|{p}'nin göğüslerini göstermesini iste ve ona ne yapacağını anlat.","e>k|Ask {p} to show her breasts and tell her what you'd do to her.");
 D(4,"e>k|Penisini kameraya göster ve {p}'nin onu nasıl istediğini sor.","e>k|Show your penis to the camera and ask {p} how she wants it.");
-D(4,"e>k|{p} kendine dokunurken sen ne yapacağını anlat.","e>k|While {p} touches herself, tell her what you'd do.");
+D(4,"e>k|{p} kendine dokunurken sen ona ne yapacağını anlat.","e>k|While {p} touches herself, tell her what you'd do.");
 D(4,"e>e|Birbirinize çıplak vücudunuzu gösterin ve aynı anda kendinize dokunun.","e>e|Show each other your naked bodies and touch yourselves at the same time.");
 D(4,"e>e|{p}'ye ne yapacağını fısılda ve tepkisini izle.","e>e|Whisper to {p} what you'd do to him and watch.");
 D(4,"k>k|Kameraya bacaklarını aç ve {p}'ye ne istediğini söyle.","k>k|Spread your legs for the camera and tell {p} what you want.");

@@ -29,7 +29,7 @@ ft("k|Kadın olarak sana hep ne soruyorlar ve cevabın ne?","k|What do people al
 fd("Gruptan biri sana bir şarkı seçsin, onu dans ederek söyle.","Someone picks a song for you; sing and dance to it.");
 fd("{p}'nin en iyi özelliğini abartarak överek anlat.","Praise {p}'s best quality in an exaggerated way.");
 fd("Bir saniyede iki ayrı duyguyu yüzünde göster.","Show two different emotions on your face within a second.");
-fd("Bir ünlüyü taklit et, grup tahmin etsin.","Imitate a celebrity; the group guesses.");
+fd("Ünlü birinin en bilinen sözünü bambaşka bir duyguyla söyle; grup kimin sözü olduğunu bulsun.","Say a celebrity's famous line with a completely different emotion; the group guesses who said it.");
 fd("Telefonundaki en eski fotoğrafı herkese göster ve anlat.","Show everyone the oldest photo on your phone and tell its story.");
 fd("Gözlerin kapalı bir yemeğin adını tahmin et (grup bir şey tattırsın).","With your eyes closed, guess a food the group gives you to taste.");
 fd("Kendi hayatından bir sahneyi sessiz film gibi canlandır.","Act out a scene from your life like a silent movie.");
@@ -38,14 +38,14 @@ fd("Ellerini kullanmadan {p}'ye bir mesaj yazdır (sesli komutla).","Send {p} a 
 fd("Bir çocuk gibi 'Neden?' sorusunu üst üste 5 kez sor, grup cevaplasın.","Ask \"why?\" five times in a row like a child; the group answers.");
 fd("Odadaki en komik şeyi bul, onunla fotoğraf çek.","Find the funniest object in the room and take a photo with it.");
 fd("Aynı cümleyi üç farklı duyguyla söyle: korku, aşk, öfke.","Say the same sentence three ways: fear, love, anger.");
-fd("e|Bir kadın gibi poz ver, grup güldürmeden bitir.","e|Strike a pose and keep a straight face while the group tries to make you laugh.");
+fd("e|Defiledeymiş gibi poz ver; grup seni güldürmeye çalışsın.","e|Pose like you're on a catwalk while the group tries to make you laugh.");
 fd("k|Bir erkek gibi yürü, grup puan versin.","k|Walk with a swagger and let the group score you.");
 
 /* ===== SEVGİLİ L1 ===== */
 ct(1,"Beni görünce ilk ne hissediyorsun?","What do you feel first when you see me?");
 ct(1,"Beraber geçirdiğimiz en güzel gün hangisiydi?","What was the best day we spent together?");
 ct(1,"Bana en çok ne zaman sarılmak istiyorsun?","When do you most want to hug me?");
-ct(1,"Sence beni ne zaman en çok özlüyorsun?","When do you think you miss me most?");
+ct(1,"Yanındayken bile beni özlediğin oldu mu, ne zaman?","Have you ever missed me even when I was right next to you? When?");
 ct(1,"Birlikte bir akşam yemeğinde neleri konuşmak isterdin?","What would you want to talk about over a dinner together?");
 ct(1,"Seni en çok hangi dokunuşum sakinleştirir?","Which of my touches calms you most?");
 ct(1,"Bana hiç söylemediğin sevimli bir huyum var mı?","Is there a cute habit of mine you've never mentioned?");
@@ -57,8 +57,8 @@ cd(1,"{p}'ye en tatlı lakabını söyle ve burnuna öpücük ver.","Say your sw
 cd(1,"{p}'nin yanına otur ve başını omzuna yasla.","Sit next to {p} and rest your head on their shoulder.");
 cd(1,"{p}'nin saçını kulağının arkasına al ve gülümse.","Tuck {p}'s hair behind their ear and smile.");
 cd(1,"{p}'ye ellerini uzat ve ayağa kaldırıp sarıl.","Reach out to {p}, pull them up and hug them.");
-cd(1,"{p}'nin yüzünü iki avucunla tut ve alnına öp.","Hold {p}'s face in both hands and kiss their forehead.");
-cd(1,"{p}'ye kulağından 'bu akşam çok güzelsin' fısılda.","Whisper \"you look amazing tonight\" in {p}'s ear.");
+cd(1,"{p}'nin yüzünü iki avucunla tut ve alnından öp.","Hold {p}'s face in both hands and kiss their forehead.");
+cd(1,"{p}'nin kulağına 'bu akşam çok güzelsin' diye fısılda.","Whisper \"you look amazing tonight\" in {p}'s ear.");
 cd(1,"{p}'nin elinin üstüne bir öpücük bırak.","Leave a kiss on the back of {p}'s hand.");
 cd(1,"{p}'nin yanağını okşa ve sana nasıl baktığını söyle.","Stroke {p}'s cheek and tell them how they look to you.");
 cd(1,"{p}'ye daha önce hiç sarılmadığın bir şekilde sarıl.","Give {p} a hug unlike any you've given before.");
@@ -94,11 +94,11 @@ cd(2,"e|{p}'nin kalçasını okşa ve kulağına fısılda.","e|Stroke {p}'s hip
 cd(2,"k|{p}'nin boynuna kollarını dola ve kendine çek.","k|Wrap your arms around {p}'s neck and pull them in.");
 
 /* ===== SEVGİLİ L3 ===== */
-ct(3,"Seni en çok neyin ısıtır, açıkça söyle.","What heats you up most? Say it plainly.");
+ct(3,"Seni en çok ne ısıtır, açıkça söyle.","What heats you up most? Say it plainly.");
 ct(3,"Bana hiç söylemediğin bir isteğin var mı?","Is there a desire you've never told me?");
 ct(3,"Beni en çok nasıl dokunarak deli edersin?","How do you drive me crazy with touch?");
 ct(3,"Bu akşam ilk ne yapmamı istersin?","What do you want me to do first tonight?");
-ct(3,"Beni nasıl soyardın?","How would you undress me?");
+ct(3,"Beni soyarken hangi parçayı en sona bırakırdın?","When undressing me, which piece would you leave for last?");
 ct(3,"Birlikte olurken en çok neyi seversin?","What do you love most when we're together?");
 ct(3,"Bende seni en çok açan şey nedir?","What turns you on most about me?");
 ct(3,"Işıklar kısıkken kulağına ne fısıldanmasını istersin?","What do you want whispered in your ear with the lights low?");
@@ -145,14 +145,14 @@ cd(4,"{p}'nin tüm kıyafetlerini çıkar ve vücudunun her yerini öp.","Take o
 cd(4,"Birbirinize çıplak sarılın ve öpüşürken ellerin her yerde olsun.","Hold each other naked and kiss with your hands everywhere.");
 cd(4,"{p}'nin bacak arasını parmaklarınla okşa ve tepkisini izle.","Stroke between {p}'s legs with your fingers and watch their reaction.");
 cd(4,"69 pozisyonuna geçin ve birbirinizi ağzınızla mutlu edin.","Get into a 69 and give each other oral.");
-cd(4,"{p}'nin iç çamaşırını indir ve onu ona oral seks yap.","Pull down {p}'s underwear and go down on them.");
+cd(4,"{p}'nin iç çamaşırını indir ve ona oral seks yap.","Pull down {p}'s underwear and go down on them.");
 cd(4,"{p}'nin bacaklarının arasına otur ve yavaşça ağzınla keşfet.","Settle between {p}'s legs and slowly explore with your mouth.");
 cd(4,"{p}'ye elinle masaj yap, sonra daha aşağı in ve onu çıldırt.","Massage {p} with your hands, then move lower and drive them wild.");
 cd(4,"{p}'nin üstüne çık ve sürtünerek öpüş; iç çamaşırlarınız yerinde kalsın.","Get on top of {p} and grind while kissing; underwear stays on.");
 cd(4,"{p}'yi yatağa yatır ve ağzınla vücudunda aşağı doğru in, ama bitirmeden dur.","Lay {p} down and kiss your way down their body, but stop before finishing.");
 cd(4,"{p}'nin kendine dokunmasını izle, sonra devral.","Watch {p} touch themselves, then take over.");
 cd(4,"Birbirinizi elle tatmin etmeye başlayın, hangi dokunuşun işe yaradığını söyleyin.","Start pleasuring each other by hand and say which touch works.");
-cd(4,"{p}'nin her yerini buz ve ağzınla dolaş, nefesi kesilene kadar.","Trail ice and your mouth all over {p} until they're breathless.");
+cd(4,"{p}'nin her yerinde buz ve ağzınla dolaş, nefesi kesilene kadar.","Trail ice and your mouth all over {p} until they're breathless.");
 cd(4,"{p}'yi ağır ağır soy ve sadece parmaklarınla onu kıvrandır.","Undress {p} slowly and make them writhe with just your fingers.");
 cd(4,"{p}'ye şimdi nasıl sevişmek istediğini anlat, sonra bunu yapın.","Tell {p} how you want to have sex right now, then do it.");
 cd(4,"Kaşık pozisyonunda uzanın ve yavaşça hareket edin.","Lie in spoon position and move slowly together.");
@@ -171,7 +171,7 @@ cd(4,"{p}'ye arkadan sarıl ve sevişmeye başla; ellerin her yerinde olsun.","H
 cd(4,"{p} istediği pozisyonu seçsin ve birlikte yapın.","{p} picks any position and you do it together.");
 cd(4,"Bu görev sizi yatağa götürsün: devam edin ve oyunu kapatın.","Let this task take you to bed: keep going and close the game.");
 cd(4,"k>e|{p}'nin penisini bir yandan elinle okşa, bir yandan ağzına al.","k>e|Stroke {p}'s penis with your hand while taking it in your mouth.");
-cd(4,"k>e|Göğüslerinle {p}'nin penisini sıkıştır ve yavaşça hareket et (titfuck).","k>e|Press your breasts around {p}'s penis and move slowly (titfuck).");
+cd(4,"k>e|Göğüslerinle {p}'nin penisini sıkıştır ve yavaşça hareket et.","k>e|Press your breasts around {p}'s penis and move slowly (titfuck).");
 cd(4,"k>e|{p}'nin penisini yavaşça ağzına al ve tepkisini izle.","k>e|Slowly take {p}'s penis into your mouth and watch their reaction.");
 cd(4,"k>e|{p}'yi sırtüstü yatır, üstüne çık ve yavaşça kendini ona indir.","k>e|Lay {p} on their back, climb on top and slowly lower yourself onto them.");
 cd(4,"k>e|{p}'nin penisini kendi göğüslerine sürt ve ona ne istediğini söyle.","k>e|Rub {p}'s penis against your breasts and tell them what you want.");

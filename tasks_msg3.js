@@ -81,7 +81,7 @@ T(4,"Yaz: yatakta en çok hangi sesleri duymak istersin?","Write: what sounds do
 T(4,"Yaz: beni nasıl uyandırıp ne yaptırırdın?","Write: how would you wake me and what would you have me do?");
 T(4,"Yaz: seks sırasında beni ne zaman durdurmak istemezsin?","Write: when do you not want me to stop during sex?");
 T(4,"Yaz: hangi fantezini bu gece sesli mesajla anlatırsın?","Write: which fantasy would you describe by voice note tonight?");
-T(4,"Sesli mesajla bana seni nasıl azdırabileceğimi anlat, kısaca.","Tell me briefly by voice note how I can turn you on.");
+T(4,"Sesli mesajla bana bu gece seni uyutmayacak tek cümleyi fısılda.","Whisper in a voice note the one sentence that would keep you awake tonight.");
 T(4,"Yaz: bana nasıl sahip olmak istersin: yavaş, sert, ağır?","Write: how do you want to have me: slow, rough, deep?");
 T(4,"Yaz: birlikte en çok ne yaparken kendini kaybettin?","Write: what made you lose yourself most when we're together?");
 T(4,"Yaz: seni çıldırtan hangi kelimeler var?","Write: which words drive you wild?");
@@ -111,8 +111,8 @@ D(4,"{p}'ye kendini ona nasıl bırakacağını anlatan bir ses kaydı gönder."
 D(4,"{p}'ye bacak aranın fotoğrafını gönder (giyinik, yüzsüz).","Send {p} a clothed photo between your legs (no face).");
 D(4,"{p}'ye şu an çıplak yattığın yatağın fotoğrafını gönder.","Send {p} a photo of the bed you're lying naked in.");
 D(4,"{p}'ye ağzınla ne yapacağını fısıldayan bir ses kaydı gönder.","Send {p} a voice note whispering what you'll do to them with your mouth.");
-D(4,"{p}'ye şu an sevişiyormuşuz gibi bir hikâye yaz.","Write {p} a story as if we were making love right now.");
-D(4,"{p}'ye ne zaman bitirdiğini ona haber ver ve nasıl hissettirdiğini yaz.","Tell {p} when you finish and write how it felt.");
+D(4,"{p}'ye şu an sevişiyormuşsunuz gibi bir hikâye yaz.","Write {p} a story as if we were making love right now.");
+D(4,"Bitirdiğinde {p}'ye haber ver ve nasıl hissettirdiğini yaz.","Tell {p} when you finish and write how it felt.");
 D(4,"k>e|{p}'ye ağzınla ne yapacağını sesli mesajla anlat, kelimelerle.","k>e|Tell {p} by voice note in words what you'll do to him with your mouth.");
 D(4,"k>e|{p}'ye onu nasıl ağzına alacağını yaz.","k>e|Write {p} how you'll take him in your mouth.");
 D(4,"k>e|{p}'ye üstüne çıkıp ne yapacağını yaz.","k>e|Write {p} what you'll do when you get on top of him.");
