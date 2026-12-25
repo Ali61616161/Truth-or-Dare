@@ -90,7 +90,6 @@ D(4,"e>k|{p}'nin bacaklarını omuzlarına al, derinden seviş ve nereye boşalm
 D(4,"e>k|{p}'nin göğüslerinin arasına penisini koy ve onları birbirine bastırarak hareket et.","e>k|Put your penis between {p}'s breasts, press them together and move.");
 D(4,"{p} ile 69 yapın; ilk bitiren diğerinin bir isteğini yerine getirsin.","Do a 69 with {p}; whoever finishes first grants the other a wish.");
 D(4,"{p} ile aynı anda birbirinize oral seks yapın ve ikiniz de bitirene kadar durmayın.","Go down on each other with {p} at the same time and don't stop until you both finish.");
-D(4,"{p}'yi bitirmenin eşiğine getir, dur, 10 saniye bekle ve yeniden başla (3 kez).","Bring {p} right to the edge, stop, wait 10 seconds and start again (3 times).");
 D(4,"{p}'nin seçtiği pozisyonda seks yapın ve pozisyonu 3 kez değiştirin.","Have sex in a position {p} picks and switch positions 3 times.");
 D(4,"e|{p}'yi ayna karşısında arkadan al; ikiniz de aynadan bakın.","e|Take {p} from behind in front of a mirror; both of you watch in the mirror.");
 D(4,"Bir vibratör ya da oyuncakla {p}'yi orgazma ulaştır.","Use a vibrator or a toy to bring {p} to orgasm.");

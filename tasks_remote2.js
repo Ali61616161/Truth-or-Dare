@@ -18,7 +18,6 @@ VD(2,"e|{p}'ye üstündeki gömleği ya da tişörtü değiştirirken ona fikrin
 VD(3,"e|Üstsüz olarak kameraya dön ve ellerini göğsünde gezdir.","e|Turn to the camera shirtless and run your hands over your chest.");
 VD(3,"e|Pantolonunu yavaşça indir ve iç çamaşırınla bir tur dön.","e|Slowly pull your pants down and do a spin in your underwear.");
 VD(3,"e|İç çamaşırınla yatağa uzan ve kamerayı vücudunda aşağı doğru gezdir.","e|Lie on the bed in your underwear and move the camera slowly down your body.");
-VD(3,"e|Kameraya sırtını dön ve iç çamaşırınla omzunun üstünden bak.","e|Turn your back to the camera in your underwear and look over your shoulder.");
 VD(3,"e|İç çamaşırının kenarını kamerada yavaşça aşağı çek ve dur.","e|Slowly pull the waistband of your underwear down on camera and stop.");
 VD(3,"e|Duştan yeni çıkmış gibi beline havlu sarıp kameraya gel.","e|Come to the camera with a towel around your waist as if fresh from the shower.");
 VD(4,"e|İç çamaşırını çıkar ve kameraya yavaşça dön.","e|Take off your underwear and turn slowly to the camera.");

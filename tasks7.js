@@ -33,7 +33,6 @@ cd(1,"{p} ile bir selfie çekin; tam çekerken onu yanağından öp.","Take a se
 cd(1,"{p}'nin saçına bir öpücük bırak.","Leave a kiss on {p}'s hair.");
 cd(1,"{p}'nin elini al ve parmak uçlarını öp.","Take {p}'s hand and kiss their fingertips.");
 cd(2,"{p}'nin omuz başını yavaşça öp ve boynuna doğru çık.","Slowly kiss {p}'s shoulder and move up to their neck.");
-cd(2,"{p}'ye göz kırp ve en cüretkâr bakışını at.","Wink at {p} and give them your boldest look.");
 cd(2,"{p}'nin kolunu tutup kendine çek ve dudaklarına yakın dur.","Pull {p} in by the arm and hover near their lips.");
 cd(2,"{p}'nin tişörtünü hafifçe kaldır ve karnını öp.","Lift {p}'s shirt a little and kiss their stomach.");
 cd(2,"{p}'ye ensesinden başlayarak sırtına öpücük bırak.","Leave kisses on {p} starting from their nape down their back.");
@@ -53,7 +52,6 @@ ct(3,"Bu gece beni nasıl yakalamak istersin?","How do you want to catch me toni
 cd(4,"{p}'nin vücudunun her yerinde ağzınla dolaş ve en çok sevdiği yeri bul.","Roam all over {p}'s body with your mouth and find their favourite spot.");
 cd(4,"{p}'nin sırtına yat, ona dokun ve ne kadar istediğini hisset.","Lie against {p}'s back, touch them and feel how ready they are.");
 cd(4,"Birbirinize ne yapmak istediğinizi sırayla açıkça söyleyin ve yapın.","Take turns saying plainly what you want to do to each other, and do it.");
-cd(4,"{p}'nin üzerine çık ve onu bakışlarınla tutsak et.","Get on top of {p} and hold them captive with your gaze.");
 cd(4,"{p}'nin bacaklarını açarak iç bacaklarını dudaklarınla ısıt, sonra yukarı çık.","Part {p}'s legs and warm their inner thighs with your lips, then move up.");
 cd(4,"{p}'nin iç çamaşırını ağzınla indir.","Pull down {p}'s underwear with your mouth.");
 cd(4,"{p}'yi yatağın kenarına oturt, önünde diz çök ve ona oral seks yap.","Sit {p} on the edge of the bed, kneel in front of them and go down on them.");
@@ -63,7 +61,6 @@ cd(4,"{p}'nin elini bacak arana götür ve ne hissettirdiğini göster.","Guide 
 cd(4,"Yatakta yan yana uzanın ve birbirinizi eller ile tatmin edin.","Lie side by side and touch each other with your hands.");
 cd(4,"{p}'yi dizlerinin üstüne al ve onu arkadan sar, boynunu öperken devam et.","Take {p} onto their knees, hold them from behind and keep going while kissing their neck.");
 cd(4,"{p}'ye bir pozisyon adı söyle ve bunu birlikte uygulayın.","Name a position to {p} and try it together.");
-cd(4,"{p}'nin tam arzu ettiği yerde dur ve ona ne istediğini söyletsin.","Stop right where {p} wants it and make them tell you what they want.");
 cd(4,"{p}'nin tüm vücuduna yağ sür ve parmaklarınla bacak arasına dön.","Oil {p}'s whole body and return with your fingers between their legs.");
 cd(4,"Işıkları aç ve birbirinizi izleyerek tatmin edin.","Turn on the lights and touch each other while watching.");
 cd(4,"Seks sırasında birbirinizin ismini bağırın.","Call out each other's names during sex.");

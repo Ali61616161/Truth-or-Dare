@@ -157,8 +157,7 @@ C.truth[2].push(
 "Işık kısık olsa nasıl bir müzik seçerdin?",
 "Hangi parfümümü koklayınca aklın başından gidiyor?",
 "Beni hangi şarkıyla çağırırdın?",
-"Birlikte duş almak ister miydin, nasıl?",
-"Bana verdiğin en çekici bakış hangisiydi?"
+"Birlikte duş almak ister miydin, nasıl?"
 );
 C.truth[3].push(
 "Beni nasıl soyardın, ilk önce neyi çıkarırdın?",
@@ -351,7 +350,6 @@ C.dare[4].push(
 "k|{p}'nin üzerine otur, 3 dakika yavaşça hareket et.",
 "{p}'ye yavaşça 'bu gece seni uyutmayacağım' diye fısılda ve 2 dakika öp.",
 "Sen yönet: {p}'ye 5 dakika boyunca ne yapacağını söyle.",
-"Soyun ve {p}'nin tüm bakışlarını 1 dakika hisset.",
 "{p}'yi bir sandalyeye oturt ve 3 dakika boyunca ellerini tüm vücudunda gezdir.",
 "Yatak odasına geçin, 10 dakika başbaşa kalın.",
 "{p}'nin iç bacaklarını ve kalçasını 3 dakika boyunca öp, yala ve hafifçe ısır.",

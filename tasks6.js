@@ -68,7 +68,6 @@ cd(1,"k|{p}'nin gömleğini hafifçe düzelt ve yanağını öp.","k|Straighten 
 /* ===== SEVGİLİ L2 ===== */
 ct(2,"Beni en çok nerede öpmek istersin, bugün?","Where do you most want to kiss me today?");
 ct(2,"Bana dokunduğunda ne düşünüyorsun?","What do you think about when you touch me?");
-ct(2,"Seni en çok hangi bakışım ele geçirir?","Which of my looks gets to you most?");
 ct(2,"Birlikte tek başımıza kalsak ilk 5 dakikada ne yapardın?","If we were alone together, what would you do in the first 5 minutes?");
 ct(2,"Beni neyle şaşırtmak istersin?","How would you like to surprise me?");
 ct(2,"Vücudumun hangi yerini en çok seviyorsun?","Which part of my body do you love most?");

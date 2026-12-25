@@ -16,7 +16,8 @@ const L={
   pWait:'{n} henüz kamerasını açmadı',pCam:'{n} kamerasını kapattı',pMic:'{n} mikrofonunu kapattı',
   setH:'Görüntülü ayarları',q:'Gönderdiğin kalite',qUhd:'4K',qMax:'1080p',qHd:'720p',qLow:'Az veri',use:'Gönderirken saatte en fazla {n} GB harcar.',camMax:'Bu kamera en fazla {n} veriyor.',fit:'Karşı görüntü',cover:'Ekranı doldur',contain:'Tamamını göster',camSel:'Kamera',micSel:'Mikrofon',torch:'Flaş ışığı',on:'Açık',off:'Kapalı',
   sOut:'Giden',sIn:'Gelen',direct:'Doğrudan bağlantı',relay:'Aktarmalı bağlantı (kalite sınırlı)',task:'Görev penceresi',
-  unsafe:'Bu bağlantı partnerinden gelmiyor olabilir, engellendi. Odadan çıkıp yeni oda kurun.'},
+  unsafe:'Bu bağlantı partnerinden gelmiyor olabilir, engellendi. Odadan çıkıp yeni oda kurun.',
+  old:'Partnerinin uygulaması eski sürümde. O cihazda uygulamayı kapatıp açın, sonra yeni oda kurun.',slow:'Bağlantı uzun sürüyor. İkiniz de Wi‑Fi\'ye geçip yeniden deneyin.',retry:'Yeniden dene'},
  en:{call:'Video',chat:'Chat',camOn:'Turn camera on',connecting:'Connecting…',connected:'Connected',failed:'Could not connect. Try switching to Wi‑Fi.',
   typeMsg:'Type a message…',send:'Send',once:'View once',photo:'Photo',video:'Video',media:'Photo / video',tapView:'Tap to view (view once)',seen:'Seen',opened:'Opened and deleted',
   noCam:'Camera or microphone permission was not given.',tapSound:'Tap to turn sound on',close:'Close',empty:'Messages live only on these two phones and disappear when the app closes.',
@@ -26,7 +27,8 @@ const L={
   pWait:'{n} has not turned the camera on yet',pCam:'{n} turned the camera off',pMic:'{n} is muted',
   setH:'Video settings',q:'Quality you send',qUhd:'4K',qMax:'1080p',qHd:'720p',qLow:'Save data',use:'Sending uses up to {n} GB per hour.',camMax:'This camera gives {n} at most.',fit:'Partner video',cover:'Fill screen',contain:'Show all',camSel:'Camera',micSel:'Microphone',torch:'Flashlight',on:'On',off:'Off',
   sOut:'Sending',sIn:'Receiving',direct:'Direct connection',relay:'Relayed connection (limited quality)',task:'Task window',
-  unsafe:'This connection may not come from your partner, so it was blocked. Leave and create a new room.'}
+  unsafe:'This connection may not come from your partner, so it was blocked. Leave and create a new room.',
+  old:'Your partner has an old version of the app. Close and reopen it there, then create a new room.',slow:'Connecting is taking long. Both of you switch to Wi‑Fi and try again.',retry:'Try again'}
 };
 const tx=k=>((L[(typeof LANG!=='undefined'&&LANG)||'tr']||L.tr)[k]);
 const uid=()=>Math.random().toString(36).slice(2,10)+Date.now().toString(36);
@@ -183,7 +185,8 @@ function buildUI(){
  .vset select{width:100%;padding:13px;border-radius:14px;border:1px solid var(--line);background:var(--surf2);color:var(--txt);font:15px inherit;font-family:inherit}
  .vset .use{font-size:12px;color:var(--mut);text-align:center;margin:-4px 0 0}
  .vset .st{font-size:12px;color:var(--mut);line-height:1.6;text-align:center;font-variant-numeric:tabular-nums;min-height:38px}
- #vc .msg{position:absolute;inset:0;display:grid;place-items:center;color:#fff;font-size:15px;text-align:center;padding:20px;pointer-events:none}
+ #vc .rty{pointer-events:auto;margin-top:12px;border:0;border-radius:99px;background:#fff;color:#1a1114;font:600 15px inherit;font-family:inherit;padding:11px 20px}
+ #vc .msg{align-content:center;position:absolute;inset:0;z-index:1;display:grid;place-items:center;color:#fff;font-size:15px;text-align:center;padding:20px;pointer-events:none}
  #vc .tap{pointer-events:auto;background:rgba(0,0,0,.6);border:0;color:#fff;padding:12px 18px;border-radius:99px;font:600 15px inherit}
  #chat{position:fixed;inset:0;z-index:30;background:var(--bg);display:none;flex-direction:column;padding:calc(env(safe-area-inset-top) + 10px) 14px calc(env(safe-area-inset-bottom) + 10px)}
  body.chat-on #chat{display:flex}
@@ -358,7 +361,7 @@ function drawBar(){
  v.style.display=R.mode==='call'?'':'none';
  v.className=R.videoOpen?'on':'';v.textContent='📹 '+tx('call');
  c.innerHTML='💬 '+tx('chat')+(R.unread?`<span class="badge">${R.unread}</span>`:'');
- ui.bar.querySelector('#rtcst').textContent=R.status==='connected'?'':(R.status==='failed'||R.status==='unsafe'?'⚠︎':tx('connecting'));
+ ui.bar.querySelector('#rtcst').textContent=R.status==='connected'?'':(['failed','unsafe','old'].includes(R.status)?'⚠︎':tx('connecting'));
  const set=(a,ic,label,cls)=>{const b=ui.vc.querySelector(`.ctl [data-a=${a}]`);b.className=cls||'';b.setAttribute('aria-label',label);b.title=label;if(b._h!==ic){b._h=ic;b.innerHTML=ic}};
  set('mic',R.micOn?I.mic:I.micOff,tx('mic'),R.micOn?'':'off');
  set('cam',R.camOn?I.cam:I.camOff,tx('cam'),R.camOn?'':'off');
@@ -369,7 +372,8 @@ function drawBar(){
  set('end',I.end,tx('end'),'end');
  ui.vc.querySelector('.minb').textContent='⌄ '+tx('mini');
  const hr=hasRemote(),nm=k=>tx(k).replace('{n}',()=>R.partner);
- if(!ui.vmsg.querySelector('.tap'))ui.vmsg.textContent=R.status==='unsafe'?tx('unsafe'):R.status==='failed'?tx('failed'):R.status!=='connected'?tx('connecting'):(hr||R.swap)?'':(R.peer&&R.peer.open?(R.peer.cam?tx('connecting'):nm('pCam')):nm('pWait'));
+ if(!ui.vmsg.querySelector('.tap'))ui.vmsg.textContent=['unsafe','old','failed'].includes(R.status)?tx(R.status):R.status!=='connected'?tx(R.slow?'slow':'connecting'):(hr||R.swap)?'':(R.peer&&R.peer.open?(R.peer.cam?tx('connecting'):nm('pCam')):nm('pWait'));
+ if(R.status==='failed'||(R.status==='connecting'&&R.slow)){const b=el('button',{class:'rty'},escH(tx('retry')));b.onclick=()=>{R.slow=false;R.status='connecting';restart();watchSlow();drawBar()};ui.vmsg.appendChild(b)}
  ui.rv.classList.toggle('hid',!hr);
  ui.pst.className='pst'+(R.status==='connected'&&R.peer&&R.peer.open&&!R.peer.mic?' on':'');ui.pst.textContent=nm('pMic');
  ui.lv.style.display=R.camOn?'':'none';ui.lv.classList.toggle('back',!R.front);
@@ -413,7 +417,7 @@ async function trusted(kind,o){
   return true;
  }catch(e){return false}
 }
-function blocked(){if(R.status!=='connected'){R.status='unsafe';drawBar();drawChat()}}
+function blocked(o){if(R.status!=='connected'){R.status=typeof o.k==='string'?'unsafe':'old';drawBar();drawChat()}}
 
 /* ---------- bağlantı ---------- */
 function newPc(ice){
@@ -444,11 +448,13 @@ function newPc(ice){
  pc.ondatachannel=e=>setupDc(e.channel);
  return pc;
 }
+/* 25 saniyede bağlanamazsa kullanıcıya nedenini ve yeniden dene düğmesini gösterir */
+function watchSlow(){clearTimeout(R.slowT);R.slow=false;R.slowT=setTimeout(()=>{if(R.code&&R.status==='connecting'){R.slow=true;drawBar()}},25000)}
 function waitIce(pc){return new Promise(res=>{if(pc.iceGatheringState==='complete')return res();const t=setTimeout(res,4000);pc.addEventListener('icegatheringstatechange',()=>{if(pc.iceGatheringState==='complete'){clearTimeout(t);res()}})})}
 function addLocal(pc){if(R.local)R.local.getTracks().forEach(t=>{try{pc.addTrack(t,R.local)}catch(e){}})}
 function closePc(){R.peer=null;try{R.dc&&R.dc.close()}catch(e){}try{R.pc&&R.pc.close()}catch(e){}R.pc=null;R.dc=null;if(ui&&ui.rv)ui.rv.srcObject=null}
 async function makeOffer(){
- const g=++R.gen;closePc();R.status='connecting';drawBar();
+ const g=++R.gen;closePc();R.status='connecting';watchSlow();drawBar();
  const ice=await getIce();if(g!==R.gen)return;
  const pc=R.pc=newPc(ice);
  setupDc(pc.createDataChannel('c',{ordered:true}));
@@ -460,7 +466,7 @@ async function makeOffer(){
  RT.update(R.code,{ro});
 }
 async function answer(ro){
- const g=++R.gen;closePc();R.answeredId=ro.id;R.status='connecting';drawBar();
+ const g=++R.gen;closePc();R.answeredId=ro.id;R.status='connecting';watchSlow();drawBar();
  const ice=await getIce();if(g!==R.gen)return;
  const pc=R.pc=newPc(ice);
  addLocal(pc);
@@ -491,13 +497,13 @@ R.sync=function(code,seat,raw,mode,players){
   if((!R.pc&&!R.pending)||hi!==R.hiSeen||(R.pc&&R.pc.connectionState==='failed')){R.hiSeen=hi;R.pending=true;makeOffer().catch(()=>{}).finally(()=>{R.pending=false})}
   else if(R.pc){const ra=parseSig(raw.ra);if(ra&&ra.id===R.offerId&&R.pc.signalingState==='have-local-offer'&&R.checking!==ra.s){
    const pc=R.pc;R.checking=ra.s;
-   trusted('ra',ra).then(ok=>{if(R.pc!==pc||pc.signalingState!=='have-local-offer')return;if(!ok){blocked();return}pc.setRemoteDescription({type:'answer',sdp:ra.sdp}).catch(()=>{})});
+   trusted('ra',ra).then(ok=>{if(R.pc!==pc||pc.signalingState!=='have-local-offer')return;if(!ok){blocked(ra);return}pc.setRemoteDescription({type:'answer',sdp:ra.sdp}).catch(()=>{})});
   }}
  }else{
   const ro=parseSig(raw.ro);
   if(ro&&ro.id!==R.answeredId&&R.checking!==ro.s){
    R.checking=ro.s;
-   trusted('ro',ro).then(ok=>{if(R.code!==code||R.checking!==ro.s)return;if(!ok){blocked();return}answer(ro).catch(()=>{})});
+   trusted('ro',ro).then(ok=>{if(R.code!==code||R.checking!==ro.s)return;if(!ok){blocked(ro);return}answer(ro).catch(()=>{})});
   }
  }
  drawBar();drawChat();
@@ -864,7 +870,7 @@ function drawChat(){
  const open=R.dc&&R.dc.readyState==='open';
  c.querySelector('[data-a=send]').disabled=!open;
  const list=c.querySelector('.list');
- if(!R.msgs.length){ui.nodes.clear();list.innerHTML=`<p class="empty">${escH(open?tx('empty'):tx(R.status==='unsafe'?'unsafe':'connecting'))}</p>`;return}
+ if(!R.msgs.length){ui.nodes.clear();list.innerHTML=`<p class="empty">${escH(open?tx('empty'):tx(['unsafe','old'].includes(R.status)?R.status:'connecting'))}</p>`;return}
  const em=list.querySelector('.empty');if(em)em.remove();
  const atEnd=list.scrollHeight-list.scrollTop-list.clientHeight<80;
  const keep=new Set();

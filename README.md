@@ -79,4 +79,6 @@ node tests/test.js
 - Oda kodunu bilen kişi isimleri ve görev durumunu okuyabilir, odayı bozabilir; kodu yalnızca partnerinizle paylaşın.
 - Uygulama, telefonun kendi ekran görüntüsünü ya da ekran kaydını engelleyemez ve algılayamaz.
 
-Görev metni ya da bağlantı kuralı değişince `index.html` içindeki `VER` ve `sw.js` içindeki sürüm artırılır.
+## Yayın
+
+Her yayında `index.html` içindeki `VER` ve `sw.js` içindeki `tod-v` numarası birlikte artırılır (test denetler). Uygulama yeni sürümü açılışta arka planda indirir ve ana ekrandayken kendiliğinden yenilenir; sürüm numarası ana ekranın altında yazar.

@@ -51,7 +51,6 @@ D(2,"{p}'ye boydan çektiğin bir fotoğraf gönder (giyinik, çekici bir pozda)
 D(2,"{p}'ye bacaklarının ya da ayaklarının fotoğrafını gönder.","Send {p} a photo of your legs or feet.");
 D(2,"{p}'ye dudaklarının yakın çekim fotoğrafını gönder.","Send {p} a close-up photo of your lips.");
 D(2,"{p}'ye yataktan çektiğin bir fotoğraf gönder.","Send {p} a photo taken from your bed.");
-D(2,"{p}'ye nefesini duyuracak şekilde bir sesli mesaj bırak.","Leave {p} a voice note where they can hear your breathing.");
 D(2,"{p}'ye en çok neresini öpmek istediğini yaz.","Write {p} where you most want to kiss them.");
 D(2,"{p}'ye bir sonraki buluşmanızda onu nasıl soyacağını yaz (yavaş yavaş).","Write {p} how you'll undress them slowly next time you meet.");
 D(2,"{p}'ye göğüs hizasından boyuna kadar çekilmiş bir fotoğraf gönder (giyinik).","Send {p} a photo from chest to neck (clothed).");
@@ -135,7 +134,6 @@ D(1,"{p}'ye en sevdiğin sesli notu 10 saniyede söyle: 'seni seviyorum'.","Send
 D(1,"{p}'ye ayakkabılarının ya da çoraplarının komik bir fotoğrafını gönder.","Send {p} a funny photo of your shoes or socks.");
 D(1,"{p}'ye bir şarkı gönder ve neden onu düşündürdüğünü yaz.","Send {p} a song and write why it reminds you of them.");
 D(1,"{p}'ye iyi geceler dileyen yaratıcı bir mesaj yaz.","Write {p} a creative good-night message.");
-D(2,"{p}'ye kendini öpüyormuş gibi bir selfie gönder (elinin üstü).","Send {p} a selfie kissing the back of your hand.");
 D(2,"{p}'ye yatakta uyanırken çektiğin bir fotoğraf gönder.","Send {p} a photo taken as you wake up in bed.");
 D(2,"{p}'ye belini ve karnını gösteren bir fotoğraf gönder (giyinik).","Send {p} a photo showing your waist and stomach (clothed).");
 D(2,"{p}'ye dudaklarını ısırdığın bir selfie gönder.","Send {p} a selfie biting your lip.");

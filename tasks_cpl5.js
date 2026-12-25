@@ -114,7 +114,6 @@ T(4,"Yatakta söyleyemediğin ama söylemek istediğin bir kelime var mı?","Is 
 D(4,"{p}'nin her yerini öp ve bacak arasına yaklaş.","Kiss all over {p} and approach between their legs.");
 D(4,"{p}'nin iç çamaşırını dişlerinle indir ve ona oral seks yap.","Pull {p}'s underwear down with your teeth and go down on them.");
 D(4,"{p}'nin tüm vücudunu yağla ve parmaklarınla onu çıldırt.","Oil {p}'s whole body and make them feel amazing with your fingers.");
-D(4,"{p}'yi bacaklarını açmış şekilde yatır ve onu bakışlarınla bitir.","Lay {p} with legs open and nearly finish them with just your gaze.");
 D(4,"{p}'nin ellerini bağla ve ona istediğin şekilde zevk ver.","Tie {p}'s hands and make them feel good however you want.");
 D(4,"{p}'nin üzerinde yavaşça kayarak ona keyif ver.","Glide slowly on {p} to make them feel good.");
 D(4,"{p}'nin bacaklarını kendi bacaklarının arasına alıp sevişin.","Take {p}'s legs between yours and make love.");
