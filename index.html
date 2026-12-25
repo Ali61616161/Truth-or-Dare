@@ -372,7 +372,7 @@ function start(){
 
 /* ---------- Çevrimiçi eşleşme ---------- */
 function countAll(o){return Array.isArray(o)?o.length:(o&&typeof o==='object'?Object.values(o).reduce((a,x)=>a+countAll(x),0):0)}
-const VER=40;   // her yayında artır; sw.js ile aynı olmalı. İki telefon aynı sürümde değilse oda açılmaz
+const VER=41;   // her yayında artır; sw.js ile aynı olmalı. İki telefon aynı sürümde değilse oda açılmaz
 const SIG=()=>countAll(TASKS)+'.'+VER;
 function genCode(){const c='ABCDEFGHJKLMNPQRSTUVWXYZ23456789';return Array.from(crypto.getRandomValues(new Uint8Array(6)),x=>c[x%32]).join('')}   // tahmin edilemeyen kod
 function onlineSetup(m,keep){
