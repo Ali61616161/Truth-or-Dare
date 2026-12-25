@@ -14,7 +14,7 @@ const L={
   tooBig:'Video çok büyük (en fazla 200 MB). Daha kısa bir video seç.',badFile:'Bu dosya açılamadı.',onlyFor:'Sadece sana',
   cam:'Kamera',full:'Tam ekran',unfull:'Küçült',set:'Ayarlar',camBusy:'Kamera başka bir uygulamada açık olabilir. Onu kapatıp yeniden dene.',noVid:'Kamera açılamadı, yalnızca ses gidiyor.',
   pWait:'{n} henüz kamerasını açmadı',pCam:'{n} kamerasını kapattı',pMic:'{n} mikrofonunu kapattı',
-  setH:'Görüntülü ayarları',q:'Gönderdiğin kalite',qMax:'En yüksek',qHd:'HD',qLow:'Az veri',fit:'Karşı görüntü',cover:'Ekranı doldur',contain:'Tamamını göster',camSel:'Kamera',micSel:'Mikrofon',torch:'Flaş ışığı',on:'Açık',off:'Kapalı',
+  setH:'Görüntülü ayarları',q:'Gönderdiğin kalite',qUhd:'4K',qMax:'1080p',qHd:'720p',qLow:'Az veri',use:'Gönderirken saatte en fazla {n} GB harcar.',camMax:'Bu kamera en fazla {n} veriyor.',fit:'Karşı görüntü',cover:'Ekranı doldur',contain:'Tamamını göster',camSel:'Kamera',micSel:'Mikrofon',torch:'Flaş ışığı',on:'Açık',off:'Kapalı',
   sOut:'Giden',sIn:'Gelen',direct:'Doğrudan bağlantı',relay:'Aktarmalı bağlantı (kalite sınırlı)',task:'Görev penceresi'},
  en:{call:'Video',chat:'Chat',camOn:'Turn camera on',connecting:'Connecting…',connected:'Connected',failed:'Could not connect. Try switching to Wi‑Fi.',
   typeMsg:'Type a message…',send:'Send',once:'View once',photo:'Photo',video:'Video',media:'Photo / video',tapView:'Tap to view (view once)',seen:'Seen',opened:'Opened and deleted',
@@ -23,7 +23,7 @@ const L={
   tooBig:'Video is too large (max 200 MB). Pick a shorter one.',badFile:'This file could not be opened.',onlyFor:'Only for you',
   cam:'Camera',full:'Full screen',unfull:'Shrink',set:'Settings',camBusy:'The camera may be open in another app. Close it and try again.',noVid:'Camera could not start, sending audio only.',
   pWait:'{n} has not turned the camera on yet',pCam:'{n} turned the camera off',pMic:'{n} is muted',
-  setH:'Video settings',q:'Quality you send',qMax:'Highest',qHd:'HD',qLow:'Save data',fit:'Partner video',cover:'Fill screen',contain:'Show all',camSel:'Camera',micSel:'Microphone',torch:'Flashlight',on:'On',off:'Off',
+  setH:'Video settings',q:'Quality you send',qUhd:'4K',qMax:'1080p',qHd:'720p',qLow:'Save data',use:'Sending uses up to {n} GB per hour.',camMax:'This camera gives {n} at most.',fit:'Partner video',cover:'Fill screen',contain:'Show all',camSel:'Camera',micSel:'Microphone',torch:'Flashlight',on:'On',off:'Off',
   sOut:'Sending',sIn:'Receiving',direct:'Direct connection',relay:'Relayed connection (limited quality)',task:'Task window'}
 };
 const tx=k=>((L[(typeof LANG!=='undefined'&&LANG)||'tr']||L.tr)[k]);
@@ -32,10 +32,11 @@ const fid=()=>(uid()+uid()).replace(/[^a-z0-9]/g,'').slice(0,16).padEnd(16,'0');
 const R=window.RTC={pc:null,dc:null,code:null,seat:0,mode:null,offerId:null,answeredId:null,hiSeen:null,local:null,msgs:[],unread:0,gen:0,
  incoming:{},status:'idle',partner:'',polite:false,makingOffer:false,front:true,camOn:false,micOn:true,videoOpen:false,chatOpen:false,mini:false,autoMini:false,miniPos:null,
  full:false,swap:false,corner:'br',peer:null,q:'max',fit:'cover',camId:null,micId:null,torch:false};
-try{const o=JSON.parse(localStorage.getItem('tod_vc')||'{}');if(['max','hd','low'].includes(o.q))R.q=o.q;if(o.fit==='contain')R.fit='contain'}catch(e){}
+try{const o=JSON.parse(localStorage.getItem('tod_vc')||'{}');if(['uhd','max','hd','low'].includes(o.q))R.q=o.q;if(o.fit==='contain')R.fit='contain'}catch(e){}
 const saveVc=()=>{try{localStorage.setItem('tod_vc',JSON.stringify({q:R.q,fit:R.fit}))}catch(e){}};
-/* Gönderilen görüntü: en yüksek = 1080p; ağ ya da telefon yetişmezse tarayıcı kendiliğinden düşürür */
-const Q={max:{w:1920,h:1080,b:6e6},hd:{w:1280,h:720,b:2.5e6},low:{w:640,h:360,b:6e5}};
+/* Gönderilen görüntü (b = saniyede en fazla bit). Kamera, ağ ya da telefon yetişmezse tarayıcı kendiliğinden düşürür */
+const Q={uhd:{w:3840,h:2160,b:12e6},max:{w:1920,h:1080,b:5e6},hd:{w:1280,h:720,b:2e6},low:{w:640,h:360,b:5e5}};
+const gbh=q=>Q[q].b*3600/8/1e9;
 const RELAY_MAX=2.5e6;   // aktarma sunucusunun aylık kotası çabuk bitmesin
 const svg=d=>`<svg viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round">${d}</svg>`;
 const I={
@@ -178,6 +179,7 @@ function buildUI(){
  .vset .sg button{flex:1;border:0;border-radius:12px;background:none;color:var(--mut);font:600 14px inherit;font-family:inherit;padding:11px 6px}
  .vset .sg button.on{background:var(--acc);color:#fff}
  .vset select{width:100%;padding:13px;border-radius:14px;border:1px solid var(--line);background:var(--surf2);color:var(--txt);font:15px inherit;font-family:inherit}
+ .vset .use{font-size:12px;color:var(--mut);text-align:center;margin:-4px 0 0}
  .vset .st{font-size:12px;color:var(--mut);line-height:1.6;text-align:center;font-variant-numeric:tabular-nums;min-height:38px}
  #vc .msg{position:absolute;inset:0;display:grid;place-items:center;color:#fff;font-size:15px;text-align:center;padding:20px;pointer-events:none}
  #vc .tap{pointer-events:auto;background:rgba(0,0,0,.6);border:0;color:#fff;padding:12px 18px;border-radius:99px;font:600 15px inherit}
@@ -522,6 +524,23 @@ function dcSend(o){try{if(R.dc&&R.dc.readyState==='open'){R.dc.send(JSON.stringi
 /* ---------- görüntülü ---------- */
 const videoC=()=>{const q=Q[R.q],c={width:{ideal:q.w},height:{ideal:q.h},frameRate:{ideal:30,max:30}};if(R.camId)c.deviceId={exact:R.camId};else c.facingMode=R.front?'user':'environment';return c};
 const audioC=()=>{const c={echoCancellation:true,noiseSuppression:true,autoGainControl:true};if(R.micId)c.deviceId={exact:R.micId};return c};
+/* İstenen çözünürlük açılamazsa kameranın kendi varsayılanıyla dener */
+async function getCam(audio){
+ const c=audio?{audio}:{},g=v=>navigator.mediaDevices.getUserMedia(Object.assign({video:v},c));
+ try{return await g(videoC())}catch(e){if(e&&e.name==='NotAllowedError')throw e;const v=videoC();delete v.width;delete v.height;delete v.frameRate;return g(v)}
+}
+/* Telefonun donanımla kodlayabildiği en verimli biçim: aynı kalite için daha az veri ve pil. Bulunamazsa tarayıcının seçimi kalır */
+const codecMemo={};
+function bestCodec(){
+ const q=R.q;return codecMemo[q]=codecMemo[q]||(async()=>{
+  const mc=navigator.mediaCapabilities;if(!mc||!mc.encodingInfo)return null;
+  for(const m of ['video/H265','video/VP9'].concat(q==='uhd'?['video/H264']:[])){
+   try{const video={contentType:m,width:Q[q].w,height:Q[q].h,bitrate:Q[q].b,framerate:30},a=await mc.encodingInfo({type:'webrtc',video}),b=await mc.decodingInfo({type:'webrtc',video});
+    if(a.supported&&a.powerEfficient&&b.supported&&b.powerEfficient)return m}catch(e){}
+  }
+  return null;
+ })();
+}
 const vTrack=()=>R.local&&R.local.getVideoTracks()[0]||null;
 const senderOf=kind=>{const t=R.pc&&R.pc.getTransceivers().find(t=>t.receiver.track.kind===kind&&/send/.test(t.direction));return t?t.sender:null};
 async function sendTrack(tr){   // var olan yolu kullanır; yoksa yeni yol açılır ve bağlantı kendiliğinden yenilenir
@@ -533,7 +552,7 @@ async function startCam(){
  if(R.starting)return;R.starting=true;const code=R.code;
  try{
   let st;
-  try{st=await navigator.mediaDevices.getUserMedia({video:videoC(),audio:audioC()})}
+  try{st=await getCam(audioC())}
   catch(e){
    if(e&&e.name==='NotAllowedError')throw e;
    st=await navigator.mediaDevices.getUserMedia({audio:true});alert(tx('noVid'));   // kamera meşgul ya da yok: en azından ses gitsin
@@ -552,7 +571,7 @@ async function openVideo(){
  if(!R.local||R.starting)return false;R.starting=true;const local=R.local,old=vTrack();
  try{
   if(old){local.removeTrack(old);old.stop()}
-  const nt=(await navigator.mediaDevices.getUserMedia({video:videoC()})).getVideoTracks()[0];
+  const nt=(await getCam()).getVideoTracks()[0];
   if(R.local!==local){nt.stop();return false}
   local.addTrack(nt);watchTrack(nt);R.camOn=true;R.torch=false;
   await sendTrack(nt);ui.lv.srcObject=local;ui.lv.play().catch(()=>{});return true;
@@ -564,7 +583,10 @@ async function applyQuality(){
  let cap=Q[R.q].b;
  try{const r=await R.route();if(r&&(r.local==='relay'||r.remote==='relay'))cap=Math.min(cap,RELAY_MAX)}catch(e){}
  const set=async(s,f)=>{try{if(!s||!s.track)return;const p=s.getParameters();if(!p.encodings||!p.encodings.length)return;f(p);await s.setParameters(p)}catch(e){}};
- await set(v,p=>{p.encodings[0].maxBitrate=cap;p.encodings[0].maxFramerate=30;p.degradationPreference='balanced'});
+ const lim=p=>{p.encodings[0].maxBitrate=cap;p.encodings[0].maxFramerate=30;p.degradationPreference='balanced'};
+ await set(v,lim);
+ const m=await bestCodec();
+ if(m&&R.pc===pc)await set(v,p=>{lim(p);const c=(p.codecs||[]).find(c=>c.mimeType.toLowerCase()===m.toLowerCase());if(c)p.encodings[0].codec={mimeType:c.mimeType,clockRate:c.clockRate,...(c.sdpFmtpLine?{sdpFmtpLine:c.sdpFmtpLine}:{})}});   // desteklemeyen tarayıcı bunu yok sayar
  await set(a,p=>{p.encodings[0].maxBitrate=64000});
 }
 /* Görüşme sürerken ekran kararmasın */
@@ -623,6 +645,7 @@ async function openSettings(){
   if(st&&dt)st.innerHTML=[line('sOut',R.camOn&&o,Math.max(0,n.o-last.o)/dt),line('sIn',hasRemote()&&i,Math.max(0,n.i-last.i)/dt),r?tx(r.local==='relay'||r.remote==='relay'?'relay':'direct'):''].filter(Boolean).map(escH).join('<br>');
   last=n;
  };
+ const capNote=vt=>{const s=vt&&vt.getSettings();return R.q==='uhd'&&s&&s.width&&Math.max(s.width,s.height)<3200?' '+escH(tx('camMax').replace('{n}',s.width+'×'+s.height)):''};
  const draw=async()=>{
   let dev=[];try{dev=await navigator.mediaDevices.enumerateDevices()}catch(e){}
   const cams=dev.filter(d=>d.kind==='videoinput'&&d.deviceId),mics=dev.filter(d=>d.kind==='audioinput'&&d.deviceId);
@@ -631,7 +654,8 @@ async function openSettings(){
   const seg=(n,cur,o)=>`<div class="sg" data-n="${n}">${o.map(([v,l])=>`<button data-v="${v}" class="${cur===v?'on':''}">${escH(l)}</button>`).join('')}</div>`;
   const sel=(n,cur,l)=>`<select data-n="${n}">${l.map((d,k)=>`<option value="${escH(d.deviceId)}"${d.deviceId===cur?' selected':''}>${escH(d.label||tx(n)+' '+(k+1))}</option>`).join('')}</select>`;
   const st=box.querySelector('.st'),keep=st?st.innerHTML:'';
-  box.innerHTML=`<h2>${escH(tx('setH'))}</h2><div class="lb">${escH(tx('q'))}</div>${seg('q',R.q,[['max',tx('qMax')],['hd',tx('qHd')],['low',tx('qLow')]])}
+  box.innerHTML=`<h2>${escH(tx('setH'))}</h2><div class="lb">${escH(tx('q'))}</div>${seg('q',R.q,[['uhd',tx('qUhd')],['max',tx('qMax')],['hd',tx('qHd')],['low',tx('qLow')]])}
+  <div class="use">${escH(tx('use').replace('{n}',num(gbh(R.q))))}${capNote(vt)}</div>
   <div class="lb">${escH(tx('fit'))}</div>${seg('fit',R.fit,[['cover',tx('cover')],['contain',tx('contain')]])}
   ${cams.length>1?`<div class="lb">${escH(tx('camSel'))}</div>${sel('camSel',cv,cams)}`:''}${mics.length>1?`<div class="lb">${escH(tx('micSel'))}</div>${sel('micSel',ca,mics)}`:''}
   ${tor?`<div class="lb">${escH(tx('torch'))}</div>${seg('torch',R.torch?'1':'0',[['0',tx('off')],['1',tx('on')]])}`:''}
@@ -642,7 +666,11 @@ async function openSettings(){
   const b=e.target.closest('.sg button');if(!b||R.starting)return;const n=b.parentNode.dataset.n,v=b.dataset.v;
   if(n==='fit'){R.fit=v;saveVc();drawBar()}
   if(n==='torch'){try{await vTrack().applyConstraints({advanced:[{torch:v==='1'}]});R.torch=v==='1'}catch(x){}}
-  if(n==='q'&&R.q!==v){R.q=v;saveVc();const t=vTrack();if(t){try{await t.applyConstraints(videoC())}catch(x){await openVideo()}}applyQuality()}
+  if(n==='q'&&R.q!==v){
+   const up=Q[v].w>Q[R.q].w,t=vTrack();R.q=v;saveVc();
+   if(t){let ok=!up;if(ok)try{await t.applyConstraints(videoC())}catch(x){ok=false}   // yükseltirken kamera yeniden açılır: bazı telefonlar aksi hâlde küçük görüntüyü büyütür
+    if(!ok&&!await openVideo())alert(tx('camBusy'))}
+   applyQuality()}
   draw();
  });
  m.addEventListener('change',async e=>{
