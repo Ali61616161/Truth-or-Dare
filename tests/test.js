@@ -39,6 +39,8 @@ for(const f of files){
  ok(new RegExp(' '+f.replace('.','\\.')+' ').test(read('.github/workflows/pages.yml')),f+' yayın listesinde');
 }
 
+ok((/const VER=(\d+)/.exec(html)||[])[1]===(/tod-v(\d+)/.exec(read('sw.js'))||[])[1],'VER ile sw.js sürümü aynı');
+
 /* ---------- 2. Görev verisi ---------- */
 const A=app(),T=A.run('TASKS'),E=A.run('TASKS_EN');
 const TAG=/^(?:([ek])(?:>([ek]))?)?([!*~^@%&])?\|/,SH=/^([SPBA])([ek])?(?:>([ek]))?\|/;

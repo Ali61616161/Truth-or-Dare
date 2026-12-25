@@ -27,13 +27,11 @@ D(3,"{p} izlerken tenine yağ ya da losyon sür ve yavaşça yay (ne kadar açı
 D(3,"Yataktan kalk ve iç çamaşırınla {p}'ye doğru, kameraya yürü.","Get out of bed and walk to the camera in your underwear for {p}.");
 D(3,"{p}'nin gözü önünde göğsünü ve karnını ellerinle sıvazla.","Run your hands over your chest and stomach for {p}.");
 D(3,"{p}'ye ıslak bir havluyla ya da duş sonrası görünümünle poz ver.","Pose in a damp towel or fresh from the shower for {p}.");
-D(3,"Işığı kıs ve {p} için gölgelerin arasında soyun.","Dim the light and undress in shadow for {p}.");
 D(3,"{p}'ye bacak bacak üstüne atıp iç çamaşırının kenarını göster.","Cross your legs and show the edge of your underwear to {p}.");
 D(3,"{p}'ye onun hangi hâlinin seni en çok çektiğini söyle.","Tell {p} which side of them attracts you most.");
 D(3,"{p}'ye kameraya dönük bir omuz ve sırt çıplak pozu ver.","Give {p} a bare shoulder and back pose toward the camera.");
 D(3,"k|{p} için 1 dakikalık yavaş bir soyunma dansı yap.","k|Give {p} a slow one-minute striptease.");
 D(3,"{p}'nin müzik seçmesine izin ver ve ona göre hareket et.","Let {p} pick the music and move to it.");
-D(3,"Gözlerini {p}'ye dik ve kemerini yavaşça çıkar.","Lock eyes with {p} and take off your belt.");
 D(3,"Kamerayı ayaklarından başına doğru yavaşça gezdir; {p} her yerini görsün.","Sweep the camera from your feet up to your head for {p}.");
 D(3,"{p}'ye şu an ne giydiğini kaldırıp göstererek anlat.","Show {p} what you're wearing by lifting the edge.");
 D(3,"{p}'ye yan yana olsanız bu geceyi nasıl geçirmek istediğini anlat.","Tell {p} how you'd spend tonight if you were together.");
@@ -43,7 +41,6 @@ D(3,"Ayağa kalk, {p}'nin gözü önünde bir parçayı çıkar ve yavaşça yer
 D(3,"e|{p}'ye üstsüz poz ver ve kaslarını göster.","e|Pose shirtless and flex for {p}.");
 D(3,"k|{p}'ye sutyeninle poz ver ve saçını geri at.","k|Pose in your bra and toss your hair back for {p}.");
 D(3,"e|Pantolonunu çıkar ve {p} için iç çamaşırınla bir tur dön.","e|Take off your pants and spin in your underwear for {p}.");
-D(3,"k|{p}'ye külotunla kameraya sırtını dön ve omzunun üstünden bak.","k|Turn your back in panties and look over your shoulder at {p}.");
 D(3,"e|{p}'ye kasığına doğru kayan elinle poz ver (iç çamaşırlı).","e|Pose with your hand sliding toward your groin, underwear on, for {p}.");
 D(3,"k|{p}'ye ellerini göğüslerine ve beline gezdirerek poz ver (iç çamaşırlı).","k|Pose running your hands over your breasts and waist, underwear on, for {p}.");
 
@@ -66,7 +63,6 @@ D(4,"{p}'nin seni izleyerek kendine dokunmasına izin ver, sen de ona bak.","Let
 D(4,"Kendine yavaşça dokun ve her dokunuşu {p}'ye anlat.","Slowly touch yourself and narrate each touch for {p}.");
 D(4,"{p}'nin gözü önünde göğsünü ya da kasıklarını ellerinle yavaşça sıvazla.","Slowly stroke your chest or groin with your hands for {p}.");
 D(4,"{p}'nin her komutunu 3 dakika boyunca yap.","Follow every one of {p}'s commands for 3 minutes.");
-D(4,"Kendine dokunurken {p}'nin gözlerine bak ve adını söyle.","Look {p} in the eye and say their name while you touch yourself.");
 D(4,"{p} izlerken bir oyuncakla kendine dokun.","Use a toy on yourself for {p}.");
 D(4,"Yatakta, çıplak ve dizlerinin üstünde, {p}'ye gelir gibi kameraya yaklaş.","Approach the camera naked on your knees from the bed for {p}.");
 D(4,"{p} ile aynı anda kendinize dokunun ve hızı birbirinize göre ayarlayın.","Touch yourselves at the same time with {p}, matching each other's pace.");
@@ -76,7 +72,6 @@ D(4,"Bitirmeden hemen önce {p}'ye haber ver.","Tell {p} before you finish.");
 D(4,"{p} izlerken çıplak vücudunu yavaşça okşa.","Slowly caress your naked body for {p}.");
 D(4,"{p}'nin seni yönlendirmesiyle hızlan ve yavaşla.","Speed up and slow down as {p} guides you.");
 D(4,"{p}'ye kamerayı vücuduna doğru yaklaştır ve tüm vücudunu yavaşça göster.","Move the camera across your body and slowly show everything to {p}.");
-D(4,"{p}'ye 'bana bak' deyip gözlerini ayırma ve bitirene kadar devam et.","Tell {p} \"look at me\" and keep eye contact until you finish.");
 D(4,"{p} için göğsüne ve bacaklarına yağ sür, tenin parlasın.","Oil your chest and legs until they glisten for {p}.");
 D(4,"{p} ile birlikte geri sayın ve aynı anda bitirin.","Count down with {p} and finish at the same time.");
 D(4,"{p}'ye onunla yaşadığın en unutulmaz geceyi anlat.","Tell {p} about your most unforgettable night with them.");
@@ -85,14 +80,12 @@ D(4,"{p} bir poz seçsin; sen de ona göre poz ver.","Let {p} choose a position 
 D(4,"{p}'ye çıplak sırtını dön ve kalçanı ona göster.","Turn your naked back and show your hips to {p}.");
 D(4,"{p}'ye dokunmak istediğin yerleri kendi bedeninde sırayla göster.","Show on your own body, one by one, the places you want to touch {p}.");
 D(4,"{p}'ye bu gece onu nasıl bitireceğini tek tek anlat ve tepkisini izle.","Tell {p} step by step how this night will end and watch them.");
-D(4,"Kendini ellerinle hazırla ve {p}'ye nasıl olduğunu fısılda.","Prepare yourself with your hands and whisper to {p}.");
 D(4,"Yataktan duşa geç: çıplak gir ve kamerayı {p} seni görecek şekilde sabitle.","Move to the shower: step in naked and set the camera for {p}.");
 D(4,"k>e|{p}'ye bakarak göğüslerini okşa ve sana nasıl dokunmasını istediğini anlat.","k>e|Looking at {p}, caress your breasts and describe how you want to be touched.");
 D(4,"k>e|{p} için bacaklarını aç ve parmaklarınla kendine dokun.","k>e|Open your legs and touch yourself with your fingers for {p}.");
 D(4,"k>e|{p}'nin penisini kameraya göstermesine izin ver ve ona ağzınla ne yapacağını anlat.","k>e|Let {p} show you his penis and tell him what you'll do to it with your mouth.");
 D(4,"e>k|Penisini kameraya göster ve {p}'den ne yapmasını istediğini anlat.","e>k|Show your penis to the camera and tell {p} what you want her to do.");
 D(4,"e>k|{p}'nin kendine dokunmasını izle ve ona ne yapacağını anlat.","e>k|Watch {p} touch herself and tell her what you'll do to her.");
-D(4,"e>k|Kendine elinle yavaşça dokun ve gözlerini {p}'den ayırma.","e>k|Slowly stroke yourself with your hand, looking at {p}.");
 D(4,"e>k|{p}'ye onu dilinle nasıl yalayıp bitireceğini anlat.","e>k|Tell {p} how you'll lick her until she comes.");
 D(4,"e>k|Bitirmeden hemen önce {p}'nin adını söyle.","e>k|Say {p}'s name before you finish.");
 D(4,"e>e|{p} ile birbirinize bakarak kendinize dokunun.","e>e|Touch yourselves while looking at each other, with {p}.");

@@ -10,7 +10,6 @@ const M=(h,a,b)=>{T.msg.dare[h].push(a);E.msg.dare[h].push(b)};
 const Q=(h,a,b)=>{T.truth[h].push(a);E.truth[h].push(b)};
 
 /* ================= GÖRÜNTÜLÜ · ISINMA ================= */
-C(1,"A|Telefonu seni belden yukarı görecek şekilde sabitle, suyu aç ve ıslak saçlarını geriye atarken {p}'nin gözlerine bak.","A|Prop the phone so it sees you from the waist up, turn on the water and look into {p}'s eyes as you push your wet hair back.");
 C(1,"A|Buğulu cama parmağınla {p}'nin baş harfini çiz, arkasından yavaşça kameraya doğru gülümse.","A|Draw {p}'s initial on the steamy glass with your finger, then slowly smile at the camera from behind it.");
 C(1,"A|{p}'nin seçtiği bir şarkının nakaratını suyun altında söyle.","A|Sing the chorus of a song {p} picks under the water.");
 C(1,"A|{p}'ye kullandığın şampuanı ya da duş jelini göster ve kokusunu tarif et.","A|Show {p} your shampoo or shower gel and describe its scent.");
@@ -25,7 +24,6 @@ C(1,"A|Saçlarını şampuanla ve köpükten komik bir saç modeli yap; {p} puan
 C(1,"Ak|Saçını nasıl yıkadığını {p}'ye adım adım göster.","Ak|Show {p} step by step how you wash your hair.");
 C(1,"Ae|Kameraya dönük dur, kollarını yukarı kaldır ve suyun göğsünden karnına akışını {p}'ye göster.","Ae|Face the camera, raise your arms and show {p} the water running from your chest down to your stomach.");
 C(1,"P|{p} duşta: ekranı tam boy yap ve 30 saniye hiç konuşmadan sadece onu izle. Sonra en çok baktığın yeri kendi vücudunda göster.","P|{p} is in the shower: make the screen full size and watch them for 30 seconds without a word. Then point to the spot you looked at most on your own body.");
-C(1,"P|{p}'ye bir poz söyle; o pozda 10 saniye suyun altında dursun, sen de bu görüntüyü aklına kazı.","P|Name a pose; {p} holds it under the water for 10 seconds while you burn the picture into your mind.");
 C(1,"P|{p} duşa girdi diye sen de kendini serbest bırak: üstündekini çıkar ve ona sadece iç çamaşırınla el salla.","P|{p} is in the shower, so let yourself go too: take your top off and wave at them in just your underwear.");
 C(1,"P|{p}'ye duşta dinlemesi için bir şarkı aç.","P|Play {p} a song for the shower.");
 C(1,"P|{p}'ye neresini sabunlamasını istediğini işaret parmağınla kendi vücudunda göster; o da oradan başlasın.","P|Point on your own body to where you want {p} to start soaping; they start right there.");
@@ -36,11 +34,8 @@ C(1,"B|İkiniz de kameraya arkanızı dönün ve aynı anda omzunuzun üstünden
 /* ================= GÖRÜNTÜLÜ · ATEŞLİ ================= */
 C(2,"A|Kamerayı biraz geri çek ve {p}'ye baştan ayağa çıplak, suyun altında kendini göster. 10 saniye kıpırdama.","A|Pull the camera back and show {p} all of you, naked under the water, head to toe. Don't move for 10 seconds.");
 C(2,"A|Köpüklü ellerini göğsünde yavaş daireler çizerek gezdir; {p} 'yeter' diyene kadar durma.","A|Move your soapy hands over your chest in slow circles; don't stop until {p} says 'enough'.");
-C(2,"A|Duş başlığını eline al, suyu boynundan göğsüne, oradan karnına doğru yavaşça indir ve göbeğinin altında dur.","A|Take the shower head and slowly guide the water from your neck to your chest, down your stomach, and stop just below your navel.");
-C(2,"A|Kameraya sırtını dön, köpüklü ellerinle kalçalarını sabunla ve omzunun üstünden {p}'ye bak.","A|Turn your back to the camera, soap your butt with your foamy hands and look at {p} over your shoulder.");
 C(2,"A|Köpüklü elini bacağının iç tarafında yukarı doğru gezdir; {p} 'dur' deyince olduğun yerde kal.","A|Slide your soapy hand up the inside of your thigh; when {p} says 'stop', freeze right there.");
 C(2,"A|Duş jelini göğsüne damlat ve {p}'nin söylediği hızda dağıt: o 'yavaş' derse yavaş, 'hızlı' derse hızlı.","A|Drip shower gel onto your chest and spread it at the speed {p} calls: slow when they say slow, fast when they say fast.");
-C(2,"A|Gözlerini kapat ve {p}'nin ellerinin sende olduğunu düşünerek boynundan göğsüne kadar kendini okşa.","A|Close your eyes and stroke yourself from your neck to your chest, imagining {p}'s hands on you.");
 C(2,"A|Bir ayağını küvetin ya da duvarın kenarına koy ve bacağını köpükle baştan sona yavaşça sabunla.","A|Put one foot up on the edge of the tub or wall and slowly soap your whole leg from bottom to top.");
 C(2,"A|Suyu kapat, vücudundaki son köpüğü ellerinle yavaşça sıyır ve {p}'ye ıslak, çıplak halinle bir tur dön.","A|Turn off the water, slowly wipe the last of the foam off with your hands and do a full turn for {p}, wet and naked.");
 C(2,"A|Kameraya arkanı dön, hafifçe eğil ve suyu belinden kalçana doğru tut. Arkana bakarak {p}'ye gülümse.","A|Turn around, lean forward slightly and aim the water from your lower back to your butt. Smile back at {p}.");
@@ -50,14 +45,11 @@ C(2,"Ak|Göğüslerini köpükle kapla, sonra suyun köpüğü yavaş yavaş ak�
 C(2,"Ak|Göğüslerini köpüklü ellerinle kavra, yavaşça sık ve meme uçlarını parmaklarının arasında gezdir.","Ak|Cup your breasts in your soapy hands, squeeze slowly and roll your nipples between your fingers.");
 C(2,"Ak|Bacağını kenara koy, köpüğü bacağının içinden yukarı doğru sür ve tam bacak arasına gelmeden dur. {p}'ye bak.","Ak|Put your leg up, spread the foam up your inner thigh and stop just before you reach between your legs. Look at {p}.");
 C(2,"Ak|Duş başlığını göğüslerine tut ve suyun basıncını {p} söyleyene kadar artır.","Ak|Hold the shower head to your breasts and turn up the pressure until {p} tells you to stop.");
-C(2,"Ak|Saçlarını topla, kameraya yandan dön ve belinden kalçana inen kıvrımı köpüklü elinle {p}'ye göster.","Ak|Put your hair up, turn sideways to the camera and trace the curve from your waist to your hip with a soapy hand for {p}.");
-C(2,"Ae|Köpüklü elini göğsünden aşağı, kasıklarına kadar indir ve orada 10 saniye tut. Gözlerin {p}'de olsun.","Ae|Slide your soapy hand down your chest to your groin and hold it there for 10 seconds. Keep your eyes on {p}.");
 C(2,"Ae|Kamerayı geri çek, bir elini fayansa daya ve suyun göğsünden aletine kadar akışını {p}'ye izlet.","Ae|Pull the camera back, put one hand on the tiles and let {p} watch the water run from your chest down to your cock.");
 C(2,"Ae|Aletini köpükle kapla ama dokunma; sadece köpüğün yavaşça kaymasını {p}'ye izlet.","Ae|Cover your cock in foam but don't touch it; just let {p} watch the foam slowly slide off.");
 C(2,"Ae|Kollarını kaldır, karın kaslarını sık ve köpüğün kasların arasından aşağı akışını {p}'ye göster.","Ae|Raise your arms, tense your abs and show {p} the foam running down between the muscles.");
 C(2,"P|{p} duşta: ona vücudunun hangi yerini sabunlamasını istediğini sırayla işaret et; o da her yeri kamerada sabunlasın.","P|{p} is in the shower: point to each part of their body you want soaped, one by one, and they soap each on camera.");
 C(2,"P|{p} duşta diye sen de giyinik kalma: tamamen soyun ve görev bitene kadar onunla birlikte çıplak kal.","P|{p} is in the shower, so you don't stay dressed either: strip completely and stay naked with them until this task is over.");
-C(2,"P|{p}'yi suyun altında izlerken elini kendi göğsünde yavaşça gezdir ve gözlerini ondan ayırma.","P|While you watch {p} under the water, slowly run your hand over your own chest and don't take your eyes off them.");
 C(2,"P|{p}'ye 'dön' de; arkasını dönsün ve sen 'tamam' diyene kadar kalçasını sabunlasın.","P|Tell {p} to turn around; they soap their butt until you say 'okay'.");
 C(2,"P|Kendi parmağını yala ve {p}'ye o parmağı vücudunun neresinde gezdirmesini istediğini göster; o da aynısını yapsın.","P|Lick your own finger and show {p} where you want them to trail theirs; they do exactly that.");
 C(2,"P|{p}'ye suyu kapatmasını söyle ve ıslak, çıplak haliyle kameraya yaklaşmasını iste. Ona nasıl baktığını saklama.","P|Ask {p} to turn off the water and come close to the camera, wet and naked. Don't hide how you look at them.");
@@ -73,9 +65,7 @@ C(3,"A|2 dakika boyunca {p}'nin komutlarıyla kendine dokun: 'yavaş' dedikçe y
 C(3,"A|Suyun altında {p} için boşal: kameraya bakarak ve adını söyleyerek.","A|Come for {p} under the water: looking into the camera and saying their name.");
 C(3,"A|Arkanı dön, eğil ve köpüklü elini kalçalarının arasından aşağı kaydır. Omzunun üstünden {p}'ye bak.","A|Turn around, bend over and slide your soapy hand down between your cheeks. Look back at {p} over your shoulder.");
 C(3,"A|Kamerayı yere yakın koy, üstünde dur ve {p}'ye aşağıdan bakış açısıyla kendine dokun.","A|Put the camera low near the floor, stand over it and touch yourself for {p} from that angle.");
-C(3,"A|Boşalmanın eşiğine kadar gel ve tam orada dur. Devam etmek için {p}'den izin iste; izin gelene kadar dokunmak yok.","A|Bring yourself right to the edge and stop there. Ask {p} for permission to continue; no touching until they give it.");
 C(3,"A|{p}'ye en çok hangi pozisyonda onu istediğini kendi vücudunla, suyun altında göster ve o pozisyonda kendine dokun.","A|Show {p} with your own body, under the water, the position you want them in most, and touch yourself in that position.");
-C(3,"A|Suyu en sıcağa yakın aç, buharın içinde fayansa yaslan ve 1 dakika boyunca kendine {p}'nin yapacağı gibi dokun.","A|Turn the water up nearly as hot as it goes, lean on the tiles in the steam and touch yourself for a minute the way {p} would.");
 C(3,"A|Kamerayı istediği yere koyması için {p}'ye yön sor; o açıdan 1 dakika kendine dokun ve sesini kısma.","A|Ask {p} where to put the camera; touch yourself from that angle for a minute without holding back your voice.");
 C(3,"Ak|Bacaklarını aç, köpüklü parmaklarını bacak arana indir ve {p}'ye 1 dakika kendine nasıl dokunduğunu göster.","Ak|Spread your legs, slide your soapy fingers between them and show {p} for a full minute how you touch yourself.");
 C(3,"Ak|Duş başlığını bacak arana tut, basıncı ayarla ve zevkten kıvrılırken yüzünü {p}'den saklama.","Ak|Hold the shower head between your legs, set the pressure and don't hide your face from {p} as you squirm.");
@@ -86,18 +76,14 @@ C(3,"Ak|Kamerayı yere koy, üstüne çömel ve parmaklarınla kendini aç; {p} 
 C(3,"Ak|Fayansa dönüp ellerini duvara daya, kalçanı kameraya doğru it ve {p}'ye arkandan nasıl alınmak istediğini göster.","Ak|Turn to the tiles, put your hands on the wall, push your hips back to the camera and show {p} how you want to be taken from behind.");
 C(3,"Ak|Kendine dokunurken boşalmaya yaklaştığında {p}'ye söyle; o 'gel' demeden bitirmek yasak.","Ak|Tell {p} when you're getting close while touching yourself; you're not allowed to finish until they say 'come'.");
 C(3,"Ae|Köpüklü elinle aletini kavra ve {p}'nin gözlerinin içine bakarak 1 dakika yavaş yavaş okşa.","Ae|Grip your cock with a soapy hand and stroke it slowly for a minute, looking straight into {p}'s eyes.");
-C(3,"Ae|Duş başlığını aletine tut, sıcak su akarken kendini okşa ve {p}'ye inlemeni duyur.","Ae|Aim the shower head at your cock, stroke yourself as the hot water flows and let {p} hear you moan.");
 C(3,"Ae|Bir elini fayansa daya, diğeriyle kendini okşa; kameranın açısını {p} söylesin.","Ae|Put one hand on the tiles and stroke yourself with the other; {p} chooses the camera angle.");
-C(3,"Ae|Suyu kapat, köpüklü elinle boşalmanın eşiğine kadar okşa ve tam öncesinde dur. {p} izin verirse devam et.","Ae|Turn off the water, stroke yourself with a soapy hand right to the edge and stop just before. Carry on only if {p} allows it.");
 C(3,"Ae|Aletini köpükle kapla, uç kısmında parmaklarınla yavaş daireler çiz ve hızını {p}'ye bırak.","Ae|Cover your cock in foam, draw slow circles around the tip with your fingers and let {p} set the pace.");
 C(3,"Ae|Kamerayı aşağıdan tut ve aletini sabunlarken {p}'ye o açıdan baktır.","Ae|Hold the camera low and let {p} look up at you from that angle as you soap your cock.");
-C(3,"Ae|{p}'nin ağzında olduğunu hayal et ve okşarken ona ne hissettiğini yüzünle anlat; 1 dakika.","Ae|Imagine you're in {p}'s mouth and let your face tell them how it feels as you stroke yourself; one minute.");
 C(3,"Ae|Kameraya iyice yaklaştır, sertleşmiş aletinden suyun damlamasını {p}'ye 10 saniye izlet.","Ae|Bring the camera in close and let {p} watch the water drip from your hard cock for 10 seconds.");
 C(3,"Ae|Boşalırken kamerayı aletine çevir ve {p}'nin her şeyi görmesine izin ver.","Ae|Point the camera at your cock as you come and let {p} see everything.");
 C(3,"P|{p} duşta: sen de soyun ve onu izlerken kendine dokun. İkiniz de birbirinizin yüzünü görecek şekilde durun.","P|{p} is in the shower: strip and touch yourself while you watch them. Position yourselves so you can both see each other's faces.");
 C(3,"P|2 dakika boyunca {p}'yi yönet: önce nereye dokunacağını, sonra hangi hızda olacağını sen söyle. O yapacak, sen izleyeceksin.","P|Direct {p} for 2 minutes: you say where they touch first, then how fast. They do it, you watch.");
 C(3,"P|{p} kendine dokunurken sen de dokun ama ondan önce boşalmak yasak. O bitirene kadar dayan.","P|Touch yourself while {p} does, but you're not allowed to come before them. Hold out until they finish.");
-C(3,"P|{p}'ye kendini boşalmanın eşiğine getirmesini söyle ve tam orada durdur. Ne zaman devam edeceğine sen karar ver.","P|Tell {p} to bring themselves to the edge and stop them right there. You decide when they can carry on.");
 C(3,"P|{p}'ye suyun altında diz çökmesini söyle ve kameraya yaklaşıp ağzını açmasını iste. Sen de ona ne yapacağını göster.","P|Tell {p} to kneel under the water, come close to the camera and open their mouth. Show them what you'd do.");
 C(3,"P|{p}'nin vücudunda en çok dokunmak istediğin yeri kameraya yaklaşarak öp; o da o yere kendisi, senin hızında dokunsun.","P|Kiss the screen over the spot on {p}'s body you most want to touch; they touch that spot themselves, at your pace.");
 C(3,"Pe>k|{p}'ye duş başlığını bacak arasına tutmasını söyle ve onu izlerken kendini okşa.","Pe>k|Tell {p} to hold the shower head between her legs and stroke yourself while you watch her.");
@@ -110,8 +96,6 @@ C(3,"B|Aynı anda kendinize dokunun; boşalmaya ilk yaklaşan 'dur' desin, ikini
 C(3,"B|İkiniz de duş başlığını bacak aranıza tutun; suyun sıcaklığını ve basıncını {p} seçsin.","B|Both hold your shower heads between your legs; {p} chooses the temperature and pressure.");
 C(3,"B|{p} ne yaparsa aynısını yap: eli nereye inerse seninki de oraya, hangi hızdaysa sen de o hızda. 2 dakika.","B|Copy {p} exactly: wherever their hand goes, yours goes too, at the same speed. 2 minutes.");
 C(3,"B|Birlikte boşalmaya çalışın: yaklaştıkça birbirinize haber verin ve aynı anda bitirin.","B|Try to come together: tell each other as you get close and finish at the same moment.");
-C(3,"B|İkiniz de fayansa yaslanın ve kendinize dokunurken gözlerinizi kameradan ayırmayın; ilk bakışını kaçıran yavaşlamak zorunda.","B|Both lean on the tiles and keep your eyes on the camera as you touch yourselves; whoever looks away first has to slow down.");
-C(3,"Be>k|Köpüklü aletini {p}'nin göğüslerinin arasındaymış gibi okşa; o da göğüslerini birbirine bastırıp seninle aynı tempoda hareket etsin.","Be>k|Stroke your soapy cock as if it were between {p}'s breasts; she presses them together and moves in time with you.");
 C(3,"Bk>e|Parmaklarını içine sok ve {p}'nin okşama temposuna uy; o hızlanırsa sen de hızlan.","Bk>e|Slide your fingers inside and match {p}'s stroking rhythm; when he speeds up, so do you.");
 
 /* ================= MESAJ · ISINMA ================= */
@@ -119,14 +103,11 @@ M(1,"A|Buğulu aynada kendi silüetinin fotoğrafını çek ve {p}'ye gönder.",
 M(1,"A|Islak saçlarının ve çıplak omuzlarının fotoğrafını çekip gönder.","A|Send a photo of your wet hair and bare shoulders.");
 M(1,"A|Su damlalarının boynundan aşağı aktığı yakın bir fotoğraf gönder.","A|Send a close-up of water drops running down your neck.");
 M(1,"A|Buğulu cama {p}'nin adını yaz ve arkasında silüetin görünecek şekilde fotoğrafla.","A|Write {p}'s name on the steamy glass and photograph it with your silhouette behind it.");
-M(1,"A|Duşta sadece ayaklarının ve akan suyun fotoğrafını gönder; gerisini {p} hayal etsin.","A|Send a photo of just your feet and the running water; let {p} imagine the rest.");
 M(1,"A|Perdenin arkasından sadece bir bacağının göründüğü bir fotoğraf gönder.","A|Send a photo with only one leg peeking out from behind the curtain.");
 M(1,"A|10 saniyelik bir video çek: suyu aç, elini suyun altına tut ve kameraya göz kırp.","A|Film a 10-second video: turn on the water, hold your hand under it and wink at the camera.");
 M(1,"A|Köpüklü ellerinin ve kollarının fotoğrafını gönder; köpük ne kadar çoksa o kadar iyi.","A|Send a photo of your soapy hands and arms; the more foam the better.");
-M(1,"A|Islak dudaklarının yakın çekim bir fotoğrafını gönder.","A|Send a close-up of your wet lips.");
 M(1,"A|Duştan çıkmadan, ıslak sırtının aynadaki fotoğrafını gönder.","A|Before you step out, send a mirror photo of your wet back.");
 M(1,"P|{p} duşa girdi: ona yataktan, sadece iç çamaşırınla bir fotoğraf gönder.","P|{p} just got in the shower: send them a photo from bed in just your underwear.");
-M(1,"P|{p}'nin duşta olduğunu bilerek dudaklarını ısırdığın bir selfie gönder.","P|Knowing {p} is in the shower, send a selfie biting your lip.");
 M(1,"P|Kendi vücudunda, {p}'nin şu an sabunlamasını istediğin yeri işaret ettiğin bir fotoğraf gönder.","P|Send a photo pointing to the spot on your own body you want {p} to soap right now.");
 M(1,"B|Aynı anda ikiniz de buğulu aynadan bir silüet fotoğrafı gönderin.","B|Both send a silhouette photo from your steamy mirrors at the same time.");
 M(1,"B|İkiniz de ıslak saçlı bir selfie gönderin; hangisi daha çekici, ikiniz de dürüstçe oylayın.","B|Both send a wet-hair selfie; vote honestly on which is hotter.");
@@ -158,11 +139,9 @@ M(2,"B|Sırayla birbirinize bir vücut bölgesi seçin; ikiniz de o bölgenin ı
 /* ================= MESAJ · SINIRSIZ ================= */
 M(3,"A|Kendine dokunurken çektiğin 15 saniyelik 1× bir video gönder; yüzün de görünsün.","A|Send a 15-second view-once video of you touching yourself, with your face in frame.");
 M(3,"A|Boşalma anını 1× video olarak gönder; yüzün mutlaka görünsün.","A|Send the moment you come as a view-once video; your face must be in it.");
-M(3,"A|Eşiğe kadar gel ve dur; tam o anki yüzünün ve vücudunun fotoğrafını {p}'ye gönder. Devam izni ondan.","A|Bring yourself to the edge and stop; send {p} a photo of your face and body right then. Permission to continue comes from them.");
 M(3,"A|{p}'nin her mesajında bir adım ileri git: önce dokun, sonra hızlan, sonra dur. Her adımı 5 saniyelik videoyla gönder.","A|Go one step further with each message from {p}: touch, speed up, stop. Send each step as a 5-second video.");
 M(3,"A|Arkanı dönüp eğil ve aynadan çekilmiş 1× bir fotoğraf gönder; köpüklü elin kalçalarının arasında olsun.","A|Turn around, bend over and send a view-once mirror photo with your soapy hand between your cheeks.");
 M(3,"A|Kamerayı yere koy, üstünde dur ve aşağıdan çekilmiş 1× bir fotoğraf gönder.","A|Put the camera on the floor, stand over it and send a view-once photo from below.");
-M(3,"A|Kendine dokunurken inlemeni kaydettiğin 10 saniyelik bir ses kaydı gönder.","A|Send a 10-second recording of your moans while you touch yourself.");
 M(3,"Ak|Bacaklarını açıp duş başlığını bacak arana tuttuğun 15 saniyelik 1× bir video gönder.","Ak|Send a 15-second view-once video of you holding the shower head between your spread legs.");
 M(3,"Ak|Parmaklarını bacak aranda gezdirdiğin yakın çekim bir 1× video gönder.","Ak|Send a close-up view-once video of your fingers moving between your legs.");
 M(3,"Ak|Fayansa yaslanmışken, bir elin göğsünde diğeri bacak aranda çekilmiş 1× bir fotoğraf gönder.","Ak|Send a view-once photo leaning on the tiles, one hand on your breast and the other between your legs.");
@@ -176,13 +155,11 @@ M(3,"Ae|Aletinin uç kısmında köpüklü parmaklarınla daireler çizdiğin 10
 M(3,"Ae|Bir elin fayansta, diğeri aletinde; aynadan çekilmiş 1× bir fotoğraf gönder.","Ae|Send a view-once mirror photo with one hand on the tiles and the other on your cock.");
 M(3,"P|{p} duşta: sen de kendine dokunduğun 15 saniyelik 1× bir video gönder ve ona ne yaptığını göster.","P|{p} is in the shower: send a 15-second view-once video of you touching yourself so they see what you're doing.");
 M(3,"P|{p}'ye duşta kendine nasıl dokunmasını istediğini adım adım yaz; o her adımın videosunu göndersin.","P|Write {p} step by step how you want them to touch themselves in the shower; they send a video of each step.");
-M(3,"P|{p}'den eşiğe gelince durmasını ve haber vermesini iste; sen 'devam' yazana kadar dokunamaz.","P|Ask {p} to stop and tell you when they reach the edge; they can't touch until you write 'go on'.");
 M(3,"Pe>k|{p}'den duş başlığını bacak arasına tutarken bir video iste; karşılığında sen sertleşmiş halinin fotoğrafını gönder.","Pe>k|Ask {p} for a video holding the shower head between her legs; send a photo of how hard you are in return.");
 M(3,"Pe>k|{p}'ye fayansa yaslanıp kalçasını kameraya çevirdiği bir 1× fotoğraf göndermesini söyle; sen de kendini okşadığın bir video gönder.","Pe>k|Tell {p} to send a view-once photo leaning on the tiles with her hips to the camera; send her a video of you stroking yourself.");
 M(3,"Pk>e|{p}'den kendini okşadığı bir video iste; karşılığında sen göğüslerini sıktığın bir video gönder.","Pk>e|Ask {p} for a video of him stroking himself; send one of you squeezing your breasts in return.");
 M(3,"Pk>e|{p}'den boşalma anını 1× video olarak göndermesini iste; sen de o videoyu izlerken kendine dokunduğun bir fotoğraf gönder.","Pk>e|Ask {p} to send the moment he comes as a view-once video; send a photo of you touching yourself while you watch it.");
 M(3,"B|Aynı anda kendinize dokunduğunuz 15'er saniyelik 1× videolar gönderin.","B|Send each other 15-second view-once videos of you touching yourselves at the same time.");
-M(3,"B|İkiniz de eşiğe gelince haber verin; birlikte bitirdiğiniz anın videosunu 1× gönderin.","B|Both say when you reach the edge; send view-once videos of the moment you finish together.");
 M(3,"B|{p} ne yaparsa aynısını yap ve 5 saniyelik videolarla birbirinize gösterin: nereye dokunursa, ne hızda giderse. Beş tur.","B|Copy whatever {p} does and show each other in 5-second videos: where they touch, how fast they go. Five rounds.");
 
 /* ================= DOĞRULUK (iki modda da) ================= */

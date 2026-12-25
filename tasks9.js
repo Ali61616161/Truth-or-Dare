@@ -34,7 +34,6 @@ vd(2,"{p} ile sırayla birbirinize birer iltifat edin; tekrar eden kaybeder.","T
 vd(2,"{p}'ye buluştuğunuzda nasıl karşılanmak istediğini söyle.","Tell {p} how you'd like to be greeted when you meet.");
 vd(2,"{p}'ye en sevdiğin parfümünü göster ve ne zaman kullandığını söyle.","Show {p} your favourite perfume and say when you wear it.");
 vd(2,"Bir battaniyenin altında yavaşça bir parça çıkar ve kameraya göster.","Under a blanket, slowly take off a piece and show it to the camera.");
-vd(3,"Kameraya sırtını dön ve soyunurken omzunun üstünden bak.","Turn your back and look over your shoulder while undressing.");
 vd(3,"Kendi vücuduna yağ ya da losyon sür ve {p}'yi izle.","Rub oil or lotion on your body while watching {p}.");
 vd(3,"Yatakta dizlerinin üstüne çök ve {p}'ye doğru yaklaş.","Kneel on the bed and lean toward {p}.");
 vd(3,"Elini kalçana ve belinden yukarı yavaşça kaydır.","Slowly slide your hand from your hip up your side.");
@@ -46,7 +45,6 @@ vd(3,"{p} için bir çalma listesi aç ve ilk şarkıyı neden seçtiğini söyl
 vd(4,"{p}'ye en çok neyi istediğini göster ve izlemesini sağla.","Show {p} what you want most and make them watch.");
 vd(4,"Birbirinize sırayla ne yapacağınızı anlatın ve yapılan hareketi tekrar edin.","Take turns describing what you'll do to each other and echo the move.");
 vd(4,"{p}'ye nasıl mastürbasyon yaptığını göster.","Show {p} how you masturbate.");
-vd(4,"Gözlerini {p}'den ayırmadan kendini 2 dakika okşa.","Touch yourself for 2 minutes without taking your eyes off {p}.");
 vd(4,"{p}'nin yönlendirmesiyle kendini hızlandır ya da yavaşlat.","Speed up or slow down following {p}'s direction.");
 vd(4,"Birbirinize aynı anda bitirmek için geri sayım yapın.","Count down together to finish at the same time.");
 vd(4,"Yatakta {p}'ye doğru sırtüstü uzan ve ne istediğini söyle.","Lie on your back toward {p} and tell them what you want.");

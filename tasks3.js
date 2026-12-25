@@ -61,7 +61,6 @@ C.dare[4]=[
 "{p}'ye göz bağı tak ve 3 dakika boyunca istediğin yerine dokun/öp.",
 "{p}'yi yatağa yatır ve 3 dakika boyunca tüm vücuduna yağ masajı yap.",
 "{p} 5 dakika boyunca sana istediği her şeyi yaptırabilir. Sen sadece 'evet' de.",
-"Sıra {p}'de: 5 dakika boyunca sana istediği her şeyi yapsın, sen sadece teslim ol.",
 "{p}'nin ellerini (eşarpla) bağla ve 3 dakika istediğin gibi öp.",
 "Yatakta {p}'nin üzerine uzan ve 2 dakika yavaş yavaş öpüş.",
 "Birbirinize 2 dakika boyunca kıyafetsiz sarılın, sonra öpüşün.",

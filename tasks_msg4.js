@@ -48,7 +48,6 @@ D(4,"{p}'ye bu gece onunla sevişirken ne yapacağını 10 cümleyle anlat.","De
 D(4,"{p}'ye yataktan çıplak bir video gönder (yüzsüz, tek seferlik).","Send {p} a nude video from bed (no face, view-once).");
 D(4,"{p}'ye en çok hangi pozisyonu denemek istediğini sesli mesajla anlat.","Tell {p} by voice note which position you most want to try.");
 D(4,"{p}'ye hükmettiğin bir rol yapma senaryosunu yaz.","Write {p} a role-play scenario in which you dominate them.");
-D(4,"{p}'ye teslim olduğun bir rol yapma senaryosunu yaz.","Write {p} a role-play scenario in which you surrender to them.");
 D(4,"k>e|{p}'ye ne yapacağını fısıldayan bir ses kaydı gönder: 'penisini ...'","k>e|Send {p} a voice note whispering what you'll do to his penis.");
 D(4,"e>k|{p}'ye onun bacaklarının arasında ne yapacağını sesli mesajla anlat.","e>k|Tell {p} by voice note what you'll do between her legs.");
 })();

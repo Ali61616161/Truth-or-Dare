@@ -17,7 +17,6 @@ VD(4,"k>e!|{p}'nin seçtiği elbiseyi altında hiçbir şey olmadan giy ve kamer
 VD(4,"k>e!|{p}'nin seçtiği elbiseyi ve onun seçtiği renkte iç çamaşırı giy; kameraya yakın otur.","k>e!|Put on the dress {p} picks and underwear in the colour he picks; sit close to the camera.");
 VD(4,"k>e!|{p}'nin seçtiği iç çamaşırını giy, üstüne sadece elbiseni al ve fermuarını açık bırak.","k>e!|Put on the lingerie {p} picks, just your dress over it, and leave the zip open.");
 /* Kıyafet üstündeyken */
-VD(3,"k*|O elbiseyle kameraya sırtını dön ve omzunun üstünden ona bak.","k*|In that dress, turn your back to the camera and look over your shoulder.");
 VD(3,"e>k*|{p}'den elbisenin bir askısını kamerada yavaşça indirmesini iste.","e>k*|Ask {p} to slowly slide one strap of her dress down on camera.");
 VD(4,"k*|O elbiseyle yatağa uzan ve elini elbisenin altına sok; {p} izlesin.","k*|Lie on the bed in that dress and slide your hand under it while {p} watches.");
 VD(4,"e>k*|{p}'ye o elbiseyle kameranın önünde bacaklarını yavaşça açmasını söyle.","e>k*|Tell {p} to slowly open her legs in front of the camera in that dress.");
