@@ -75,7 +75,8 @@ node tests/test.js
 - **Görüntü, ses, mesaj, fotoğraf, video:** WebRTC ile iki telefon arasında şifreli gider. Firebase'e yazılmaz, hiçbir sunucuda saklanmaz. Sohbet yalnızca bellekte durur; uygulama kapanınca silinir.
 - **Firebase'deki oda:** isimler, cinsiyet, sıra, seviye ve görev numarası. Bağlantı bilgisi (IP adresleri) iki telefon bağlanınca, odanın tamamı "Odadan çık" denince silinir. Terk edilmiş oda, 24 saatten sonra yeniden açılmaya çalışılınca silinir.
 - **TURN (ayarlanırsa):** yalnızca şifreli paketleri aktarır, içeriği göremez.
-- Oda kodunu bilen kişi odayı okuyabilir; kodu yalnızca partnerinizle paylaşın.
+- **Oda kilidi:** iki telefon ilk bağlantıda birbirinin anahtarını kaydeder; bağlantı bilgisi bu anahtarla imzalanır. Kodu sonradan öğrenen biri görüntülü aramaya ya da sohbete giremez. Sohbetin üstündeki 6 işaret iki telefonda aynıysa ilk bağlantıda da araya giren olmamıştır.
+- Oda kodunu bilen kişi isimleri ve görev durumunu okuyabilir, odayı bozabilir; kodu yalnızca partnerinizle paylaşın.
 - Uygulama, telefonun kendi ekran görüntüsünü ya da ekran kaydını engelleyemez ve algılayamaz.
 
 Görev metni ya da bağlantı kuralı değişince `index.html` içindeki `VER` ve `sw.js` içindeki sürüm artırılır.
