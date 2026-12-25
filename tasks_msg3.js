@@ -26,7 +26,6 @@ T(3,"Yaz: seni en çok kızartan fantezin nedir?","Write: what's the fantasy tha
 T(3,"Yaz: yatakta yavaş mı hızlı mı seversin?","Write: do you like it slow or fast in bed?");
 T(3,"Yaz: bana en çok hangi kelimeyi fısıldamak isterdin?","Write: what word would you most want to whisper to me?");
 D(3,"{p}'ye sırtın açık, yüzün görünmeyen bir fotoğraf gönder.","Send {p} a photo with your back bare and face out of frame.");
-D(3,"{p}'ye kapı eşiğinde havluyla çekilmiş bir fotoğraf gönder (yüzsüz).","Send {p} a photo in a towel in the doorway (no face).");
 D(3,"{p}'ye bacaklarının tamamını gösteren bir ayna fotoğrafı gönder.","Send {p} a mirror photo showing your whole legs.");
 D(3,"{p}'ye göğsünün üst kısmını gösteren bir fotoğraf gönder (yüzsüz).","Send {p} a photo of your upper chest (no face).");
 D(3,"{p}'ye iç çamaşırını giydiğini anlatan bir mesaj yaz (fotoğraf yok).","Write {p} a message saying you're in your underwear (no photo).");

@@ -107,7 +107,6 @@ ct(2,"Beni kendine çekmek için ne giyersin?","What would you wear to draw me i
 ct(2,"Birlikte en çok neyi tekrar yaşamak istersin?","What would you most like to relive together?");
 ct(2,"Beni ilk öptüğünde ne hissettin, dürüst ol.","What did you feel when you first kissed me? Be honest.");
 ct(2,"Gizlice yapmak istediğin bir şey var mı?","Is there something you secretly want to do?");
-ct(2,"Bana bu akşam en çok hangi bakışı atarsın?","Which look will you give me most tonight?");
 cd(2,"{p}'yi yatağa çek ve boynundan omzuna öp.","Pull {p} onto the bed and kiss from neck to shoulder.");
 cd(2,"{p}'nin belinden tutup kendine sar ve öp.","Hold {p} by the waist, pull them close and kiss.");
 cd(2,"{p}'nin elini al ve dudaklarına götür, sonra gözlerine bak.","Bring {p}'s hand to your lips, then look into their eyes.");

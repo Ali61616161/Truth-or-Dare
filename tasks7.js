@@ -52,7 +52,6 @@ ct(3,"Bu gece beni nasıl yakalamak istersin?","How do you want to catch me toni
 cd(4,"{p}'nin vücudunun her yerinde ağzınla dolaş ve en çok sevdiği yeri bul.","Roam all over {p}'s body with your mouth and find their favourite spot.");
 cd(4,"{p}'nin sırtına yat, ona dokun ve ne kadar istediğini hisset.","Lie against {p}'s back, touch them and feel how ready they are.");
 cd(4,"Birbirinize ne yapmak istediğinizi sırayla açıkça söyleyin ve yapın.","Take turns saying plainly what you want to do to each other, and do it.");
-cd(4,"{p}'nin üzerine çık ve onu bakışlarınla tutsak et.","Get on top of {p} and hold them captive with your gaze.");
 cd(4,"{p}'nin bacaklarını açarak iç bacaklarını dudaklarınla ısıt, sonra yukarı çık.","Part {p}'s legs and warm their inner thighs with your lips, then move up.");
 cd(4,"{p}'nin iç çamaşırını ağzınla indir.","Pull down {p}'s underwear with your mouth.");
 cd(4,"{p}'yi yatağın kenarına oturt, önünde diz çök ve ona oral seks yap.","Sit {p} on the edge of the bed, kneel in front of them and go down on them.");

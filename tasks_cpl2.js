@@ -68,7 +68,6 @@ D(1,"k|{p}'ye gözlerinin içine bakarak gülümse ve bekle.","k|Smile into {p}'
 T(2,"Seni en çok neyim ısıtıyor?","What of mine warms you most?");
 T(2,"Beni hangi kokuda ya da ruh halinde en çekici buluyorsun?","In what scent or mood do you find me most attractive?");
 T(2,"Ben dokunduğumda aklından ne geçiyor?","What goes through your mind when I touch you?");
-T(2,"Seni en çok hangi bakışım kızartıyor?","Which of my looks makes you blush most?");
 T(2,"Beni nasıl öpmek isterdin, şu an?","How would you want to kiss me right now?");
 T(2,"Seni istediğimi ilk ne zaman fark ettin?","When did you first notice that I wanted you?");
 T(2,"Kulağına neyi fısıldamamı isterdin?","What would you like me to whisper in your ear?");
