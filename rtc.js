@@ -16,7 +16,7 @@ const L={
   pWait:'{n} henüz kamerasını açmadı',pCam:'{n} kamerasını kapattı',pMic:'{n} mikrofonunu kapattı',
   setH:'Görüntülü ayarları',q:'Gönderdiğin kalite',qUhd:'4K',qMax:'1080p',qHd:'720p',qLow:'Az veri',use:'Gönderirken saatte en fazla {n} GB harcar.',camMax:'Bu kamera en fazla {n} veriyor.',fit:'Karşı görüntü',cover:'Ekranı doldur',contain:'Tamamını göster',camSel:'Kamera',micSel:'Mikrofon',torch:'Flaş ışığı',on:'Açık',off:'Kapalı',
   sOut:'Giden',sIn:'Gelen',direct:'Doğrudan bağlantı',relay:'Aktarmalı bağlantı (kalite sınırlı)',task:'Görev penceresi',
-  sas:'Güvenlik işareti',sasD:'Partnerinde de aynı işaretler varsa araya giren yok.',unsafe:'Bu bağlantı partnerinden gelmiyor olabilir, engellendi. Odadan çıkıp yeni oda kurun.'},
+  unsafe:'Bu bağlantı partnerinden gelmiyor olabilir, engellendi. Odadan çıkıp yeni oda kurun.'},
  en:{call:'Video',chat:'Chat',camOn:'Turn camera on',connecting:'Connecting…',connected:'Connected',failed:'Could not connect. Try switching to Wi‑Fi.',
   typeMsg:'Type a message…',send:'Send',once:'View once',photo:'Photo',video:'Video',media:'Photo / video',tapView:'Tap to view (view once)',seen:'Seen',opened:'Opened and deleted',
   noCam:'Camera or microphone permission was not given.',tapSound:'Tap to turn sound on',close:'Close',empty:'Messages live only on these two phones and disappear when the app closes.',
@@ -26,7 +26,7 @@ const L={
   pWait:'{n} has not turned the camera on yet',pCam:'{n} turned the camera off',pMic:'{n} is muted',
   setH:'Video settings',q:'Quality you send',qUhd:'4K',qMax:'1080p',qHd:'720p',qLow:'Save data',use:'Sending uses up to {n} GB per hour.',camMax:'This camera gives {n} at most.',fit:'Partner video',cover:'Fill screen',contain:'Show all',camSel:'Camera',micSel:'Microphone',torch:'Flashlight',on:'On',off:'Off',
   sOut:'Sending',sIn:'Receiving',direct:'Direct connection',relay:'Relayed connection (limited quality)',task:'Task window',
-  sas:'Security marks',sasD:'If your partner sees the same marks, nobody is in between.',unsafe:'This connection may not come from your partner, so it was blocked. Leave and create a new room.'}
+  unsafe:'This connection may not come from your partner, so it was blocked. Leave and create a new room.'}
 };
 const tx=k=>((L[(typeof LANG!=='undefined'&&LANG)||'tr']||L.tr)[k]);
 const uid=()=>Math.random().toString(36).slice(2,10)+Date.now().toString(36);
@@ -181,8 +181,6 @@ function buildUI(){
  .vset .sg button{flex:1;border:0;border-radius:12px;background:none;color:var(--mut);font:600 14px inherit;font-family:inherit;padding:11px 6px}
  .vset .sg button.on{background:var(--acc);color:#fff}
  .vset select{width:100%;padding:13px;border-radius:14px;border:1px solid var(--line);background:var(--surf2);color:var(--txt);font:15px inherit;font-family:inherit}
- .vset .sas{font-size:24px;letter-spacing:.08em;text-align:center}
- #chat .sasl{font-size:12px;color:var(--mut);text-align:center;margin:-4px 0 4px;min-height:16px}
  .vset .use{font-size:12px;color:var(--mut);text-align:center;margin:-4px 0 0}
  .vset .st{font-size:12px;color:var(--mut);line-height:1.6;text-align:center;font-variant-numeric:tabular-nums;min-height:38px}
  #vc .msg{position:absolute;inset:0;display:grid;place-items:center;color:#fff;font-size:15px;text-align:center;padding:20px;pointer-events:none}
@@ -227,7 +225,7 @@ function buildUI(){
   <div class="ctl">${["mic","cam","flip","chat","full","set","end"].map(a=>`<button data-a="${a}"></button>`).join("")}</div><span class="pst"></span>`;
  vc.dataset.c=R.corner;
  const chat=el('div',{id:'chat'});
- chat.innerHTML=`<div class="hd"><b></b><button data-a="close"></button></div><div class="sasl"></div><div class="list"></div>
+ chat.innerHTML=`<div class="hd"><b></b><button data-a="close"></button></div><div class="list"></div>
   <div class="oncehint"></div><div class="in"><label data-a="pic"><input type="file" accept="image/*,video/*" style="display:none"><span></span></label><label data-a="once"></label>
   <input type="text" maxlength="1000" enterkeyhint="send"><button data-a="send"></button></div>`;
  const viewer=el('div',{id:'viewer'});
@@ -412,16 +410,8 @@ async function trusted(kind,o){
   if(!await crypto.subtle.verify(SIGN,pub,unb(o.s),sigData(code,kind,o)))return false;
   if(R.keyP!==kp||(id.o.peer&&id.o.peer!==o.k))return false;
   if(!id.o.peer){id.o.peer=o.k;id.save()}
-  if(!R.sas)makeSas(id);
   return true;
  }catch(e){return false}
-}
-/* İki telefonda aynı çıkan 6 işaret: ilk bağlantıda araya girilip girilmediğini gözle doğrulamak için */
-const MARKS=[...'🐶🐱🦊🐻🐼🦁🐸🐵🐔🐧🦉🦄🐝🦋🐢🐙🐬🦈🐘🦒🍎🍋🍌🍉🍇🍓🍒🥝🥑🌽🥕🍕🍩🍪🎂🍿🚗🚲🚀🚁⛵🚂🏠⛺🌵🌲🌻🌈⭐🌙🔥💧🎈🎁🎸🎯⚽🏀🎲🔑💎🔔📚🧦'];
-async function makeSas(id){
- const base=await crypto.subtle.importKey('raw',new TextEncoder().encode([id.o.pub,id.o.peer].sort().join('|')),'PBKDF2',false,['deriveBits']);
- const x=new Uint8Array(await crypto.subtle.deriveBits({name:'PBKDF2',hash:'SHA-256',salt:new TextEncoder().encode('tod|'+id.o.code),iterations:200000},base,48));
- if(R.code!==id.o.code)return;R.sas=Array.from(x,v=>MARKS[v%64]).join(' ');drawBar();drawChat();
 }
 function blocked(){if(R.status!=='connected'){R.status='unsafe';drawBar();drawChat()}}
 
@@ -492,7 +482,7 @@ R.sync=function(code,seat,raw,mode,players){
  if(!window.RTCPeerConnection)return;
  buildUI();
  const fresh=R.code!==code||R.seat!==seat;
- if(fresh){R.stop(true);R.code=code;R.seat=seat;R.sas='';R.checking=null;R.keyP=loadKey(code,seat);R.polite=seat===1;clearMsgs();R.unread=0;R.incoming={};R.offerId=null;R.answeredId=null;R.hiSeen=null;
+ if(fresh){R.stop(true);R.code=code;R.seat=seat;R.checking=null;R.keyP=loadKey(code,seat);R.polite=seat===1;clearMsgs();R.unread=0;R.incoming={};R.offerId=null;R.answeredId=null;R.hiSeen=null;
   RT.update(code,{['h'+seat]:uid()})}
  R.mode=mode;R.partner=(players[1-seat]||{}).n||'';R.me=(players[seat]||{}).n||'';
  document.body.classList.add('rtc-on');
@@ -712,7 +702,6 @@ async function openSettings(){
   <div class="lb">${escH(tx('fit'))}</div>${seg('fit',R.fit,[['cover',tx('cover')],['contain',tx('contain')]])}
   ${cams.length>1?`<div class="lb">${escH(tx('camSel'))}</div>${sel('camSel',cv,cams)}`:''}${mics.length>1?`<div class="lb">${escH(tx('micSel'))}</div>${sel('micSel',ca,mics)}`:''}
   ${tor?`<div class="lb">${escH(tx('torch'))}</div>${seg('torch',R.torch?'1':'0',[['0',tx('off')],['1',tx('on')]])}`:''}
-  ${R.sas?`<div class="lb">${escH(tx('sas'))}</div><div class="sas">${R.sas}</div><div class="use" style="margin:0">${escH(tx('sasD'))}</div>`:''}
   <div class="st">${keep}</div><button class="btn" data-x>${escH(tx('close'))}</button>`;
  };
  m.addEventListener('click',async e=>{
@@ -867,7 +856,6 @@ function drawChat(){
  const c=ui.chat;
  c.querySelector('.hd b').textContent=R.partner||tx('chat');
  c.querySelector('[data-a=close]').textContent=tx('close');
- const sl=c.querySelector('.sasl');sl.textContent=R.sas?'🔒 '+R.sas:'';sl.title=tx('sasD');
  c.querySelector('[data-a=send]').textContent=tx('send');
  c.querySelector('[data-a=pic] span').textContent='📎';c.querySelector('[data-a=pic]').title=tx('media');
  const once=c.querySelector('[data-a=once]');once.textContent='1×';once.title=tx('once');once.className=R.onceOn?'on':'';
@@ -876,7 +864,7 @@ function drawChat(){
  const open=R.dc&&R.dc.readyState==='open';
  c.querySelector('[data-a=send]').disabled=!open;
  const list=c.querySelector('.list');
- if(!R.msgs.length){ui.nodes.clear();list.innerHTML=`<p class="empty">${escH(open?tx('empty')+(R.sas?' '+tx('sas')+': '+tx('sasD'):''):tx(R.status==='unsafe'?'unsafe':'connecting'))}</p>`;return}
+ if(!R.msgs.length){ui.nodes.clear();list.innerHTML=`<p class="empty">${escH(open?tx('empty'):tx(R.status==='unsafe'?'unsafe':'connecting'))}</p>`;return}
  const em=list.querySelector('.empty');if(em)em.remove();
  const atEnd=list.scrollHeight-list.scrollTop-list.clientHeight<80;
  const keep=new Set();
