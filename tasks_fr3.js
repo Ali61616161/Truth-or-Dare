@@ -54,14 +54,6 @@ VD(1,"{p}'ye pencereden dışarıyı göster ve gördüklerini şiir gibi anlat.
 VD(1,"{p}'nin senden isteyeceği komik bir yüzü yap.","Make a funny face {p} asks for.");
 VD(1,"{p}'ye en sevdiğin yastığını ya da battaniyeni göster.","Show {p} your favourite pillow or blanket.");
 VD(1,"{p}'ye çay ya da kahvenle şerefe de.","Toast {p} with your tea or coffee.");
-VD(2,"Ellerini saçlarında gezdir ve {p}'ye bak.","Run your hands through your hair and look at {p}.");
-VD(2,"Dudaklarını elinle örtüp {p}'ye göz kırp.","Cover your lips with your hand and wink at {p}.");
-VD(2,"Bir yastığa sarıl ve onun {p} olduğunu hayal et.","Hug a pillow and imagine it's {p}.");
-VD(2,"Kameraya iyice yaklaş, gözlerini kapat ve {p}'yi ekrandan öp.","Lean close to the camera, close your eyes and kiss it for {p}.");
 VD(2,"Ayağa kalk, ellerini yana aç ve {p} için yavaşça kendi etrafında dön.","Stand, spread your arms and turn slowly for {p}.");
-VD(3,"{p}'ye yataktan ışığı kısıp ince bir siluetle poz ver.","Dim the light in bed and pose as a thin silhouette for {p}.");
-VD(3,"{p} izlerken ellerinle boynundan göğsüne kadar yavaşça in.","Slowly run your hands from neck to chest for {p}.");
-VD(3,"Ellerini {p}'ye dokunuyormuş gibi havada gezdir.","Move your hands in the air as if touching {p}.");
-VD(4,"{p} için derin bir nefes al ve hafifçe inle.","Let out a breath and a moan for {p}.");
 VD(4,"Kendini {p}'nin komutlarına bırak ve sesini saklama.","Surrender to {p}'s commands and make sounds.");
 })();

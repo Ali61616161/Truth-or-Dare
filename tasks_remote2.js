@@ -5,17 +5,16 @@ const VD=(l,a,b)=>{V.dare[l].push(a);VE.dare[l].push(b)};
 const MD=(l,a,b)=>{M.dare[l].push(a);ME.dare[l].push(b)};
 
 /* ================= GÖRÜNTÜLÜ: ERKEK ================= */
-VD(1,"e|Kameraya en çekici bakışını at ve 10 saniye tut.","e|Give the camera your most attractive look and hold it for 10 seconds.");
+VD(1,"e|{p}'ye üzerinde çalıştığın ya da merak sardığın bir şeyi göster.","e|Show {p} something you're working on or curious about.");
 VD(1,"e|{p}'ye kollarını sıvayıp kollarını göster.","e|Roll up your sleeves and show {p} your forearms.");
-VD(1,"e|Kameraya yaklaşıp sadece dudaklarını göster ve bir öpücük gönder.","e|Come close to the camera, show only your lips and blow a kiss.");
-VD(1,"e|{p}'ye ellerini göster, sonra yavaşça yüzünde gezdir.","e|Show {p} your hands, then slowly run them over your face.");
+VD(1,"e|{p}'ye en rahat ettiğin köşeyi göster ve orada otur.","e|Show {p} your comfiest spot and sit there.");
+VD(1,"e|{p}'ye masanda ya da çantanda ne varsa göster.","e|Show {p} what's on your desk or in your bag.");
 VD(1,"e|{p}'nin seçtiği bir tişörtü giy ve kameraya bir tur dön.","e|Put on a T-shirt {p} picks and do a spin for the camera.");
 VD(2,"e|Gömleğinin düğmelerini kamerada tek tek aç.","e|Undo your shirt buttons one by one on camera.");
 VD(2,"e|Tişörtünü yukarı kaldır ve karnını göster.","e|Lift your T-shirt and show your stomach.");
 VD(2,"e|Kameraya dönük şınav çek, en sonunda gülümse.","e|Do push-ups facing the camera and smile at the end.");
-VD(2,"e|Yatağa uzan, kamerayı yukarıdan tut ve {p}'ye bak.","e|Lie on the bed, hold the camera above you and look at {p}.");
 VD(2,"e|Kemerini yavaşça çıkar ve bir kenara bırak.","e|Slowly take off your belt and set it aside.");
-VD(2,"e|Kameraya yakın dur, boynunu ve köprücük kemiğini göster.","e|Stand close to the camera and show your neck and collarbone.");
+VD(2,"e|{p}'ye üstündeki gömleği ya da tişörtü değiştirirken ona fikrini sor.","e|Change your shirt and ask {p} what they think.");
 VD(3,"e|Üstsüz olarak kameraya dön ve ellerini göğsünde gezdir.","e|Turn to the camera shirtless and run your hands over your chest.");
 VD(3,"e|Pantolonunu yavaşça indir ve iç çamaşırınla bir tur dön.","e|Slowly pull your pants down and do a spin in your underwear.");
 VD(3,"e|İç çamaşırınla yatağa uzan ve kamerayı vücudunda aşağı doğru gezdir.","e|Lie on the bed in your underwear and move the camera slowly down your body.");
@@ -31,9 +30,8 @@ VD(4,"e|Boşalmaya yaklaşınca dur, 10 saniye bekle ve kameraya bakarak yeniden
 VD(4,"e|Kameranın önünde bitir ve {p}'ye göster.","e|Finish in front of the camera and show {p}.");
 
 /* ================= GÖRÜNTÜLÜ: KADIN ================= */
-VD(1,"k|Saçını aç, kameraya yaklaş ve yavaşça geri at.","k|Let your hair down, come close to the camera and slowly flip it back.");
-VD(1,"k|Kameraya dudaklarını yaklaştır ve bir öpücük bırak.","k|Bring your lips to the camera and leave a kiss.");
-VD(2,"k|Kameraya dönük bacak bacak üstüne at ve yavaşça değiştir.","k|Cross your legs facing the camera and slowly switch them.");
+VD(1,"k|{p}'ye iki kıyafet göster; hangisini sevdiğini o söylesin.","k|Show {p} two outfits and let them say which they like.");
+VD(1,"k|{p}'ye çantanın içinden en ilginç şeyi göster.","k|Show {p} the most interesting thing in your bag.");
 VD(2,"k|Kameraya sırtını dön ve saçını kaldırıp enseni göster.","k|Turn your back to the camera and lift your hair to show your nape.");
 VD(3,"k|İç çamaşırınla kameraya dön ve ellerini belinden kalçana kaydır.","k|Turn to the camera in your underwear and slide your hands from your waist to your hips.");
 VD(3,"k|Yatağa yüzüstü uzan, kamerayı yanına koy ve kalçanı hafifçe kaldır.","k|Lie face down on the bed, put the camera beside you and lift your hips a little.");

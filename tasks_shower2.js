@@ -7,25 +7,22 @@ const Q=(h,a,b)=>{T.truth[h].push(a);E.truth[h].push(b)};
 
 /* ---------- GÖRÜNTÜLÜ · ISINMA ---------- */
 C(1,"A|Suyun altında yavaşça kendi etrafında dön; {p} 'dur' dediğinde hangi açıdaysan orada 10 saniye kal.","A|Turn slowly under the water; when {p} says 'stop', hold whatever angle you're at for 10 seconds.");
-C(1,"A|Islak parmak uçlarını dudaklarından çenene, oradan boynuna kaydır; gözlerin hep kamerada olsun.","A|Slide your wet fingertips from your lips to your chin and down your neck, eyes on the camera the whole time.");
-C(1,"A|Kameraya yaklaş, ağzına biraz su al ve {p}'ye bakarak yavaşça dudaklarının arasından akıt.","A|Get close to the camera, take a little water in your mouth and let it slowly run out between your lips while looking at {p}.");
+C(1,"A|{p}'ye duşta aklına gelen en son fikri anlat.","A|Tell {p} the last idea you had in the shower.");
+C(1,"A|Buğulu cama {p} için bir şey çiz; o da ne olduğunu bulsun.","A|Draw something for {p} on the steamy glass and let them guess it.");
 C(1,"A|Buğulu camı elinle yavaşça sil; her silişte {p} biraz daha fazlanı görsün.","A|Wipe the steamy glass slowly with your hand; with each wipe {p} gets to see a bit more of you.");
 C(1,"A|Kirpiklerinden su damlarken kameraya 10 saniye kıpırdamadan bak.","A|Look into the camera without moving for 10 seconds while water drips from your lashes.");
 C(1,"P|{p}'den suyun altında saçlarını yavaşça sıkmasını iste; sen de bu sırada ona ne kadar baktığını saklama.","P|Ask {p} to slowly wring out their hair under the water, and don't hide how much you're staring.");
-C(1,"P|{p} duştayken yatağa uzan, kamerayı yüzüne yaklaştır ve ona 'acele etme' diye dudaklarını oynatarak söyle.","P|While {p} is in the shower, lie on the bed, bring the camera close and mouth 'take your time' to them.");
+C(1,"P|{p} duştayken ona duştan çıkınca ne yapmak istediğini söyle.","P|While {p} is in the shower, say what you'd like to do once they're out.");
 C(1,"B|Aynı anda ikiniz de suyun altında gözlerinizi kapatın; ilk açan diğerine bir iltifat borçlu.","B|Both close your eyes under the water at the same time; whoever opens first owes the other a compliment.");
 
 /* ---------- GÖRÜNTÜLÜ · ATEŞLİ ---------- */
 C(2,"A|Kamerayı belinin hizasına koy ve köpüklü ellerini karnında yavaşça aşağı yukarı gezdir; aşağı her inişte biraz daha in.","A|Put the camera at waist height and move your soapy hands up and down your stomach, going a little lower each time.");
 C(2,"A|Duş başlığını sırtına tut, kameraya yandan dön ve suyun belinden kalçana kıvrılarak akışını göster.","A|Hold the shower head to your back, turn side-on to the camera and show the water curving from your waist over your hip.");
-C(2,"A|Köpüklü elini boynuna koy, hafifçe sık ve gözlerini {p}'den ayırmadan yavaşça göğsüne indir.","A|Put a soapy hand on your throat, squeeze lightly and slide it slowly down to your chest without taking your eyes off {p}.");
 C(2,"A|{p}'nin söylediği vücut bölgeni 20 saniye boyunca sadece parmak uçlarınla sabunla; acele etmek yok.","A|Soap the body part {p} names for 20 seconds using only your fingertips; no rushing.");
 C(2,"A|Kameraya bakarak bir parmağını ağzına al, yavaşça emip çıkar ve o parmağı göğsünden aşağı gezdir.","A|Looking at the camera, put a finger in your mouth, suck it slowly, pull it out and trail it down your chest.");
-C(2,"A|Fayansa sırtını yasla, bir bacağını hafifçe kaldır ve {p}'ye o halinle 15 saniye bak.","A|Lean back against the tiles, lift one leg slightly and look at {p} like that for 15 seconds.");
 C(2,"A|Suyu kapat ve damlaları ellerinle değil, {p}'nin söylediği yönde parmaklarınla tek tek sil.","A|Turn the water off and wipe the drops away one by one with your fingers, in whatever direction {p} says.");
 C(2,"A|Köpüğü avucunda topla, {p} 'şimdi' deyince vücudunun istediği yerine yavaşça bırak.","A|Gather foam in your palm; when {p} says 'now', slowly let it go wherever on your body they choose.");
 C(2,"A|Kamerayı duşun dışına, seni boydan görecek yere koy ve 30 saniye boyunca {p} için yavaş, sabunlu bir şov yap.","A|Put the camera outside the shower where it sees all of you and give {p} a slow, soapy 30-second show.");
-C(2,"A|Suyun sesine karışan derin bir nefes al, ellerini kalçalarına koy ve onları yavaşça sıkarak {p}'ye bak.","A|Take a deep breath over the sound of the water, put your hands on your hips and squeeze them slowly while looking at {p}.");
 C(2,"Ak|Göğüslerini köpüklü ellerinle yukarı doğru kaldır, sonra bırak ve suyun aralarından akışını {p}'ye göster.","Ak|Lift your breasts up with your soapy hands, let them go and show {p} the water running between them.");
 C(2,"Ak|Meme uçlarına soğuk su tut, sertleşmelerini {p}'ye kameradan yakından göster.","Ak|Hold cold water on your nipples and show {p} up close as they harden.");
 C(2,"Ak|Kalçalarını kameraya dönerek köpükle sabunla, sonra hafifçe salla ve omzunun üstünden gülümse.","Ak|Turn your hips to the camera, soap them up, give them a little shake and smile over your shoulder.");
@@ -43,10 +40,8 @@ C(2,"P|Ekranda {p}'nin vücudunda parmağınla bir çizgi çiz; o da aynı çizg
 C(2,"Pe>k|{p}'ye göğüslerini köpüklü elleriyle sıkmasını söyle; sen de bu sırada ona nasıl baktığını gizleme.","Pe>k|Tell {p} to squeeze her breasts with soapy hands, and don't hide the way you look at her while she does.");
 C(2,"Pe>k|{p}'den fayansa yaslanıp sırtını kavislemesini iste ve kalçasını sabunlarken onu izle.","Pe>k|Ask {p} to lean on the tiles and arch her back, and watch her soap her butt.");
 C(2,"Pk>e|{p}'den karın kaslarını sıkıp köpüğü yavaşça aşağı akıtmasını iste; nerede durduracağına sen karar ver.","Pk>e|Ask {p} to tense his abs and let the foam slowly slide down; you decide where it stops.");
-C(2,"Pk>e|{p}'ye ellerini fayansa dayamasını söyle ve sırtından akan suyu izlerken dudaklarını ısır.","Pk>e|Tell {p} to put his hands on the tiles and bite your lip while you watch the water run down his back.");
 C(2,"B|İkiniz de fayansa yaslanın ve kameraya bakarak ellerinizi aynı anda karnınızdan aşağı indirin; ilk duran kaybeder.","B|Both lean on the tiles and, looking at the camera, slide your hands down your stomachs together; the first to stop loses.");
 C(2,"B|Aynı anda suyu soğuğa çevirin; ilk sıcağa dönen diğerine kendi seçtiği yeri göstermek zorunda.","B|Switch to cold water at the same time; whoever goes back to hot first has to show the other a spot of their choice.");
-C(2,"B|İkiniz de köpüklü ellerinizi boynunuza koyun ve {p}'nin sayısıyla birlikte, her sayıda biraz daha aşağı inin.","B|Both put your soapy hands on your necks and go a little lower with each number {p} counts.");
 
 /* ---------- GÖRÜNTÜLÜ · SINIRSIZ ---------- */
 C(3,"A|{p}'nin 10'dan geriye saymasıyla kendine dokun; sayı her azaldığında biraz daha hızlan, sıfırda dur.","A|Touch yourself as {p} counts down from 10; speed up a little with each number and stop at zero.");
@@ -65,8 +60,6 @@ C(3,"Ak>e|Kameraya çok yakın dur, ağzını aç ve parmaklarını ağzında {p
 C(3,"Ak|Duş başlığıyla kendini eşiğe kadar getir ve tam orada çek; {p} 'şimdi' diyene kadar geri getirme.","Ak|Use the shower head to bring yourself right to the edge and pull it away; don't bring it back until {p} says 'now'.");
 C(3,"Ak|Boşalırken kamerayı bacak arana çevir ve {p}'nin her saniyesini görmesine izin ver.","Ak|Point the camera between your legs as you come and let {p} see every second of it.");
 C(3,"Ak|Dört ayak üstüne geç, kamerayı arkana koy ve kendine dokunurken başını çevirip {p}'ye bak.","Ak|Get on all fours, put the camera behind you and look back at {p} while you touch yourself.");
-C(3,"Ae|Aletini köpüklü iki elinle birden kavra ve {p}'nin içindeymiş gibi yavaş, derin hareketlerle okşa.","Ae|Grip your cock with both soapy hands and stroke with slow, deep movements, as if you were inside {p}.");
-C(3,"Ae|Kalçanı fayansa dayayıp kameraya dön ve okşarken {p}'ye onu nasıl alacağını gözlerinle anlat.","Ae|Lean your hips against the tiles, face the camera and tell {p} with your eyes how you'd take them while you stroke yourself.");
 C(3,"Ae|Okşarken her 10 saniyede bir dur ve {p}'ye 'devam' dedirt; o demeden başlamak yok.","Ae|While stroking, stop every 10 seconds and make {p} say 'go on'; no starting again until they do.");
 C(3,"Ae|Bir elinle aletini, diğeriyle taşaklarını sıvazla; ritmi {p} el çırparak versin.","Ae|Stroke your cock with one hand and cup your balls with the other; {p} sets the rhythm by clapping.");
 C(3,"Ae|Okşarken {p}'ye adını fısıldar gibi tekrar et; her tekrarda biraz daha hızlan.","Ae|Keep repeating {p}'s name like a whisper while you stroke; go a little faster with each repeat.");
@@ -83,7 +76,6 @@ C(3,"Pe>k|{p}'den parmaklarını ağzına alıp yavaşça emmesini iste; sen de 
 C(3,"Pk>e|{p}'ye aletini iki eliyle kavramasını söyle ve okşarken ona göğüslerini göster.","Pk>e|Tell {p} to grip his cock with both hands and show him your breasts while he strokes.");
 C(3,"Pk>e|{p}'ye kamerayı aşağıdan tutmasını ve boşalmanın eşiğine kadar gelmesini söyle; iznini sen ver.","Pk>e|Tell {p} to hold the camera low and bring himself to the edge; you give the permission.");
 C(3,"Pk>e|{p} okşarken sen de parmaklarını içine sok ve onun temposuna uy; kim önce dayanamazsa söylesin.","Pk>e|While {p} strokes, slide your fingers inside and match his pace; whoever can't hold out first says so.");
-C(3,"B|İkiniz de fayansa yaslanıp kendinize dokunun; birbirinize sadece gözlerinizle 'daha hızlı' ya da 'yavaş' deyin.","B|Both lean on the tiles and touch yourselves; tell each other 'faster' or 'slower' with your eyes only.");
 C(3,"B|Aynı anda eşiğe gelin ve ikiniz de durun; kim önce devam ederse bir sonraki duşta diğerinin her dediğini yapar.","B|Both reach the edge at the same time and stop; whoever starts again first does whatever the other says next shower.");
 C(3,"B|İkiniz de diz çökün, suyu üstünüze akıtın ve kendinize dokunurken kameraya birbirinizin adını söyleyin.","B|Both kneel, let the water pour over you and say each other's name to the camera while you touch yourselves.");
 C(3,"B|Kim boşalmaya önce yaklaşırsa kamerasını aşağı çevirsin; diğeri onu izleyerek kendi işini bitirsin.","B|Whoever gets close first points their camera down; the other finishes while watching them.");

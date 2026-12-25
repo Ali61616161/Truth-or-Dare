@@ -22,7 +22,7 @@ VD(3,"e>k*|{p}'den elbisenin bir askısını kamerada yavaşça indirmesini iste
 VD(4,"k*|O elbiseyle yatağa uzan ve elini elbisenin altına sok; {p} izlesin.","k*|Lie on the bed in that dress and slide your hand under it while {p} watches.");
 VD(4,"e>k*|{p}'ye o elbiseyle kameranın önünde bacaklarını yavaşça açmasını söyle.","e>k*|Tell {p} to slowly open her legs in front of the camera in that dress.");
 /* 1. aşama */
-VD(3,"k>e@|O elbiseyle kameraya yaklaş, dudaklarını ısır ve {p}'ye ne düşündüğünü sor.","k>e@|Come close to the camera in that dress, bite your lip and ask {p} what he's thinking.");
+VD(3,"k>e@|O elbiseyle kameraya yaklaş ve {p}'ye ne düşündüğünü sor.","k>e@|In that dress, come close to the camera and ask {p} what they think.");
 VD(3,"e>k@|{p}'ye elbisesinin içinde nasıl göründüğünü anlat; o da kameraya dönerek dinlesin.","e>k@|Tell {p} how she looks in that dress while she turns around for the camera.");
 VD(4,"k>e@|O elbiseyle kameraya dönük dans et; şarkı bitince eteğini yavaşça kaldır.","k>e@|Dance for the camera in that dress; when the song ends, slowly lift the hem.");
 VD(4,"e>k@|{p}'ye elbisenin altından kendine dokunmasını söyle ve tepkisini izle.","e>k@|Tell {p} to touch herself under the dress and watch her reaction.");

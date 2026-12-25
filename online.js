@@ -24,6 +24,7 @@ function mockRT(){
    return()=>{clearInterval(iv);ws[code]=(ws[code]||[]).filter(x=>x!==wrap)}},
   async update(code,patch){const o=rd();if(!o[code])return;for(const k in patch){if(patch[k]===null)delete o[code][k];else o[code][k]=patch[k]}wr(o);bc.postMessage(code);fire(code)},
   async exists(code){return !!rd()[code]},
+  async remove(code){const o=rd();delete o[code];wr(o);bc.postMessage(code);fire(code)},
   now(){return Date.now()}
  };
 }
@@ -56,6 +57,7 @@ function fbRT(){
    return()=>{dead=true;off()};
   },
   async update(code,patch){const d=await init();await d.ref('rooms/'+code).update(patch)},
+  async remove(code){const d=await init();await d.ref('rooms/'+code).remove()},
   async exists(code){const d=await init();return (await d.ref('rooms/'+code).once('value')).exists()},
   now(){return Date.now()+offset},   // sunucu saati: iki telefonun saati farklı olsa da sayaç aynı
   kick(){if(db){try{db.goOffline();db.goOnline()}catch(e){}}}   // geri dönünce bağlantıyı hemen yenile
