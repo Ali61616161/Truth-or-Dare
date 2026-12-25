@@ -15,7 +15,8 @@ const L={
   cam:'Kamera',full:'Tam ekran',unfull:'Küçült',set:'Ayarlar',camBusy:'Kamera başka bir uygulamada açık olabilir. Onu kapatıp yeniden dene.',noVid:'Kamera açılamadı, yalnızca ses gidiyor.',
   pWait:'{n} henüz kamerasını açmadı',pCam:'{n} kamerasını kapattı',pMic:'{n} mikrofonunu kapattı',
   setH:'Görüntülü ayarları',q:'Gönderdiğin kalite',qUhd:'4K',qMax:'1080p',qHd:'720p',qLow:'Az veri',use:'Gönderirken saatte en fazla {n} GB harcar.',camMax:'Bu kamera en fazla {n} veriyor.',fit:'Karşı görüntü',cover:'Ekranı doldur',contain:'Tamamını göster',camSel:'Kamera',micSel:'Mikrofon',torch:'Flaş ışığı',on:'Açık',off:'Kapalı',
-  sOut:'Giden',sIn:'Gelen',direct:'Doğrudan bağlantı',relay:'Aktarmalı bağlantı (kalite sınırlı)',task:'Görev penceresi'},
+  sOut:'Giden',sIn:'Gelen',direct:'Doğrudan bağlantı',relay:'Aktarmalı bağlantı (kalite sınırlı)',task:'Görev penceresi',
+  unsafe:'Bu bağlantı partnerinden gelmiyor olabilir, engellendi. Odadan çıkıp yeni oda kurun.'},
  en:{call:'Video',chat:'Chat',camOn:'Turn camera on',connecting:'Connecting…',connected:'Connected',failed:'Could not connect. Try switching to Wi‑Fi.',
   typeMsg:'Type a message…',send:'Send',once:'View once',photo:'Photo',video:'Video',media:'Photo / video',tapView:'Tap to view (view once)',seen:'Seen',opened:'Opened and deleted',
   noCam:'Camera or microphone permission was not given.',tapSound:'Tap to turn sound on',close:'Close',empty:'Messages live only on these two phones and disappear when the app closes.',
@@ -24,7 +25,8 @@ const L={
   cam:'Camera',full:'Full screen',unfull:'Shrink',set:'Settings',camBusy:'The camera may be open in another app. Close it and try again.',noVid:'Camera could not start, sending audio only.',
   pWait:'{n} has not turned the camera on yet',pCam:'{n} turned the camera off',pMic:'{n} is muted',
   setH:'Video settings',q:'Quality you send',qUhd:'4K',qMax:'1080p',qHd:'720p',qLow:'Save data',use:'Sending uses up to {n} GB per hour.',camMax:'This camera gives {n} at most.',fit:'Partner video',cover:'Fill screen',contain:'Show all',camSel:'Camera',micSel:'Microphone',torch:'Flashlight',on:'On',off:'Off',
-  sOut:'Sending',sIn:'Receiving',direct:'Direct connection',relay:'Relayed connection (limited quality)',task:'Task window'}
+  sOut:'Sending',sIn:'Receiving',direct:'Direct connection',relay:'Relayed connection (limited quality)',task:'Task window',
+  unsafe:'This connection may not come from your partner, so it was blocked. Leave and create a new room.'}
 };
 const tx=k=>((L[(typeof LANG!=='undefined'&&LANG)||'tr']||L.tr)[k]);
 const uid=()=>Math.random().toString(36).slice(2,10)+Date.now().toString(36);
@@ -356,7 +358,7 @@ function drawBar(){
  v.style.display=R.mode==='call'?'':'none';
  v.className=R.videoOpen?'on':'';v.textContent='📹 '+tx('call');
  c.innerHTML='💬 '+tx('chat')+(R.unread?`<span class="badge">${R.unread}</span>`:'');
- ui.bar.querySelector('#rtcst').textContent=R.status==='connected'?'':(R.status==='failed'?'⚠︎':tx('connecting'));
+ ui.bar.querySelector('#rtcst').textContent=R.status==='connected'?'':(R.status==='failed'||R.status==='unsafe'?'⚠︎':tx('connecting'));
  const set=(a,ic,label,cls)=>{const b=ui.vc.querySelector(`.ctl [data-a=${a}]`);b.className=cls||'';b.setAttribute('aria-label',label);b.title=label;if(b._h!==ic){b._h=ic;b.innerHTML=ic}};
  set('mic',R.micOn?I.mic:I.micOff,tx('mic'),R.micOn?'':'off');
  set('cam',R.camOn?I.cam:I.camOff,tx('cam'),R.camOn?'':'off');
@@ -367,7 +369,7 @@ function drawBar(){
  set('end',I.end,tx('end'),'end');
  ui.vc.querySelector('.minb').textContent='⌄ '+tx('mini');
  const hr=hasRemote(),nm=k=>tx(k).replace('{n}',()=>R.partner);
- if(!ui.vmsg.querySelector('.tap'))ui.vmsg.textContent=R.status==='failed'?tx('failed'):R.status!=='connected'?tx('connecting'):(hr||R.swap)?'':(R.peer&&R.peer.open?(R.peer.cam?tx('connecting'):nm('pCam')):nm('pWait'));
+ if(!ui.vmsg.querySelector('.tap'))ui.vmsg.textContent=R.status==='unsafe'?tx('unsafe'):R.status==='failed'?tx('failed'):R.status!=='connected'?tx('connecting'):(hr||R.swap)?'':(R.peer&&R.peer.open?(R.peer.cam?tx('connecting'):nm('pCam')):nm('pWait'));
  ui.rv.classList.toggle('hid',!hr);
  ui.pst.className='pst'+(R.status==='connected'&&R.peer&&R.peer.open&&!R.peer.mic?' on':'');ui.pst.textContent=nm('pMic');
  ui.lv.style.display=R.camOn?'':'none';ui.lv.classList.toggle('back',!R.front);
@@ -379,6 +381,39 @@ function hasRemote(){
  return !!st&&!(R.peer&&!(R.peer.open&&R.peer.cam))&&st.getVideoTracks().some(t=>t.readyState==='live'&&!t.muted);
 }
 const sendState=()=>dcSend({t:'st',open:R.videoOpen&&!!R.local,cam:R.camOn,mic:R.micOn});
+
+/* ---------- oda kilidi ----------
+   Her telefonun oda için gizli bir anahtarı var; bağlantı bilgisi onunla imzalanır. İlk bağlantıda karşının anahtarı
+   kaydedilir, sonra oda kodunu bilen biri sunucuya kendi bağlantısını yazsa bile kabul edilmez. */
+const KEYK='tod_key',ALG={name:'ECDSA',namedCurve:'P-256'},SIGN={name:'ECDSA',hash:'SHA-256'};
+const b64=b=>btoa(String.fromCharCode(...new Uint8Array(b))),unb=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+const store=()=>typeof ST!=='undefined'?ST:localStorage;
+async function loadKey(code,seat){
+ let o=null;try{o=JSON.parse(store().getItem(KEYK)||'null')}catch(e){}
+ if(!o||o.code!==code||o.seat!==seat||!o.jwk){
+  const k=await crypto.subtle.generateKey(ALG,true,['sign','verify']);
+  o={code,seat,jwk:await crypto.subtle.exportKey('jwk',k.privateKey),pub:b64(await crypto.subtle.exportKey('raw',k.publicKey)),peer:null};
+ }
+ const id={o,key:await crypto.subtle.importKey('jwk',o.jwk,ALG,false,['sign']),save(){try{store().setItem(KEYK,JSON.stringify(o))}catch(e){}}};
+ id.save();return id;
+}
+const sigData=(code,kind,o)=>new TextEncoder().encode(JSON.stringify([code,kind,o.id,o.sdp]));
+async function signed(kind,o){
+ const code=R.code,id=await R.keyP;
+ return JSON.stringify({id:o.id,sdp:o.sdp,k:id.o.pub,s:b64(await crypto.subtle.sign(SIGN,id.key,sigData(code,kind,o)))});
+}
+async function trusted(kind,o){
+ try{
+  const code=R.code,kp=R.keyP,id=await kp;
+  if(typeof o.k!=='string'||typeof o.s!=='string'||o.k===id.o.pub||(id.o.peer&&id.o.peer!==o.k))return false;
+  const pub=await crypto.subtle.importKey('raw',unb(o.k),ALG,false,['verify']);
+  if(!await crypto.subtle.verify(SIGN,pub,unb(o.s),sigData(code,kind,o)))return false;
+  if(R.keyP!==kp||(id.o.peer&&id.o.peer!==o.k))return false;
+  if(!id.o.peer){id.o.peer=o.k;id.save()}
+  return true;
+ }catch(e){return false}
+}
+function blocked(){if(R.status!=='connected'){R.status='unsafe';drawBar();drawChat()}}
 
 /* ---------- bağlantı ---------- */
 function newPc(ice){
@@ -421,7 +456,8 @@ async function makeOffer(){
  const id=uid();R.offerId=id;
  const o=await pc.createOffer();await pc.setLocalDescription(o);await waitIce(pc);
  if(R.pc!==pc)return;
- RT.update(R.code,{ro:JSON.stringify({id,sdp:pc.localDescription.sdp})});
+ const ro=await signed('ro',{id,sdp:pc.localDescription.sdp});if(R.pc!==pc)return;
+ RT.update(R.code,{ro});
 }
 async function answer(ro){
  const g=++R.gen;closePc();R.answeredId=ro.id;R.status='connecting';drawBar();
@@ -431,7 +467,8 @@ async function answer(ro){
  await pc.setRemoteDescription({type:'offer',sdp:ro.sdp});
  const a=await pc.createAnswer();await pc.setLocalDescription(a);await waitIce(pc);
  if(R.pc!==pc)return;
- RT.update(R.code,{ra:JSON.stringify({id:ro.id,sdp:pc.localDescription.sdp})});
+ const ra=await signed('ra',{id:ro.id,sdp:pc.localDescription.sdp});if(R.pc!==pc)return;
+ RT.update(R.code,{ra});
 }
 function restart(){
  if(!R.code)return;
@@ -445,17 +482,23 @@ R.sync=function(code,seat,raw,mode,players){
  if(!window.RTCPeerConnection)return;
  buildUI();
  const fresh=R.code!==code||R.seat!==seat;
- if(fresh){R.stop(true);R.code=code;R.seat=seat;R.polite=seat===1;clearMsgs();R.unread=0;R.incoming={};R.offerId=null;R.answeredId=null;R.hiSeen=null;
+ if(fresh){R.stop(true);R.code=code;R.seat=seat;R.checking=null;R.keyP=loadKey(code,seat);R.polite=seat===1;clearMsgs();R.unread=0;R.incoming={};R.offerId=null;R.answeredId=null;R.hiSeen=null;
   RT.update(code,{['h'+seat]:uid()})}
  R.mode=mode;R.partner=(players[1-seat]||{}).n||'';R.me=(players[seat]||{}).n||'';
  document.body.classList.add('rtc-on');
  if(seat===0){
   const hi=typeof raw.h1==='string'?raw.h1:null;
   if((!R.pc&&!R.pending)||hi!==R.hiSeen||(R.pc&&R.pc.connectionState==='failed')){R.hiSeen=hi;R.pending=true;makeOffer().catch(()=>{}).finally(()=>{R.pending=false})}
-  else if(R.pc){const ra=parseSig(raw.ra);if(ra&&ra.id===R.offerId&&R.pc.signalingState==='have-local-offer')R.pc.setRemoteDescription({type:'answer',sdp:ra.sdp}).catch(()=>{})}
+  else if(R.pc){const ra=parseSig(raw.ra);if(ra&&ra.id===R.offerId&&R.pc.signalingState==='have-local-offer'&&R.checking!==ra.s){
+   const pc=R.pc;R.checking=ra.s;
+   trusted('ra',ra).then(ok=>{if(R.pc!==pc||pc.signalingState!=='have-local-offer')return;if(!ok){blocked();return}pc.setRemoteDescription({type:'answer',sdp:ra.sdp}).catch(()=>{})});
+  }}
  }else{
   const ro=parseSig(raw.ro);
-  if(ro&&ro.id!==R.answeredId)answer(ro).catch(()=>{});
+  if(ro&&ro.id!==R.answeredId&&R.checking!==ro.s){
+   R.checking=ro.s;
+   trusted('ro',ro).then(ok=>{if(R.code!==code||R.checking!==ro.s)return;if(!ok){blocked();return}answer(ro).catch(()=>{})});
+  }
  }
  drawBar();drawChat();
 };
@@ -821,7 +864,7 @@ function drawChat(){
  const open=R.dc&&R.dc.readyState==='open';
  c.querySelector('[data-a=send]').disabled=!open;
  const list=c.querySelector('.list');
- if(!R.msgs.length){ui.nodes.clear();list.innerHTML=`<p class="empty">${escH(open?tx('empty'):tx('connecting'))}</p>`;return}
+ if(!R.msgs.length){ui.nodes.clear();list.innerHTML=`<p class="empty">${escH(open?tx('empty'):tx(R.status==='unsafe'?'unsafe':'connecting'))}</p>`;return}
  const em=list.querySelector('.empty');if(em)em.remove();
  const atEnd=list.scrollHeight-list.scrollTop-list.clientHeight<80;
  const keep=new Set();

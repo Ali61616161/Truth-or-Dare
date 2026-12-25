@@ -361,7 +361,7 @@ function start(){
 
 /* ---------- Çevrimiçi eşleşme ---------- */
 function countAll(o){return Array.isArray(o)?o.length:(o&&typeof o==='object'?Object.values(o).reduce((a,x)=>a+countAll(x),0):0)}
-const VER=37;   // görev metni ya da bağlantı kuralı değişince artır: iki telefon aynı sürümde olmalı
+const VER=38;   // görev metni ya da bağlantı kuralı değişince artır: iki telefon aynı sürümde olmalı
 const SIG=()=>countAll(TASKS)+'.'+VER;
 function genCode(){const c='ABCDEFGHJKLMNPQRSTUVWXYZ23456789';return Array.from(crypto.getRandomValues(new Uint8Array(6)),x=>c[x%32]).join('')}   // tahmin edilemeyen kod
 function onlineSetup(m,keep){
@@ -428,7 +428,7 @@ function leaveToHome(){if(window.RTC)RTC.stop();if(NET.unsub){NET.unsub();NET.un
 function leaveLocal(){
  if(window.RTC)RTC.stop();
  if(NET.unsub){NET.unsub();NET.unsub=null}
- S.online=false;NET.code=null;try{ST.removeItem(ROOMKEY)}catch(e){}
+ S.online=false;NET.code=null;try{ST.removeItem(ROOMKEY);ST.removeItem('tod_key')}catch(e){}
 }
 function leaveRoom(){
  const code=NET.code;
