@@ -37,7 +37,6 @@ D("{p} ile gözlerinizi ayırmadan sevişin ve birbirinize ne hissettiğinizi s�
 D("{p}'nin yüzüne bakarak bitirene kadar devam et.","Look at {p}'s face and keep going until they finish.");
 D("{p}'yi kucağına alıp birbirinize bastırarak yavaşça hareket edin.","Hold {p} on your lap and move slowly, pressed together.");
 D("{p}'nin kulağına sana ne hissettirdiğini fısılda, devam ederken.","Whisper in {p}'s ear how they feel as you continue.");
-D("e|{p}'nin bir bacağını omzuna al ve yavaşça seviş.","e|Take one of {p}'s legs over your shoulder and have sex slowly.");
 D("{p}'yi mutfak tezgâhına ya da bir masaya oturt ve sevişmeye başla.","Sit {p} on a counter or table and start making love.");
 D("{p}'nin bacak arasını dilinle yavaşça gez ve nasıl istediğini sor.","Slowly trace between {p}'s legs with your tongue and ask how they like it.");
 D("{p}'nin vücudunu tüm ağırlığınla hisset ve onu bitirene kadar öp.","Feel {p}'s body with your full weight and kiss until they finish.");

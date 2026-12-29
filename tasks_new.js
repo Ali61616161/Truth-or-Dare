@@ -63,19 +63,19 @@ add("call","truth",1,"Bu aramadan bir kare saklasan hangi anı seçerdin?","If y
 add("call","dare",1,"Bulunduğun odayı {p}'ye bir belgesel sunucusu gibi gezdir.","Give {p} a tour of your room like a documentary host.");
 add("call","dare",1,"Bir kâğıda {p}'yi 30 saniyede çiz ve kameraya göster.","Draw {p} on paper in 30 seconds and show it to the camera.");
 add("call","dare",1,"Kameranın önünde hızlıca üç farklı şapka ya da saç modeli dene; {p} puan versin.","Quickly try three hats or hairstyles on camera and let {p} score them.");
-add("call","truth",2,"Ekranda en çok hangi ifademe takılıp kalıyorsun?","Which of my expressions do you get stuck on when you see me on screen?");
+add("call","truth",2,"Ekranda en çok hangi ifademe takılıp kalıyorsun?","Which of my expressions can't you look away from on screen?");
 add("call","truth",2,"Buluştuğumuz ilk akşam bana ne söylemek istersin?","What do you want to say to me on the first evening we meet again?");
 add("call","dare",2,"Kameraya yaklaş ve {p}'ye bir sonraki buluşmanızı fısıltıyla anlat.","Come close to the camera and whisper to {p} about your next date.");
 add("call","dare",2,"{p}'nin seçtiği bir şarkıda, kameraya bakarak yavaşça dans et.","Slow dance to a song {p} picks while looking into the camera.");
 
 /* ---------- SEVGİLİ · MESAJ ---------- */
-add("msg","truth",1,"Yaz: bugün bana anlatmak istediğin ama unuttuğun küçük şey ne?","Write: what small thing did you mean to tell me today but forgot?");
-add("msg","truth",1,"Yaz: sohbetimizin adını değiştirsen ne koyardın?","Write: if you renamed our chat, what would you call it?");
+add("msg","truth",1,"Bugün bana anlatmak istediğin ama unuttuğun küçük şey ne?","What small thing did you mean to tell me today but forgot?");
+add("msg","truth",1,"Sohbetimizin adını değiştirsen ne koyardın?","If you renamed our chat, what would you call it?");
 add("msg","dare",1,"{p}'ye ilişkinizi yalnızca beş emojiyle anlat; o da çözmeye çalışsın.","Describe your relationship to {p} in just five emojis and let them decode it.");
 add("msg","dare",1,"Şu an gördüğün manzaranın fotoğrafını çek ve {p}'ye bir kartpostal gibi yaz.","Take a photo of your view right now and write it to {p} like a postcard.");
-add("msg","dare",1,"{p}'ye adının harfleriyle başlayan güzel sözler yaz.","Write {p} kind words starting with the letters of their name.");
-add("msg","truth",2,"Yaz: telefonunda adımı görünce ne hissediyorsun?","Write: what do you feel when you see my name on your phone?");
-add("msg","truth",2,"Yaz: bana göndermeyip sildiğin bir mesaj oldu mu, ne yazıyordu?","Write: have you ever deleted a message before sending it to me? What did it say?");
+add("msg","dare",1,"{p}'nin adının her harfiyle başlayan güzel bir söz yaz.","Write something nice for each letter of {p}'s name.");
+add("msg","truth",2,"Telefonunda adımı görünce ne hissediyorsun?","What do you feel when you see my name on your phone?");
+add("msg","truth",2,"Bana göndermeyip sildiğin bir mesaj oldu mu, ne yazıyordu?","Have you ever deleted a message before sending it to me? What did it say?");
 add("msg","dare",2,"{p}'ye yeni tanışmışsınız gibi bir flört mesajı yaz.","Write {p} a flirty message as if you've just met.");
 add("msg","dare",2,"{p}'ye bir sonraki baş başa akşamınız için davetiye yaz.","Write {p} an invitation to your next evening alone together.");
 })();

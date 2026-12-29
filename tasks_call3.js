@@ -85,7 +85,6 @@ D(4,"k>e|{p}'ye bakarak göğüslerini okşa ve sana nasıl dokunmasını istedi
 D(4,"k>e|{p} için bacaklarını aç ve parmaklarınla kendine dokun.","k>e|Open your legs and touch yourself with your fingers for {p}.");
 D(4,"k>e|{p}'nin penisini kameraya göstermesine izin ver ve ona ağzınla ne yapacağını anlat.","k>e|Let {p} show you his penis and tell him what you'll do to it with your mouth.");
 D(4,"e>k|Penisini kameraya göster ve {p}'den ne yapmasını istediğini anlat.","e>k|Show your penis to the camera and tell {p} what you want her to do.");
-D(4,"e>k|{p}'nin kendine dokunmasını izle ve ona ne yapacağını anlat.","e>k|Watch {p} touch herself and tell her what you'll do to her.");
 D(4,"e>k|{p}'ye onu dilinle nasıl yalayıp bitireceğini anlat.","e>k|Tell {p} how you'll lick her until she comes.");
 D(4,"e>k|Bitirmeden hemen önce {p}'nin adını söyle.","e>k|Say {p}'s name before you finish.");
 D(4,"e>e|{p} ile birbirinize bakarak kendinize dokunun.","e>e|Touch yourselves while looking at each other, with {p}.");
