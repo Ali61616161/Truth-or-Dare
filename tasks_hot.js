@@ -12,27 +12,26 @@ D(3,"k>e!|{p} bir elbise seçsin; altına da onun seçtiği renkte sutyen ve kü
 D(3,"k>e!|{p}'nin seçtiği elbiseyi giy ve altına hiçbir şey giyme.","k>e!|Put on the dress {p} picks and wear nothing underneath.");
 D(3,"k>e!|{p} dolabından senin için bir elbise seçsin. Giy ve önünde bir tur dön.","k>e!|Let {p} pick a dress for you from your wardrobe. Put it on and do a spin in front of him.");
 D(4,"k!|{p}'nin seçtiği iç çamaşırını ve ayakkabıları giy, sonra odaya yavaşça yürü.","k!|Put on the lingerie and shoes {p} picks, then walk slowly into the room.");
-D(4,"k>e!|{p}'nin seçtiği elbiseyi giy ve oyunun sonuna kadar öyle kal.","k>e!|Put on the dress {p} picks and stay in it for the rest of the game.");
 D(4,"k>e!|{p} sana bir şey söylesin (elbise, iç çamaşırı ya da çorap); onu giy ve gelip dizlerinin dibine otur.","k>e!|Let {p} name something (a dress, lingerie or stockings); put it on, come back and sit at his feet.");
 D(4,"k!|Sadece {p}'nin seçtiği tek bir parçayı giy, geri kalan her şeyi çıkar ve öyle gel.","k!|Wear only the one piece {p} chooses, take off everything else and come back like that.");
 
 /* ===== Kıyafet sonrası devam görevleri ===== */
-D(3,"k*|O kıyafetle {p}'nin kucağına otur ve yavaşça dans et.","k*|In that outfit, sit on {p}'s lap and dance slowly.");
-D(3,"k*|O kıyafetle {p}'nin önünde yavaşça dön, eğil ve omzunun üstünden ona bak.","k*|In that outfit, turn slowly in front of {p}, bend over and look back over your shoulder.");
-D(3,"e>k*|{p}'nin giydiği kıyafetin üstünden tüm vücudunu ellerinle keşfet.","e>k*|Explore {p}'s whole body with your hands over the outfit she's wearing.");
+D(3,"k*|{p}'nin kucağına otur ve yavaşça dans et.","k*|Sit on {p}'s lap and dance slowly.");
+D(3,"k*|{p}'nin önünde yavaşça dön, eğil ve omzunun üstünden ona bak.","k*|Turn slowly in front of {p}, bend over and look back over your shoulder.");
+D(3,"e>k*|{p}'nin kıyafetinin üstünden tüm vücudunu ellerinle keşfet.","e>k*|Explore {p}'s whole body with your hands over her clothes.");
 D(3,"e>k*|{p}'nin iç çamaşırının askısını dişlerinle indir ve omzunu öp.","e>k*|Pull down the strap of {p}'s lingerie with your teeth and kiss her shoulder.");
-D(3,"k>e*|O kıyafetle {p}'nin önünde diz çök ve pantolonunu yavaşça aç.","k>e*|In that outfit, kneel in front of {p} and slowly undo his pants.");
+D(3,"k>e*|{p}'nin önünde diz çök ve pantolonunu yavaşça aç.","k>e*|Kneel in front of {p} and slowly undo his pants.");
 D(3,"e>k*|{p}'nin kıyafetinin altına elini sok ve iç bacağını okşa.","e>k*|Slide your hand under {p}'s outfit and stroke her inner thigh.");
-D(3,"k*|O kıyafetle yatağa uzan ve {p}'ye nereden başlaması gerektiğini göster.","k*|Lie on the bed in that outfit and show {p} where to start.");
-D(4,"k>e*|O kıyafeti çıkarmadan {p}'ye sakso çek.","k>e*|Without taking off that outfit, give {p} a blowjob.");
-D(4,"k>e*|O kıyafetle {p}'nin üzerine çık, iç çamaşırını kenara çek ve onu içine al.","k>e*|In that outfit, climb on top of {p}, pull your underwear aside and take him inside you.");
-D(4,"k>e*|O kıyafetle {p} ile 69 yapın.","k>e*|Do a 69 with {p} while you're still in that outfit.");
+D(3,"k*|Yatağa uzan ve {p}'ye nereden başlaması gerektiğini göster.","k*|Lie on the bed and show {p} where to start.");
+D(4,"k>e*|{p}'ye sakso çek.","k>e*|Give {p} a blowjob.");
+D(4,"k>e*|{p}'nin üzerine çık, iç çamaşırını kenara çek ve onu içine al.","k>e*|Climb on top of {p}, pull your underwear aside and take him inside you.");
+D(4,"k>e*|{p} ile 69 yapın.","k>e*|Do a 69 with {p}.");
 D(4,"e>k*|{p}'nin iç çamaşırını çıkarmadan kenara çek ve onu dilinle yala.","e>k*|Without taking off {p}'s underwear, pull it aside and lick her.");
-D(4,"e>k*|{p}'yi o kıyafetle duvara yasla, kıyafetini sıyır ve arkadan seviş.","e>k*|Press {p} against the wall in that outfit, pull her clothes aside and take her from behind.");
-D(4,"e>k*|{p}'nin üzerindeki kıyafeti hızla, ama yırtmadan çıkar ve onu yatağa at.","e>k*|Strip that outfit off {p} fast, without tearing it, and throw her onto the bed.");
-D(4,"k>e*|O kıyafetle {p}'ye sırtını dön, yatağın kenarında eğil ve onu bekle.","k>e*|In that outfit, turn your back to {p}, bend over the edge of the bed and wait for him.");
-D(4,"e>k*|{p} o kıyafetle sana sakso çeksin; sen de saçlarını tut.","e>k*|Have {p} give you a blowjob in that outfit while you hold her hair.");
-D(4,"e>k*|{p}'nin giydiği kıyafetin üzerine boşal.","e>k*|Come on the outfit {p} is wearing.");
+D(4,"e>k*|{p}'yi duvara yasla, kıyafetini sıyır ve arkadan seviş.","e>k*|Press {p} against the wall, pull her clothes aside and take her from behind.");
+D(4,"e>k*|{p}'nin üzerindekileri hızla, ama yırtmadan çıkar ve onu yatağa at.","e>k*|Strip {p} fast, without tearing it, and throw her onto the bed.");
+D(4,"k>e*|{p}'ye sırtını dön, yatağın kenarında eğil ve onu bekle.","k>e*|Turn your back to {p}, bend over the edge of the bed and wait for him.");
+D(4,"e>k*|{p} sana sakso çeksin; sen de saçlarını tut.","e>k*|Have {p} give you a blowjob while you hold her hair.");
+D(4,"e>k*|{p}'nin kıyafetinin üzerine boşal.","e>k*|Come on {p}'s outfit.");
 
 /* ===== Çılgın: parmak, el, iç çamaşırının içi ===== */
 T(3,"k|{p}'nin sana parmaklarıyla dokunmasını mı, diliyle dokunmasını mı daha çok seversin?","k|Do you prefer {p} touching you with fingers or tongue?");

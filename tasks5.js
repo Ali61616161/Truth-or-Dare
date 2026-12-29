@@ -10,51 +10,34 @@ function ft(tr,en){add(F.truth,E.friend.truth,tr,en)}
 
 /* ---- Arkadaş: süresiz ---- */
 fd("Gruptaki birinin kişiliğini üç kelimeyle anlat.","Describe someone's personality in three words.");
-fd("Telefonundaki en son emojiyi gerçek hayatta canlandır.","Act out the last emoji you used.");
-fd("{p}'ye bir şarkı seç, o da senin için seçsin; ikisini de söyleyin.","Pick a song for {p}, they pick one for you; sing both.");
-fd("Gözlerini kapat ve {p}'nin yerini tahmin et.","Close your eyes and guess where {p} is standing.");
+fd("Telefonunda en son kullandığın emojiyi yüzünle canlandır.","Act out the last emoji you used with your face.");
+fd("{p} ile birbirinize birer şarkı seçin ve ikisini de söyleyin.","Pick a song for {p}, they pick one for you; sing both.");
+fd("Gözlerini kapat; {p} yer değiştirsin, nerede olduğunu tahmin et.","Close your eyes; {p} moves somewhere, guess where they are.");
 fd("Bir ünlünün ağzından kendini tanıt.","Introduce yourself as a celebrity would.");
 fd("Hayatındaki en komik anıyı tek cümleyle anlat.","Tell your funniest memory in one sentence.");
-fd("Gruptan birine ismini söylemeden onu tarif et, bulsunlar.","Describe someone in the group without saying their name; the others guess.");
 fd("Bir sonraki cümleni şarkı gibi söyle.","Sing your next sentence like a song.");
 fd("En sevdiğin filmden bir replik söyle.","Say a line from your favourite movie.");
 fd("Komik bir selfie çek, grup yazısını seçsin.","Take a funny selfie; the group picks the caption.");
 ft("Bu gruptaki biriyle bir gün yer değiştirsen kim olurdu?","If you could swap lives with someone here for a day, who?");
 ft("Hayatındaki en iyi tavsiyeyi kim verdi?","Who gave you the best advice of your life?");
-ft("Telefonunda en çok kimle yazışıyorsun, neden?","Who do you text the most, and why?");
+ft("Telefonunda en çok kiminle yazışıyorsun, neden?","Who do you text the most, and why?");
 ft("Seni en çok ne güldürür?","What makes you laugh the most?");
 ft("En son hangi şey seni gerçekten mutlu etti?","What last made you truly happy?");
 
 /* ---- Sevgili L1: süresiz ---- */
-cd(1,"{p}'nin elini tut ve gözlerinin içine bakarak ona bir iltifat et.","Hold {p}'s hand and give them a compliment looking into their eyes.");
-cd(1,"{p}'nin yanağına yavaşça bir öpücük bırak.","Leave a slow kiss on {p}'s cheek.");
-cd(1,"{p}'ye sıkıca sarıl ve kulağına bir şey fısılda.","Hug {p} tightly and whisper something in their ear.");
 cd(1,"{p}'nin alnına bir öpücük ver ve 'iyi ki varsın' de.","Kiss {p}'s forehead and say \"I'm so glad you exist\".");
 cd(1,"{p}'nin parmaklarını parmaklarınla birleştir ve yavaşça öp.","Interlace your fingers with {p}'s and kiss their hand slowly.");
-cd(1,"{p}'ye bir adım yaklaş ve dudaklarına çok hafif bir öpücük bırak.","Step closer to {p} and leave a very light kiss on their lips.");
-cd(1,"{p}'nin boynuna kısa bir öpücük bırak.","Leave a short kiss on {p}'s neck.");
-cd(1,"{p}'nin saçlarını ve yüzünü okşa.","Stroke {p}'s hair and face.");
-ct(1,"{p} ile ilgili en çok hangi anıyı tekrar yaşamak isterdin?","Which memory with {p} would you most like to relive?");
 ct(1,"Beni gülümsetmek için ne yaparsın?","What do you do to make me smile?");
 ct(1,"Bu akşam benimle ne yapmak isterdin?","What would you like to do with me tonight?");
 
 /* ---- Sevgili L2: süresiz ---- */
-cd(2,"{p}'nin kulağına çok yaklaş ve ne yapmak istediğini fısılda.","Get very close to {p}'s ear and whisper what you want to do.");
-cd(2,"{p}'yi duvara yasla ve boynunu öp.","Press {p} against the wall and kiss their neck.");
-cd(2,"{p}'nin tişörtünün altından belini okşa.","Stroke {p}'s waist under their shirt.");
-cd(2,"{p}'nin elini al ve bileğinden dirseğine öp.","Take {p}'s hand and kiss from wrist to elbow.");
 cd(2,"{p}'yi kucağına çek ve derin bir öpücük ver.","Pull {p} onto your lap and give a deep kiss.");
 cd(2,"{p}'nin köprücük kemiğini yavaşça öp.","Slowly kiss {p}'s collarbone.");
-cd(2,"{p}'ye arkadan sarıl, boynuna nefes ver ve öp.","Hug {p} from behind, breathe on their neck and kiss it.");
 cd(2,"{p}'nin dudaklarına hafifçe dokun ve geri çekil, sonra tutkuyla öp.","Brush {p}'s lips, pull back, then kiss them passionately.");
-cd(2,"{p}'nin üstünü yavaşça çıkar ve omzunu öp.","Slowly take off {p}'s top and kiss their shoulder.");
 cd(2,"{p}'ye ne kadar çekici bulduğunu fısılda ve nerelerini sevdiğini göster.","Whisper how attractive {p} is and show which parts you love.");
-ct(2,"Beni nasıl öpmek isterdin, şimdi?","How would you want to kiss me, right now?");
-ct(2,"Seni en çok neyim heyecanlandırıyor?","What excites you most about me?");
 ct(2,"Bu gece neler olsun istersin?","What do you want to happen tonight?");
 
 /* ---- Sevgili L3: süresiz ---- */
-cd(3,"{p}'nin tüm üstünü çıkar ve göğsüne öpücük bırak.","Take off {p}'s top completely and kiss their chest.");
 cd(3,"{p}'yi yatağa yatır ve üstüne eğilip uzun uzun öp.","Lay {p} on the bed, lean over and kiss for a long time.");
 cd(3,"{p}'nin bacağını dizinden kalçasına kadar öp.","Kiss {p}'s leg from knee to hip.");
 cd(3,"{p}'nin kalçasından tutup kendine çek ve boynunu öp.","Hold {p} by the hips, pull them close and kiss their neck.");

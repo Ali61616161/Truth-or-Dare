@@ -65,6 +65,8 @@ ok(!bad.length,'görev verisi temiz',bad.join('\n    '));
 const SEXY=/seks|yatakta|sevişmek|sevişti|öpüş|çıplak|soyun|iç çamaşır|sutyen|külot|orgazm|bir gece geçir|en iyi öper|birlikte oldun|müsait misin|fantezi|(?:^|[^y])azdır/i;
 const fs1=[...T.friend.truth,...T.friend.dare].filter(s=>SEXY.test(s));
 ok(!fs1.length,'Arkadaş modunda seksi görev yok',fs1.join(' / '));
+const dr=JSON.stringify([T,E]).match(/\bo (?:kıyafet|elbise)(?:yle|le|nin|yi)|\bin that (?:outfit|dress)/gi)||[];
+ok(!dr.length,'görevlerde "o kıyafetle" kalıbı yok',dr.join(' / '));
 const SEXYEN=/\bsex|\bin bed\b|naked|undress|\bstrip\b|lingerie|orgasm|spend a night|best kisser|made out|slept with|you up tonight/i;
 const fs2=[...E.friend.truth,...E.friend.dare].filter(s=>SEXYEN.test(s));
 ok(!fs2.length,'Arkadaş modunda seksi görev yok (EN)',fs2.join(' / '));

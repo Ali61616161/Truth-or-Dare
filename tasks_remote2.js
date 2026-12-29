@@ -6,7 +6,6 @@ const MD=(l,a,b)=>{M.dare[l].push(a);ME.dare[l].push(b)};
 
 /* ================= GÖRÜNTÜLÜ: ERKEK ================= */
 VD(1,"e|{p}'ye üzerinde çalıştığın ya da merak sardığın bir şeyi göster.","e|Show {p} something you're working on or curious about.");
-VD(1,"e|{p}'ye kollarını sıvayıp kollarını göster.","e|Roll up your sleeves and show {p} your forearms.");
 VD(1,"e|{p}'ye en rahat ettiğin köşeyi göster ve orada otur.","e|Show {p} your comfiest spot and sit there.");
 VD(1,"e|{p}'ye masanda ya da çantanda ne varsa göster.","e|Show {p} what's on your desk or in your bag.");
 VD(1,"e|{p}'nin seçtiği bir tişörtü giy ve kameraya bir tur dön.","e|Put on a T-shirt {p} picks and do a spin for the camera.");
@@ -14,7 +13,6 @@ VD(2,"e|Gömleğinin düğmelerini kamerada tek tek aç.","e|Undo your shirt but
 VD(2,"e|Tişörtünü yukarı kaldır ve karnını göster.","e|Lift your T-shirt and show your stomach.");
 VD(2,"e|Kameraya dönük şınav çek, en sonunda gülümse.","e|Do push-ups facing the camera and smile at the end.");
 VD(2,"e|Kemerini yavaşça çıkar ve bir kenara bırak.","e|Slowly take off your belt and set it aside.");
-VD(2,"e|{p}'ye üstündeki gömleği ya da tişörtü değiştirirken ona fikrini sor.","e|Change your shirt and ask {p} what they think.");
 VD(3,"e|Üstsüz olarak kameraya dön ve ellerini göğsünde gezdir.","e|Turn to the camera shirtless and run your hands over your chest.");
 VD(3,"e|Pantolonunu yavaşça indir ve iç çamaşırınla bir tur dön.","e|Slowly pull your pants down and do a spin in your underwear.");
 VD(3,"e|İç çamaşırınla yatağa uzan ve kamerayı vücudunda aşağı doğru gezdir.","e|Lie on the bed in your underwear and move the camera slowly down your body.");
@@ -38,12 +36,10 @@ VD(4,"k|Kamerayı bacaklarının arasına çevir ve {p}'nin söylediği hızda k
 VD(4,"k|Göğüslerini ellerinle sık ve {p}'ye bakarak yavaşça okşa.","k|Squeeze your breasts and caress them slowly while looking at {p}.");
 
 /* ================= MESAJ: ERKEK ================= */
-MD(1,"e|{p}'ye şu anki halinden bir selfie gönder, sadece gözlerin ve gülüşün.","e|Send {p} a selfie of yourself right now, just your eyes and smile.");
+MD(1,"e|{p}'ye şu anki halinden bir selfie gönder, sadece gözlerin ve gülüşün.","e|Send {p} a selfie of just your eyes and smile right now.");
 MD(1,"e|{p}'ye spor sonrası terli bir selfie gönder.","e|Send {p} a sweaty selfie after a workout.");
 MD(1,"e|{p}'ye yatağından, uykulu bir selfie gönder.","e|Send {p} a sleepy selfie from bed.");
-MD(2,"e|{p}'ye gömleğinin düğmeleri açık bir fotoğraf gönder.","e|Send {p} a photo with your shirt unbuttoned.");
 MD(2,"e|{p}'ye karnını gösteren bir fotoğraf gönder.","e|Send {p} a photo showing your stomach.");
-MD(2,"e|{p}'ye kollarını ve omuzlarını gösteren bir fotoğraf gönder.","e|Send {p} a photo showing your arms and shoulders.");
 MD(2,"e|{p}'ye yatakta uzanırken çekilmiş üstten bir fotoğraf gönder.","e|Send {p} a photo of you lying in bed, taken from above.");
 MD(2,"e|{p}'ye boynunu ve köprücük kemiğini gösteren yakın bir fotoğraf gönder.","e|Send {p} a close-up of your neck and collarbone.");
 MD(3,"e|{p}'ye iç çamaşırınla yatakta çekilmiş bir fotoğraf gönder (yüzsüz).","e|Send {p} a photo of you in bed in your underwear (no face).");
@@ -60,7 +56,6 @@ MD(4,"e|{p}'ye bitirdikten sonra bir fotoğraf gönder (tek seferlik).","e|Send 
 MD(1,"k|{p}'ye saçların dağınık, uykulu bir selfie gönder.","k|Send {p} a sleepy selfie with messy hair.");
 MD(2,"k|{p}'ye bacak bacak üstüne atmış oturduğun bir fotoğraf gönder.","k|Send {p} a photo of you sitting with your legs crossed.");
 MD(3,"k|{p}'ye yüzüstü yatarken kalçanı gösteren bir fotoğraf gönder (yüzsüz).","k|Send {p} a photo lying face down showing your hips (no face).");
-MD(3,"k|{p}'ye sutyeninle çekilmiş yakın bir fotoğraf gönder (yüzsüz).","k|Send {p} a close-up photo in your bra (no face).");
 MD(4,"k|{p}'ye kendine dokunduğun 10 saniyelik bir video gönder (yüzsüz, tek seferlik).","k|Send {p} a 10-second video of you touching yourself (no face, view-once).");
 MD(4,"k|{p}'ye bacaklarını açtığın çıplak bir fotoğraf gönder (yüzsüz, tek seferlik).","k|Send {p} a naked photo with your legs open (no face, view-once).");
 MD(4,"k|{p}'ye göğüslerinin çıplak bir fotoğrafını gönder (yüzsüz, tek seferlik).","k|Send {p} a naked photo of your breasts (no face, view-once).");
